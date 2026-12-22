@@ -17,6 +17,11 @@ defined('MOODLE_INTERNAL') || die();
  */
 $callbacks = [
     [
+        'hook' => \core\hook\output\before_standard_top_of_body_html_generation::class,
+        'callback' => \local_uckk\hook_listener::class . '::wormhole',
+        'priority' => 0,
+    ],
+    [
         'hook' => \core\hook\di_configuration::class,
         'callback' => \local_uckk\hook_listener::class . '::configure_container',
         'priority' => 0,

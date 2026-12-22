@@ -1279,7 +1279,23 @@ hr,
     box-shadow: inset 3px 0 0 var(--uckk-gold) !important;
 }
 
-.navbar.fixed-top .navbar-brand::before {
+.navbar.fixed-top .local-uckk-wormhole {
+    min-width: 2rem;
+    min-height: 2.5rem;
+    justify-content: center;
+}
+
+.navbar.fixed-top .local-uckk-wormhole:focus-visible {
+    outline: 2px solid var(--uckk-gold);
+    outline-offset: 3px;
+}
+
+.navbar.fixed-top .local-uckk-wormhole > strong {
+    display: none;
+}
+
+.navbar.fixed-top .navbar-brand:not(.local-uckk-home-link)::before,
+.navbar.fixed-top .local-uckk-wormhole::before {
     content: "" !important;
     display: inline-block !important;
     flex: 0 0 2rem !important;
