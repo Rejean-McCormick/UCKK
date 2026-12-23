@@ -1176,3 +1176,8 @@ AMD JavaScript passes only when:
 [ ] Optional Konnaxion-connected features fail closed without breaking standalone workflows.
 [ ] Smart Vote never replaces Moodle permissions, Assembly decisions, minutes, archive provenance, or integrity review.
 ```
+## Static public examples
+
+`local/uckk/data/challenges.json` contains the four examples previously embedded in the fallback of the legacy page controller under this filename. The top-level `items` array follows that reader's documented input format. Each entry retains its original display status, four proof descriptions and empty URL. Run `python tools/test_challenge_examples.py` to check this dataset locally.
+
+The active `local/uckk/challenges.php` delegates to `local_uckk\local\public_pages`. These examples do not create Moodle activities, authorize publication, validate proof, or modify the public page.
