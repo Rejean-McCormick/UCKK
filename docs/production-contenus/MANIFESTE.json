@@ -1,0 +1,28 @@
+{
+  "schema": "uckk-paquet-editorial-v1",
+  "date": "2026-12-28",
+  "langue": "français",
+  "destination_relative": "docs/production-contenus",
+  "fichiers": [
+    {
+      "nom": "matrice_editoriale_UCKK.xlsx",
+      "sha256": "cc51ad09751a7452c47b6bfdcfc434b24ff9f42b2a1e18d2b753924dd4044604",
+      "taille_octets": 83794
+    },
+    {
+      "nom": "matrice_editoriale_UCKK.json",
+      "sha256": "a890c689e0c792ab79bdf5afcb6699b70a74cb863e237d611575dfbe76d5d8ff",
+      "taille_octets": 319419
+    },
+    {
+      "nom": "plan_pedagogique_tronc_commun_UCKK.md",
+      "sha256": "af61c729f3d8d9ee4ee4ce64aeaacb35d95eba7df25b87c67970be2e0f90f552",
+      "taille_octets": 52245
+    },
+    {
+      "nom": "LISEZ_MOI.md",
+      "sha256": "614f129bf76819e4b159a16c30d0e239fa50be7a30db2180219982248af13406",
+      "taille_octets": 1844
+    }
+  ]
+}

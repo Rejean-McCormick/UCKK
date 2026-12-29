@@ -1,0 +1,1272 @@
+{
+  "schema": "uckk.index-production-cours.v1",
+  "date": "2026-12-28",
+  "langue": "fr",
+  "statut": "Document de travail — non canonique",
+  "matrice_reference": "../matrice_editoriale_UCKK.json",
+  "matrice_sha256": "a890c689e0c792ab79bdf5afcb6699b70a74cb863e237d611575dfbe76d5d8ff",
+  "nombre_cours": 71,
+  "nombre_lecons": 213,
+  "nombre_ressources_distinctes": 136,
+  "nombre_correspondances": 263,
+  "mots_approximatifs": 75286,
+  "cours": [
+    {
+      "code": "UCKK-TC101",
+      "voie": "TC",
+      "titre": "Cartographie des idées avec l’IA",
+      "fichier": "TC/UCKK-TC101.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-001",
+        "R-002",
+        "R-003",
+        "R-004",
+        "R-005"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1365,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "6760599f780d9b403f9a0b39f33d812b642d256c20e2d642bf03d0ea030dd9e8"
+    },
+    {
+      "code": "UCKK-TC102",
+      "voie": "TC",
+      "titre": "Intelligence collective, expertise située et décision légitime",
+      "fichier": "TC/UCKK-TC102.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-006",
+        "R-007",
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-011"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1364,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "ae3bf62f44aa9776c36ea49fd6c0d00e2087f2a5d9caa37bca3a13c716e6c22c"
+    },
+    {
+      "code": "UCKK-TC103",
+      "voie": "TC",
+      "titre": "Agitation institutionnelle et mesure de l’utilité réelle",
+      "fichier": "TC/UCKK-TC103.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-012",
+        "R-013",
+        "R-014",
+        "R-015",
+        "R-016",
+        "R-017"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1335,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "728858f218838e809eef1fbaf55eb13ded0d5a481ed2243b372a7e64713d9491"
+    },
+    {
+      "code": "UCKK-TC104",
+      "voie": "TC",
+      "titre": "Société des flux : argent, information et pouvoir",
+      "fichier": "TC/UCKK-TC104.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-018",
+        "R-019",
+        "R-020",
+        "R-021",
+        "R-017",
+        "R-022"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1361,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "47a9150725c0ef659f206fdaf4b06579eefdc82fde6e092327d7c51453be3d40"
+    },
+    {
+      "code": "UCKK-TC105",
+      "voie": "TC",
+      "titre": "Fiction fondatrice, vérité morale et récits symboliques",
+      "fichier": "TC/UCKK-TC105.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-023",
+        "R-024",
+        "R-025",
+        "R-026",
+        "R-027",
+        "R-028"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1427,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "a9fec9ce9f1cd7381eb815dad6ca42492d626b6856caa7200fa72b2060e74773"
+    },
+    {
+      "code": "UCKK-TC106",
+      "voie": "TC",
+      "titre": "Mobilisation multi-corridor et coopération pratique",
+      "fichier": "TC/UCKK-TC106.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-029",
+        "R-030",
+        "R-031",
+        "R-010",
+        "R-032",
+        "R-026"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1406,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "d32d8015758ddcd241379736dd4f602d8142671ffd8cce04043b122c3de3e287"
+    },
+    {
+      "code": "UCKK-TC107",
+      "voie": "TC",
+      "titre": "Introduction à kOA : connaissance, décision, action, mémoire",
+      "fichier": "TC/UCKK-TC107.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-033",
+        "R-034",
+        "R-035",
+        "R-036",
+        "R-037",
+        "R-038"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1444,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "9710090bef9223c50dd5cd9b07e6adb8f002fb97a00af78c5d950f1e38a5e60d"
+    },
+    {
+      "code": "UCKK-TC108",
+      "voie": "TC",
+      "titre": "Éthique, intégrité et Inquisiteur méthodologique",
+      "fichier": "TC/UCKK-TC108.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-039",
+        "R-040",
+        "R-041",
+        "R-042",
+        "R-016",
+        "R-043"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1430,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "f02fd21ba58fe7432c24c2415117ea71ed729d57155b76cc7c0593e1fcd3d27e"
+    },
+    {
+      "code": "UCKK-TC109",
+      "voie": "TC",
+      "titre": "Défis publics et théâtre responsable",
+      "fichier": "TC/UCKK-TC109.md",
+      "fiche_registre": "Entrée minimale",
+      "couverture_documentaire": "Partielle",
+      "ressources": [
+        "R-041",
+        "R-039",
+        "R-026",
+        "R-044",
+        "R-045",
+        "R-028"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1417,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "8492db95e308484afd980463d5c6850da9834b9e14372eaa03e4ddca1dcb8b24"
+    },
+    {
+      "code": "UCKK-TC110",
+      "voie": "TC",
+      "titre": "Assemblées, délibération et mémoire collective",
+      "fichier": "TC/UCKK-TC110.md",
+      "fiche_registre": "Entrée minimale",
+      "couverture_documentaire": "Partielle",
+      "ressources": [
+        "R-041",
+        "R-039",
+        "R-011",
+        "R-010",
+        "R-046",
+        "R-016"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1418,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "859116f327edcee87b527f2918c5897f18598db0dcf9eeb3e4b54e8429b1d4ed"
+    },
+    {
+      "code": "UCKK-GJS101",
+      "voie": "GJS",
+      "titre": "Cartographie du Grand Jeu",
+      "fichier": "GJS/UCKK-GJS101.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-047",
+        "R-048",
+        "R-049"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1005,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "4671cc840e8d882ed66d65c016fa18df7b5facecb6145235f84fb67a79c6be48"
+    },
+    {
+      "code": "UCKK-GJS102",
+      "voie": "GJS",
+      "titre": "Rouages de la société",
+      "fichier": "GJS/UCKK-GJS102.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-050",
+        "R-051",
+        "R-052",
+        "R-018"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1023,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "37eb6b6eb155c2dd2bdf558bc922ad2753cf03fbfc8149c7b822aee9c02a5604"
+    },
+    {
+      "code": "UCKK-GJS103",
+      "voie": "GJS",
+      "titre": "Performance stratégique",
+      "fichier": "GJS/UCKK-GJS103.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Partielle",
+      "ressources": [
+        "R-053",
+        "R-054",
+        "R-055"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 982,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "e0fc72522ddc29f0f3ae595656ffb03490085e39decae03d9de5051b350a2df9"
+    },
+    {
+      "code": "UCKK-GJS104",
+      "voie": "GJS",
+      "titre": "Enquête inquisitoriale",
+      "fichier": "GJS/UCKK-GJS104.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-056",
+        "R-015",
+        "R-046",
+        "R-057"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 955,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "34314a17c5ad17a9d17edcc8db6cafd7efa643fa386f03d2ac4afc69f49ac15f"
+    },
+    {
+      "code": "UCKK-GJS105",
+      "voie": "GJS",
+      "titre": "Intelligence collective et assemblées",
+      "fichier": "GJS/UCKK-GJS105.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-041",
+        "R-009",
+        "R-058",
+        "R-006"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1001,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "8a63a4f183512fdb7e2766b246e9ac09d11747ca92252350191da3c35e3aca5a"
+    },
+    {
+      "code": "UCKK-GJS106",
+      "voie": "GJS",
+      "titre": "Théâtre public et médias vivants",
+      "fichier": "GJS/UCKK-GJS106.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-026",
+        "R-024",
+        "R-059"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 972,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "b6d7d6957fd6db9c423964f5d270e5d652b3f80cfc8707357ddacba0e2c653aa"
+    },
+    {
+      "code": "UCKK-GJS107",
+      "voie": "GJS",
+      "titre": "Architecture d’opportunités",
+      "fichier": "GJS/UCKK-GJS107.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-054",
+        "R-057",
+        "R-055"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 968,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "cb182f849999524a076838c4716833c3e6d9c82887c96ea49f9a063015cd760f"
+    },
+    {
+      "code": "UCKK-GJS108",
+      "voie": "GJS",
+      "titre": "Changer les règles",
+      "fichier": "GJS/UCKK-GJS108.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-060",
+        "R-061",
+        "R-062",
+        "R-063"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 986,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "79315c30908ee72a74c5466d61c84960c504ff8183d5416baca45c57a88f16d5"
+    },
+    {
+      "code": "UCKK-SP201",
+      "voie": "SP",
+      "titre": "Pouvoirs diffus : État, médias, réseaux, code et religion",
+      "fichier": "SP/UCKK-SP201.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-119",
+        "R-120",
+        "R-121",
+        "R-122"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1054,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "e2d06e4549d80756e8b90f131753fa7b51eac3717adc1a79e8e97799fe7193c3"
+    },
+    {
+      "code": "UCKK-SP202",
+      "voie": "SP",
+      "titre": "SmartVote, EkoH et gouvernance pondérée",
+      "fichier": "SP/UCKK-SP202.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-009",
+        "R-088",
+        "R-011",
+        "R-123"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1015,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "1407674487d783910b1bb53e0597c6a33df43ecbefbe022efec93945bae8803d"
+    },
+    {
+      "code": "UCKK-SP203",
+      "voie": "SP",
+      "titre": "Intelligence collective, expertise située et décision légitime",
+      "fichier": "SP/UCKK-SP203.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-124",
+        "R-088",
+        "R-041",
+        "R-046"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1008,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "489633a96f15f4aff0d2dd57d835c12f629333ee7afcc11b0f49e47e9337be15"
+    },
+    {
+      "code": "UCKK-SP204",
+      "voie": "SP",
+      "titre": "Guerre, gouvernance et diplomatie d’exécution",
+      "fichier": "SP/UCKK-SP204.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Partielle",
+      "ressources": [
+        "R-125",
+        "R-120",
+        "R-058"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1048,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "ae8c23dd851fb2db7004dd8ecc93638f7046ca43ade166ccd66ca96a5ba9e056"
+    },
+    {
+      "code": "UCKK-SP205",
+      "voie": "SP",
+      "titre": "Institutions politiques et Grand Jeu social",
+      "fichier": "SP/UCKK-SP205.md",
+      "fiche_registre": "Description courte",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-060",
+        "R-049",
+        "R-120"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 985,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "ee27cc0f2be499352eaeb722378a3d8be64cf9fcebc1d0925391be43dc3e6615"
+    },
+    {
+      "code": "UCKK-SP206",
+      "voie": "SP",
+      "titre": "Assemblées, règles et décisions collectives",
+      "fichier": "SP/UCKK-SP206.md",
+      "fiche_registre": "Description courte",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-041",
+        "R-058",
+        "R-126"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 947,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "71787dd3d1aee5a78faa6c1a7d23c183fb6cc361f432eadff0bad08a268c472e"
+    },
+    {
+      "code": "UCKK-SP207",
+      "voie": "SP",
+      "titre": "Réforme des règles du jeu",
+      "fichier": "SP/UCKK-SP207.md",
+      "fiche_registre": "Description courte",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-061",
+        "R-127",
+        "R-062",
+        "R-015"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 956,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "cd07184b4c7f0eebe6d888ed84990a2b504d30bd8a2f6b283085d69e0fba2c03"
+    },
+    {
+      "code": "UCKK-SP251",
+      "voie": "SP",
+      "titre": "Le Bouffon, le Roi et la critique symbolique du pouvoir",
+      "fichier": "SP/UCKK-SP251.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-026",
+        "R-024",
+        "R-128",
+        "R-129"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 994,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "bbc3cb5621b57a8a592297f3b38b38b589c3d7c32f19265766e5e558d74e145c"
+    },
+    {
+      "code": "UCKK-SP252",
+      "voie": "SP",
+      "titre": "Mobilisation multi-corridor et coopération pratique",
+      "fichier": "SP/UCKK-SP252.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Partielle",
+      "ressources": [
+        "R-031",
+        "R-030",
+        "R-043",
+        "R-029"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 968,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "564d48e38392fbb4d3e28d09c025c866d4e4d5e1ae80dd1330b2a85c954085eb"
+    },
+    {
+      "code": "UCKK-SP253",
+      "voie": "SP",
+      "titre": "Gouvernance des plateformes",
+      "fichier": "SP/UCKK-SP253.md",
+      "fiche_registre": "Description courte",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-052",
+        "R-123",
+        "R-051",
+        "R-105"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1091,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "f2d4c9b1119bbeeef7db18fa88b792bfd9721db331509cacb17d65597540b899"
+    },
+    {
+      "code": "UCKK-SP254",
+      "voie": "SP",
+      "titre": "Non-domination, transparence et vie privée",
+      "fichier": "SP/UCKK-SP254.md",
+      "fiche_registre": "Description courte",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-046",
+        "R-039",
+        "R-105",
+        "R-126"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1173,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "9317afac1841af83c3de29add7b211364fbc47c8b7a5ce6bfa98f67da7612d26"
+    },
+    {
+      "code": "UCKK-SP399",
+      "voie": "SP",
+      "titre": "Dossier de passage : réforme du Grand Jeu politique",
+      "fichier": "SP/UCKK-SP399.md",
+      "fiche_registre": "Description courte",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-056",
+        "R-048",
+        "R-061",
+        "R-062"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1213,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "d7b314561405584b4902a5b4e3fa03efa270e4d0e31402e1de9a80591b44b9e3"
+    },
+    {
+      "code": "UCKK-EC201",
+      "voie": "EC",
+      "titre": "Société des flux : argent, information et pouvoir",
+      "fichier": "EC/UCKK-EC201.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-021",
+        "R-130",
+        "R-020",
+        "R-018"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1051,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "10e9613a5961fe41aaf1de40e9b68e02be08ce2c015aeede2490ddb34c21d1d0"
+    },
+    {
+      "code": "UCKK-EC202",
+      "voie": "EC",
+      "titre": "Capitalisme, extraction et contre-pouvoirs",
+      "fichier": "EC/UCKK-EC202.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-019",
+        "R-130",
+        "R-020",
+        "R-063"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1022,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "bc32de22e1412fc8fb1c4c65dfd23ebf34d9fc58a51ec22ff51cf8f29ccf6cea"
+    },
+    {
+      "code": "UCKK-EC203",
+      "voie": "EC",
+      "titre": "IA, erreurs, emploi et moyens de production",
+      "fichier": "EC/UCKK-EC203.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Partielle",
+      "ressources": [
+        "R-131",
+        "R-132",
+        "R-073",
+        "R-130"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1023,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "46dd939348a843a5b5361118277bd3e3226aeb25b124fded85d8fc97cc6747a2"
+    },
+    {
+      "code": "UCKK-EC251",
+      "voie": "EC",
+      "titre": "Éducation ouverte et légitimité sociale",
+      "fichier": "EC/UCKK-EC251.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-133",
+        "R-134",
+        "R-113",
+        "R-051"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1024,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "36529dd72178489dd94b7ca2c8a90c1f986432022e4bc4185ebaef44a6f3d853"
+    },
+    {
+      "code": "UCKK-IS201",
+      "voie": "IS",
+      "titre": "Boucles de rétroaction clinique et apprentissage institutionnel",
+      "fichier": "IS/UCKK-IS201.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Partielle",
+      "ressources": [
+        "R-116",
+        "R-167",
+        "R-015"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 894,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "0f7a94c06e7871c223e7b2c864cdb05d25ab365f98438ab9708d4f4e1701f91b"
+    },
+    {
+      "code": "UCKK-IS202",
+      "voie": "IS",
+      "titre": "Éducation ouverte et mobilité sociale",
+      "fichier": "IS/UCKK-IS202.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-133",
+        "R-134",
+        "R-003",
+        "R-113"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 929,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "3e56ee66e468b37ba73277f8d8a902acbcfd07889f4eb3d2ef2c5ea99b48bf89"
+    },
+    {
+      "code": "UCKK-IS203",
+      "voie": "IS",
+      "titre": "Agitation institutionnelle et utilité réelle",
+      "fichier": "IS/UCKK-IS203.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-012",
+        "R-168",
+        "R-015",
+        "R-043"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 924,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "e5bd9f65e12f945ab34e45335644b21751826c5662b8ede824260c98e59c0c42"
+    },
+    {
+      "code": "UCKK-KOA101",
+      "voie": "KOA",
+      "titre": "Introduction à l’écosystème digital kOA",
+      "fichier": "KOA/UCKK-KOA101.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-033",
+        "R-064",
+        "R-065",
+        "R-037"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 987,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "1ca795070ed36ba4745fcae7832582b56622928c06b571a06ba29f58540b627d"
+    },
+    {
+      "code": "UCKK-KOA102",
+      "voie": "KOA",
+      "titre": "Systèmes sociotechniques et Grand Jeu numérique",
+      "fichier": "KOA/UCKK-KOA102.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-036",
+        "R-066",
+        "R-020",
+        "R-065"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 950,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "0cb2fad5735f5bdb97e4fb1dfe3a25e14f3ceacc213bbc53e8c3358acfac686a"
+    },
+    {
+      "code": "UCKK-KOA103",
+      "voie": "KOA",
+      "titre": "Plateformes, rôles, permissions et gouvernance",
+      "fichier": "KOA/UCKK-KOA103.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-067",
+        "R-036",
+        "R-068"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 910,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "5b2573d6b00e57d6823734d94b858ce3e650d857eb89b42804443e138d0134a8"
+    },
+    {
+      "code": "UCKK-KOA104",
+      "voie": "KOA",
+      "titre": "Sémantique, graphes de connaissance et sens structuré",
+      "fichier": "KOA/UCKK-KOA104.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-069",
+        "R-070",
+        "R-071"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 957,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "8c2bc2844d8a50ca2b7ed6269cb786cb40c6f8345de701898f0ca57b4297f19c"
+    },
+    {
+      "code": "UCKK-KOA105",
+      "voie": "KOA",
+      "titre": "IA comme outil d’analyse, jamais comme autorité finale",
+      "fichier": "KOA/UCKK-KOA105.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-072",
+        "R-073",
+        "R-074"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 947,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "b2aae3467981bcead787d7c98518645add827406e219ecaff352ce188cf2c3db"
+    },
+    {
+      "code": "UCKK-KOA201",
+      "voie": "KOA",
+      "titre": "Kristals : connaissance vérifiable et artefacts sémantiques",
+      "fichier": "KOA/UCKK-KOA201.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-075",
+        "R-076",
+        "R-077"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 925,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "6de3a942b17148acb56dc3191e0c13bce27645cdb928f5dd5f7a1180207ab850"
+    },
+    {
+      "code": "UCKK-KOA202",
+      "voie": "KOA",
+      "titre": "SemantiK Architect : architecture du sens",
+      "fichier": "KOA/UCKK-KOA202.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-078",
+        "R-069",
+        "R-070"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 850,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "e1c09598cb2f0d5d6ccd163e624c0a8f21d0783fe2a341723cf2e176212eb5b3"
+    },
+    {
+      "code": "UCKK-KOA203",
+      "voie": "KOA",
+      "titre": "SenTient : ambiguïté, propositions incertaines et validation",
+      "fichier": "KOA/UCKK-KOA203.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-079",
+        "R-080",
+        "R-081"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 853,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "e0eeefa5c3c5cd301e4110d07ee298d0265e535e770de518d1b4e8e984ad99e8"
+    },
+    {
+      "code": "UCKK-KOA204",
+      "voie": "KOA",
+      "titre": "Provenance, preuve, contexte et traçabilité",
+      "fichier": "KOA/UCKK-KOA204.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-082",
+        "R-077",
+        "R-083"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 902,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "6a089750474affd9c92f64ea5ca582f7f6769ad5adea6a769b14bb356d1e8f9f"
+    },
+    {
+      "code": "UCKK-KOA205",
+      "voie": "KOA",
+      "titre": "Konnaxion : espace public de contribution et collaboration",
+      "fichier": "KOA/UCKK-KOA205.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Partielle",
+      "ressources": [
+        "R-084",
+        "R-007",
+        "R-085"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 886,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "e3c60813cd177a303e05a65ae2a01195a7a676ef94b20d5a352fd4f1c852e970"
+    },
+    {
+      "code": "UCKK-KOA206",
+      "voie": "KOA",
+      "titre": "ethiKos : délibération structurée et décision civique",
+      "fichier": "KOA/UCKK-KOA206.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-086",
+        "R-087",
+        "R-010"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 906,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "7c1a42edce1224c1613aea632a045a71e8f0f56cccd53a006389deaddc916b7f"
+    },
+    {
+      "code": "UCKK-KOA207",
+      "voie": "KOA",
+      "titre": "EkoH : expertise, éthique et crédibilité située",
+      "fichier": "KOA/UCKK-KOA207.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-088",
+        "R-008",
+        "R-089"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 897,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "faaf38a601d1bf1b5f2b1976aef547d41e8b965ed1dee2ba353b3fd8e4cf9f14"
+    },
+    {
+      "code": "UCKK-KOA208",
+      "voie": "KOA",
+      "titre": "Smart Vote : lectures brutes, pondérées et comparables",
+      "fichier": "KOA/UCKK-KOA208.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-009",
+        "R-007",
+        "R-090"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 912,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "575b884802fd393c5a177caa83365eaffff69c69fbf9e2c91ecc964a1692cf8d"
+    },
+    {
+      "code": "UCKK-KOA209",
+      "voie": "KOA",
+      "titre": "Orgo : tâches, cases, responsabilités et exécution gouvernée",
+      "fichier": "KOA/UCKK-KOA209.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-091",
+        "R-092",
+        "R-087"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 852,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "a34e4f23e0238874426427a3cc49aa1904237b56a755d25a6691c737afb4067d"
+    },
+    {
+      "code": "UCKK-KOA210",
+      "voie": "KOA",
+      "titre": "Workflows, gates, escalades et clôture",
+      "fichier": "KOA/UCKK-KOA210.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-093",
+        "R-068",
+        "R-094"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 856,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "a9fd4105aa0d14f2c7eee45bd245a0c93274bd8e750f407b8383955aaf753260"
+    },
+    {
+      "code": "UCKK-KOA211",
+      "voie": "KOA",
+      "titre": "SwarmCraft : coordination distribuée humains-agents-outils",
+      "fichier": "KOA/UCKK-KOA211.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Partielle",
+      "ressources": [
+        "R-095",
+        "R-074",
+        "R-091"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 874,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "17475c91c19c26864b89d2e5e15e668c8709eb9b6657c5ad45267d84026b9bf9"
+    },
+    {
+      "code": "UCKK-KOA301",
+      "voie": "KOA",
+      "titre": "Mémoire institutionnelle et apprentissage réutilisable",
+      "fichier": "KOA/UCKK-KOA301.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-096",
+        "R-097",
+        "R-098"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 983,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "8c8a484c8cc07099b7b649198b839f7712cee5cb2beab73615900078982f2e76"
+    },
+    {
+      "code": "UCKK-KOA302",
+      "voie": "KOA",
+      "titre": "Runtime Packs, Kristal Exchange et distribution hors ligne",
+      "fichier": "KOA/UCKK-KOA302.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-099",
+        "R-100",
+        "R-101"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1020,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "4b9ab334495f404c3c06a06bfcd98ed83a5a0507cc0a28e81d51961880663e98"
+    },
+    {
+      "code": "UCKK-KOA303",
+      "voie": "KOA",
+      "titre": "Archives vivantes, post-mortems et mise à jour du canon",
+      "fichier": "KOA/UCKK-KOA303.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-083",
+        "R-096",
+        "R-102"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 999,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "a36b8cf60cee701b9ab41d73261a55cd25ce4da08868e158d6b3cc891ef037a1"
+    },
+    {
+      "code": "UCKK-KOA304",
+      "voie": "KOA",
+      "titre": "Résilience hors ligne, fail-closed integrity et souveraineté numérique",
+      "fichier": "KOA/UCKK-KOA304.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-100",
+        "R-103",
+        "R-104"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1012,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "63e1e7d1627c33b9e0e95382bc5e0265f790dcb0fc56a3ae8174dcf232ebf016"
+    },
+    {
+      "code": "UCKK-KOA305",
+      "voie": "KOA",
+      "titre": "Sécurité, auditabilité et non-domination",
+      "fichier": "KOA/UCKK-KOA305.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-067",
+        "R-105",
+        "R-073"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 996,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "e8811766f1ab7a6e85b6dcbc9a148be0fa24b1883e6d6ee0d8efbdb1a34efd7b"
+    },
+    {
+      "code": "UCKK-KOA306",
+      "voie": "KOA",
+      "titre": "Infrastructure distribuée et Kristal Farms",
+      "fichier": "KOA/UCKK-KOA306.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-106",
+        "R-107",
+        "R-108"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1022,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "d9539dd42e40ae8c1ca7cbcaf85bba54fe517f20fc1977caeaf18681b8e9abd5"
+    },
+    {
+      "code": "UCKK-KOA307",
+      "voie": "KOA",
+      "titre": "Mimic vs Annex : intégration sans contamination",
+      "fichier": "KOA/UCKK-KOA307.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Partielle",
+      "ressources": [
+        "R-109",
+        "R-036",
+        "R-105"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1067,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "3890c909dd7081bc1d0c036c5778e6186f74657b9893b1694a45e2eaa7feacaf"
+    },
+    {
+      "code": "UCKK-KOA308",
+      "voie": "KOA",
+      "titre": "Design d’un écosystème de systèmes",
+      "fichier": "KOA/UCKK-KOA308.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-064",
+        "R-036",
+        "R-037"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1028,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "5c1daca3b0ff737796254c9e394d09424878fa1017d71f3eb446d3265da8a8e4"
+    },
+    {
+      "code": "UCKK-KOA309",
+      "voie": "KOA",
+      "titre": "Déploiement local-global : du pilote communautaire au réseau fédéré",
+      "fichier": "KOA/UCKK-KOA309.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-110",
+        "R-111",
+        "R-112"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1024,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "889177d15cc0f21fe0f6d107006a33fb2deba7dbabd67277c9de267f4ab9c47a"
+    },
+    {
+      "code": "UCKK-KOA399",
+      "voie": "KOA",
+      "titre": "Projet intégrateur : déployer un mini-écosystème kOA",
+      "fichier": "KOA/UCKK-KOA399.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Partielle",
+      "ressources": [
+        "R-064",
+        "R-094",
+        "R-113"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1116,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "6c3640500357b2e4db34e1b43d33a473d7e3c112f82ceec067baef4be1944101"
+    },
+    {
+      "code": "UCKK-AS201",
+      "voie": "AS",
+      "titre": "Résilience et efficacité des systèmes sociotechniques",
+      "fichier": "AS/UCKK-AS201.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-013",
+        "R-015",
+        "R-100"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1135,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "db76f78021788311bd3d6d0d3c86f64509cb982b58dc2ed734a2ca07953c3f0c"
+    },
+    {
+      "code": "UCKK-AS202",
+      "voie": "AS",
+      "titre": "Kristals : connaissance vérifiable et artefacts sémantiques",
+      "fichier": "AS/UCKK-AS202.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-075",
+        "R-077",
+        "R-099"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1182,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "9b08dfbb974e3a8b5f12bbb53065232db81823f45ebb743b056791fdc619cba9"
+    },
+    {
+      "code": "UCKK-AS203",
+      "voie": "AS",
+      "titre": "Systèmes déterministes et IA générative",
+      "fichier": "AS/UCKK-AS203.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-114",
+        "R-103",
+        "R-074"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1124,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "22a4035c968170cd9772b161b26a01e48cbdae817bc07a2efecb385d4e2341e3"
+    },
+    {
+      "code": "UCKK-AS204",
+      "voie": "AS",
+      "titre": "Développement doc-first avec IA",
+      "fichier": "AS/UCKK-AS204.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-002",
+        "R-115",
+        "R-098"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1180,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "74207662df270fb371cb3a67b6052f68c6c3e69f7381e545222a3610c8d5e0d8"
+    },
+    {
+      "code": "UCKK-AS205",
+      "voie": "AS",
+      "titre": "Écosystème numérique kOA : de la connaissance à l’action",
+      "fichier": "AS/UCKK-AS205.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-033",
+        "R-037",
+        "R-096"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1174,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "54635f5a4e20229b77e71440950b8acf3d8687251524e60fbb8275513e0fe6cd"
+    },
+    {
+      "code": "UCKK-AS206",
+      "voie": "AS",
+      "titre": "Systèmes d’exploitation sociotechniques",
+      "fichier": "AS/UCKK-AS206.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-034",
+        "R-065",
+        "R-091"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1138,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "fa0d40ee86bbdf6d52c39434e8d43397d31bd969799110473edc0bf009bce392"
+    },
+    {
+      "code": "UCKK-AS251",
+      "voie": "AS",
+      "titre": "Boucles de rétroaction clinique et apprentissage institutionnel",
+      "fichier": "AS/UCKK-AS251.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Partielle",
+      "ressources": [
+        "R-116",
+        "R-117",
+        "R-118"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1240,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "406b2e410e565f47d31ff13f7de4e53d5c097a282754c34c767e074293daf666"
+    },
+    {
+      "code": "UCKK-AS252",
+      "voie": "AS",
+      "titre": "Agitation institutionnelle et mesure de l’utilité réelle",
+      "fichier": "AS/UCKK-AS252.md",
+      "fiche_registre": "Complète",
+      "couverture_documentaire": "Forte",
+      "ressources": [
+        "R-012",
+        "R-014",
+        "R-015"
+      ],
+      "lecons": 3,
+      "mots_approximatifs": 1204,
+      "statut": "Rédaction V1 à valider",
+      "sha256": "218f13e918dc3f6a732802a65cedae7005851a03e67738ffda982da69d720d67"
+    }
+  ]
+}

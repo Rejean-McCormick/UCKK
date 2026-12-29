@@ -1,0 +1,31 @@
+{
+  "schema": "uckk.diagnostic.rapprochement-local.v1",
+  "date": "2026-12-29",
+  "destination": "docs/production-contenus/mediatheque-v3/rapprochement-local",
+  "statut": "Diagnostic en lecture seule des données Moodle; code revu statiquement, non exécuté",
+  "manifeste_v3_sha256": "21d93749ed8d95c99ac6d5b1f72a38b5977abb79acb8de0c3afb67327bc1d79c",
+  "modifie_moodle": false,
+  "modifie_ops_console": false,
+  "fichiers": [
+    {
+      "fichier": "AUDIT_IMPORTATEURS.md",
+      "sha256": "de3a881341046c9a6dc2b15780c8f3ffe04aca7a143ce1682f1b9eb5869ca3a2",
+      "octets": 4808
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "sha256": "2d3c49a644ffdcb8a5e5332627905484c2947cf49f589d90bda9df07751f8041",
+      "octets": 4729
+    },
+    {
+      "fichier": "RAPPROCHER_MEDIATHEQUE.ps1",
+      "sha256": "8117ad39af8170bf5fe258747b07b7959c4d1635dc22f34baef4aaf568353e87",
+      "octets": 4229
+    },
+    {
+      "fichier": "rapprocher_mediatheque.php",
+      "sha256": "d127ef45ef573e92e26d76c8d2bbf0c88f538016270c479e440b47f1ea011ea8",
+      "octets": 17801
+    }
+  ]
+}

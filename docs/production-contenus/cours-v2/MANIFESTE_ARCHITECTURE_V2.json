@@ -1,0 +1,203 @@
+{
+  "schema": "uckk.manifeste-architecture-v2.1",
+  "date": "2026-12-29",
+  "destination": "docs/production-contenus/cours-v2",
+  "description": "Chantier 03 approfondi V2",
+  "matrice_sha256": "a890c689e0c792ab79bdf5afcb6699b70a74cb863e237d611575dfbe76d5d8ff",
+  "manifeste_v1_sha256": "a791947cc776aebe9c247810e52439de15ea7cd9e4efdbf08bfe28d766505f2b",
+  "manifeste_tc_v2_sha256": "f962f26eeb9e9045be7c5f9888bda3c7618f8f64178d30932503da33810938ba",
+  "manifeste_societe_v2_sha256": "19314f68c6208fab13e582a26942c22f84c77daa84c9be892953fdf9ac497214",
+  "registre_modifie": false,
+  "v1_modifiee": false,
+  "tc_v2_modifiee": false,
+  "societe_v2_modifiee": false,
+  "import_moodle": false,
+  "deploiement": false,
+  "fichiers": [
+    {
+      "fichier": "KOA/UCKK-KOA101.md",
+      "sha256": "227af3a6776ffa1472a01ed411529c71e4cecdbfb259b7976be8fc4559b5b13b",
+      "octets": 24063
+    },
+    {
+      "fichier": "KOA/UCKK-KOA102.md",
+      "sha256": "7ebba820c0f23b9f59bcbaa9f5b4d638a1add3df6b4099ecd1aeee0781b2b01f",
+      "octets": 23342
+    },
+    {
+      "fichier": "KOA/UCKK-KOA103.md",
+      "sha256": "3b41c23566d43d928ad5aa57afcde3b60fac96bffd64f13fd5877f85f6f2921a",
+      "octets": 22122
+    },
+    {
+      "fichier": "KOA/UCKK-KOA104.md",
+      "sha256": "b28125372cb33b8ffaf6427cdb3301631fbc4be9cc1edbefa2d5e09199a5ecdb",
+      "octets": 21960
+    },
+    {
+      "fichier": "KOA/UCKK-KOA105.md",
+      "sha256": "dcdd20b575161b249e20d57bd1210ad60162b2469e360f5ecbc85fc6294406d7",
+      "octets": 21947
+    },
+    {
+      "fichier": "KOA/UCKK-KOA201.md",
+      "sha256": "662315d72aab8c1c8d056113c16573c641b8c8ee4eb6579e64b831b6da10a2c3",
+      "octets": 21730
+    },
+    {
+      "fichier": "KOA/UCKK-KOA202.md",
+      "sha256": "4692e81b4420a8fa6c28ece571bf62c8a813c8bfbe7241eb20e53298286f484d",
+      "octets": 22334
+    },
+    {
+      "fichier": "KOA/UCKK-KOA203.md",
+      "sha256": "71dfd39189ffaa7345ca237a13b33e0418229f6631ea3849682e42feaaa798ef",
+      "octets": 21991
+    },
+    {
+      "fichier": "KOA/UCKK-KOA204.md",
+      "sha256": "1daf2cca98fd99217164cd5ed5630341732d7c43c04c4f562ea8ff510b64730c",
+      "octets": 21451
+    },
+    {
+      "fichier": "KOA/UCKK-KOA205.md",
+      "sha256": "bb8fc872c94eb8b28736bc6c8f8d2be1e163d77cfd7c16e30218c4084d72ee49",
+      "octets": 25448
+    },
+    {
+      "fichier": "KOA/UCKK-KOA206.md",
+      "sha256": "2d1a797b84b0202d9f3a6ed477389c7a8119e2df64a899227313dd2096128bcb",
+      "octets": 24728
+    },
+    {
+      "fichier": "KOA/UCKK-KOA207.md",
+      "sha256": "f6f89ccb8b25e864baf472ba40d5688116d012d4e52e33fe622f065ab8dd8098",
+      "octets": 24718
+    },
+    {
+      "fichier": "KOA/UCKK-KOA208.md",
+      "sha256": "f84b9d6e4ad66e771f391647234bdcfa095f0be08e9cfe980a467745465ca062",
+      "octets": 23708
+    },
+    {
+      "fichier": "KOA/UCKK-KOA209.md",
+      "sha256": "eb917c0179d60842954f43a6a9d24166a645d53e02af9f569d987ad5626599b2",
+      "octets": 25017
+    },
+    {
+      "fichier": "KOA/UCKK-KOA210.md",
+      "sha256": "dcd50321ec1bba7f3fa136d049cd7528c13ee6f2875163d46b54c58604e9ce89",
+      "octets": 24852
+    },
+    {
+      "fichier": "KOA/UCKK-KOA211.md",
+      "sha256": "fd9c24069eab5e83ee11e826de1d655513c7dfb935df9be1d56ec358770d7ba9",
+      "octets": 29032
+    },
+    {
+      "fichier": "KOA/UCKK-KOA301.md",
+      "sha256": "2f822ac18a2effc4f6c8e66ff13e172b30965b5458783ee029ea973ba822f187",
+      "octets": 29294
+    },
+    {
+      "fichier": "KOA/UCKK-KOA302.md",
+      "sha256": "6a38fc3f45769410a6d5d242443decdb64a4959e50b87d15faa70a09d7475e14",
+      "octets": 28792
+    },
+    {
+      "fichier": "KOA/UCKK-KOA303.md",
+      "sha256": "624e9072edfc4b05e1a3c3cb93d4b33458535d9c1fa405f9d3d49a035a713848",
+      "octets": 23929
+    },
+    {
+      "fichier": "KOA/UCKK-KOA304.md",
+      "sha256": "d6a5b31447f15992746312346f0cac15dce202bcead3732d2cef569239727d15",
+      "octets": 24247
+    },
+    {
+      "fichier": "KOA/UCKK-KOA305.md",
+      "sha256": "89711b28cdfbff0a8a1982069c505649513d30994d63c7eef76c4c6988e5407e",
+      "octets": 24339
+    },
+    {
+      "fichier": "KOA/UCKK-KOA306.md",
+      "sha256": "8a88e669b13d9463d89b8cef8b6b9dbc5863a4fb5e064afc587d046640293c78",
+      "octets": 24564
+    },
+    {
+      "fichier": "KOA/UCKK-KOA307.md",
+      "sha256": "42ee6b0ad14b603278522100d220d1c278e1e03b39a73b8a6b4691d0873b5f53",
+      "octets": 24684
+    },
+    {
+      "fichier": "KOA/UCKK-KOA308.md",
+      "sha256": "0939c835aeca63e3459c325f99162d8a391e2dd9f5466c08d84eccf19b14bbd2",
+      "octets": 24200
+    },
+    {
+      "fichier": "KOA/UCKK-KOA309.md",
+      "sha256": "74a1970a98833e94f5253232c2806b83b5bf2c9580bff5bf1cbd5e84fa0d0879",
+      "octets": 26541
+    },
+    {
+      "fichier": "KOA/UCKK-KOA399.md",
+      "sha256": "9be714f40daf6f1a966d4c81c14538a53f328ba052f29971e88b6fc0cef06f74",
+      "octets": 27046
+    },
+    {
+      "fichier": "AS/UCKK-AS201.md",
+      "sha256": "6aa1ac59e2508ca838d6d3ad05cfeb52c5d9b9a3d4d7d5f8576a84bddb48a2c2",
+      "octets": 23338
+    },
+    {
+      "fichier": "AS/UCKK-AS202.md",
+      "sha256": "1376803655c8442c73ef06752e02ec3a9f7abfd73b5b34ca009a22ec30be9aba",
+      "octets": 23265
+    },
+    {
+      "fichier": "AS/UCKK-AS203.md",
+      "sha256": "1f1d28c59ec8cf9e6dd32bcbdc45690e3c324d1fa77eb5be38d211c18bf8bf41",
+      "octets": 21253
+    },
+    {
+      "fichier": "AS/UCKK-AS204.md",
+      "sha256": "687e23442f7fb4f60afcd61798a4e4314ff593e19d34503a5f543d092ba03f77",
+      "octets": 22221
+    },
+    {
+      "fichier": "AS/UCKK-AS205.md",
+      "sha256": "369a3a3375222e920511854a83de54d71030c3d82aa19508a0a5f4b65bc79237",
+      "octets": 20810
+    },
+    {
+      "fichier": "AS/UCKK-AS206.md",
+      "sha256": "fa33c57febb3826ea667e2b50f304b6369645ce28cf1313d8a7758b3c0fdb4d6",
+      "octets": 20278
+    },
+    {
+      "fichier": "AS/UCKK-AS251.md",
+      "sha256": "3f8289814beefad4cc2c5aa9ab1562bf7851c048a2529dab57c1906601bdec50",
+      "octets": 22720
+    },
+    {
+      "fichier": "AS/UCKK-AS252.md",
+      "sha256": "5634aa0d9f713e4391be2f6962c4e49b3e1303a2a09160bd2930bb1a68e5e626",
+      "octets": 27842
+    },
+    {
+      "fichier": "INDEX_ARCHITECTURE_V2.md",
+      "sha256": "a49b21b8e8901f9fa9b17986161c464523b484e9c9938a4429552432b2886f38",
+      "octets": 9867
+    },
+    {
+      "fichier": "index_architecture_v2.json",
+      "sha256": "72e9856100d2495ff84fcabdb58b81eb444e98fdb82d6796c6c09e60e7c3c4e4",
+      "octets": 29549
+    },
+    {
+      "fichier": "SCHEMAS_ARCHITECTURE_V2.md",
+      "sha256": "dd770efa06a1a290b753c6fdaa3686c32349e12c9cc935324da9145d31140f23",
+      "octets": 27505
+    }
+  ]
+}

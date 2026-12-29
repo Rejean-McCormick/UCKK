@@ -1,0 +1,165 @@
+{
+  "schema": "uckk.manifeste-societe-v2.1",
+  "date": "2026-12-28",
+  "destination": "docs/production-contenus/cours-v2",
+  "description": "Chantier 02 approfondi V2",
+  "matrice_sha256": "a890c689e0c792ab79bdf5afcb6699b70a74cb863e237d611575dfbe76d5d8ff",
+  "manifeste_v1_sha256": "a791947cc776aebe9c247810e52439de15ea7cd9e4efdbf08bfe28d766505f2b",
+  "manifeste_tc_v2_sha256": "f962f26eeb9e9045be7c5f9888bda3c7618f8f64178d30932503da33810938ba",
+  "registre_modifie": false,
+  "v1_modifiee": false,
+  "tc_v2_modifiee": false,
+  "import_moodle": false,
+  "fichiers": [
+    {
+      "fichier": "GJS/UCKK-GJS101.md",
+      "sha256": "6901019b214410dc9c7a4ee40f8821fcdd4c20cee581860c4963a893a4f3b15f",
+      "octets": 27914
+    },
+    {
+      "fichier": "GJS/UCKK-GJS102.md",
+      "sha256": "03091cb88accf53f135ed6a41e48ec01ddbaf75e463ac76f504d0d82a3785742",
+      "octets": 27247
+    },
+    {
+      "fichier": "GJS/UCKK-GJS103.md",
+      "sha256": "799eb9176cc8998736150f1b40d7e1b40807b05355937f8af0112ee7fbc8b447",
+      "octets": 26444
+    },
+    {
+      "fichier": "GJS/UCKK-GJS104.md",
+      "sha256": "31f5461a5cd16614121c334da064860affeeb2addc396b459f601eb5e10a3cd5",
+      "octets": 26662
+    },
+    {
+      "fichier": "GJS/UCKK-GJS105.md",
+      "sha256": "ee1420dc5f54c9bba6d0ebfaff87bdba560726b4cb8e1f945ae31a78dab720f6",
+      "octets": 26863
+    },
+    {
+      "fichier": "GJS/UCKK-GJS106.md",
+      "sha256": "5303c2dc488d38aa7c074ad36f2ebee1ab4f363ddbdc71d3c559540374cda014",
+      "octets": 26706
+    },
+    {
+      "fichier": "GJS/UCKK-GJS107.md",
+      "sha256": "baa7b6ffca5d70e95dd6f1e97604c18cc39864fc4e87838b452c105c82be27f8",
+      "octets": 27163
+    },
+    {
+      "fichier": "GJS/UCKK-GJS108.md",
+      "sha256": "4bd498c000ae4753bd903500cb246904f9b1ebd6d439e40d3d0d4b5e51a0467b",
+      "octets": 24934
+    },
+    {
+      "fichier": "SP/UCKK-SP201.md",
+      "sha256": "e19d6a23951768e8a7ca3402e386e03761cebb1df497214f3853571261843ca6",
+      "octets": 27500
+    },
+    {
+      "fichier": "SP/UCKK-SP202.md",
+      "sha256": "fe639377690e1f6af6208d8fc21f295de9baba1d2bfcbbe96c47eb1f6ccffbb1",
+      "octets": 25337
+    },
+    {
+      "fichier": "SP/UCKK-SP203.md",
+      "sha256": "9edc85f9847dad5bcecca831484c24c15ac3497023ec03ed6cacc952260ddef0",
+      "octets": 25846
+    },
+    {
+      "fichier": "SP/UCKK-SP204.md",
+      "sha256": "8f14f85fe2c9c93d67088e8d8ab4c5b0009d20f2aeea1bf7b2a94a7b8ad7f5d4",
+      "octets": 27372
+    },
+    {
+      "fichier": "SP/UCKK-SP205.md",
+      "sha256": "53cfbec358a93c78ff3bbd2300742f96e4f6852cb860eb8c94685ea75c01153d",
+      "octets": 25649
+    },
+    {
+      "fichier": "SP/UCKK-SP206.md",
+      "sha256": "41d45620bd630a964c5a67ba2382b0a5fb1e80777b8214391d12cfab76d60801",
+      "octets": 25534
+    },
+    {
+      "fichier": "SP/UCKK-SP207.md",
+      "sha256": "f34faf9ac4b76c8f299a4c26b6b0aeca9594e5c2c8706ed5eb8ecfac8ed78583",
+      "octets": 26359
+    },
+    {
+      "fichier": "SP/UCKK-SP251.md",
+      "sha256": "847e4be373f7f73336a3b45f5ffd6f4ee35db81d37a243958a256004f58cb3f4",
+      "octets": 24350
+    },
+    {
+      "fichier": "SP/UCKK-SP252.md",
+      "sha256": "3faf95507a5a3312506e2cc7a58afe42bb81bd0d52f6459ce0ba650848bcc41c",
+      "octets": 24842
+    },
+    {
+      "fichier": "SP/UCKK-SP253.md",
+      "sha256": "45e0a0791cd87394b3b4c8c4cf93ea7eff494289e24eafb9c253def5b8fc2195",
+      "octets": 25726
+    },
+    {
+      "fichier": "SP/UCKK-SP254.md",
+      "sha256": "98f96660579afbb5130dd8e5d3780b6b6f86feeb0c1972ab5348ca041a98296b",
+      "octets": 26467
+    },
+    {
+      "fichier": "SP/UCKK-SP399.md",
+      "sha256": "0974572b666c80b1c5cb23b4663eb0ecb4ef1ee7bd2a459bc3d4150dced04d84",
+      "octets": 27484
+    },
+    {
+      "fichier": "EC/UCKK-EC201.md",
+      "sha256": "9f73842774098892546f1564851cea57841b5d4fd8f5373f20de90ecfeb78fd7",
+      "octets": 24013
+    },
+    {
+      "fichier": "EC/UCKK-EC202.md",
+      "sha256": "9fd03c521ad45a3060c61482c1d8b64c05f41c617ffb64222a65238dc6fbc69d",
+      "octets": 23604
+    },
+    {
+      "fichier": "EC/UCKK-EC203.md",
+      "sha256": "0c80e2f7888b0406f595dbfceb8563ae44e909e30ad6dbc5c6de84d9d636643b",
+      "octets": 21674
+    },
+    {
+      "fichier": "EC/UCKK-EC251.md",
+      "sha256": "2f009b5797630c93d4efb4c81c9efe164fe4378b57f30910cde8db9f7bfdf4be",
+      "octets": 22790
+    },
+    {
+      "fichier": "IS/UCKK-IS201.md",
+      "sha256": "469e435827d9dac517623d1358e0b0d8dba50916d82dc0c70e77a0616758df90",
+      "octets": 20217
+    },
+    {
+      "fichier": "IS/UCKK-IS202.md",
+      "sha256": "0f2a87aba411681b4353e40d646eb4363471bfb63b1e8102fd4c020256e2cafa",
+      "octets": 20565
+    },
+    {
+      "fichier": "IS/UCKK-IS203.md",
+      "sha256": "165c298083463476c23660f5e7d9a7ffaa5285e627157a53a3052dae45522065",
+      "octets": 25074
+    },
+    {
+      "fichier": "INDEX_SOCIETE_V2.md",
+      "sha256": "d6b28b67cd776ccab211f9233052e49d15236a5ec44e6ce39408e0882297a74a",
+      "octets": 7051
+    },
+    {
+      "fichier": "index_societe_v2.json",
+      "sha256": "4cb28bbcaef3dcc5bf84fec6e1e4e30b601f6980ecaf13cf3449da6ec83f4c5a",
+      "octets": 23222
+    },
+    {
+      "fichier": "SCHEMAS_SOCIETE_V2.md",
+      "sha256": "e87bfa70dc3fff5fcdc41e528abc4d23c6b98ee5b3a9f9b81f512f717538f27d",
+      "octets": 13723
+    }
+  ]
+}

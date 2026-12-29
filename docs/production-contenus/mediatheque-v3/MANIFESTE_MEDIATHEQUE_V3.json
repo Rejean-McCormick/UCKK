@@ -1,0 +1,645 @@
+{
+  "schema": "uckk.manifeste-editorial-mediatheque-v3.1",
+  "date": "2026-12-29",
+  "langue": "fr",
+  "destination": "docs/production-contenus/mediatheque-v3",
+  "statut": "Paquet éditorial à qualifier, non publiable automatiquement",
+  "dependances": [
+    {
+      "fichier": "matrice_editoriale_UCKK.json",
+      "sha256": "a890c689e0c792ab79bdf5afcb6699b70a74cb863e237d611575dfbe76d5d8ff"
+    },
+    {
+      "fichier": "cours/MANIFESTE_71.json",
+      "sha256": "a791947cc776aebe9c247810e52439de15ea7cd9e4efdbf08bfe28d766505f2b"
+    },
+    {
+      "fichier": "cours-v2/MANIFESTE_TC_V2.json",
+      "sha256": "f962f26eeb9e9045be7c5f9888bda3c7618f8f64178d30932503da33810938ba"
+    },
+    {
+      "fichier": "cours-v2/MANIFESTE_SOCIETE_V2.json",
+      "sha256": "19314f68c6208fab13e582a26942c22f84c77daa84c9be892953fdf9ac497214"
+    },
+    {
+      "fichier": "cours-v2/MANIFESTE_ARCHITECTURE_V2.json",
+      "sha256": "88199ebb6e8a3a63a65ce3e551b36842744593dcea0bf2fbacd4e84ead775927"
+    }
+  ],
+  "cours_v2_modifies": false,
+  "manifeste_mediatheque_actif_modifie": false,
+  "registre_modifie": false,
+  "code_runtime_modifie": false,
+  "publication_moodle": false,
+  "bilan": {
+    "ressources": 102,
+    "mots_approximatifs": 26922,
+    "cours": 71,
+    "liens_cours_ressource": 347,
+    "ancrages": 418,
+    "references_distinctes": 111,
+    "liens_ressource_reference": 384,
+    "fiches_specialisees": 24,
+    "liens_socles": 33,
+    "questions": 102,
+    "corriges": 102,
+    "glossaire": 102,
+    "parcours": 12,
+    "schemas_v2_indexes": 71,
+    "schemas_parcours": 12,
+    "liens_markdown_resolus": 2094,
+    "types": {
+      "methode": 41,
+      "grille": 19,
+      "concept": 25,
+      "principe": 17
+    }
+  },
+  "fichiers": [
+    {
+      "fichier": "AUDIT_MEDIATHEQUE.md",
+      "sha256": "4be5634151eff2cd9af7ff6b9157e864bae397aac545cd62d1edeadcdee5c109",
+      "octets": 7804
+    },
+    {
+      "fichier": "BANQUE_QUESTIONS.md",
+      "sha256": "191aafd4beb0927fc4f0c5b40bb9dfa9457d4bcf22f4e04774dfb906a0a87e21",
+      "octets": 20512
+    },
+    {
+      "fichier": "CORRIGES.md",
+      "sha256": "516074af3bd0a026f87bfbf0c1f22be4615b53c3f67f221b936577915c35bbfb",
+      "octets": 22492
+    },
+    {
+      "fichier": "GLOSSAIRE.md",
+      "sha256": "eaddd48126740c1f5aa153e4cad3e1cd7844ab83d140dfbcb5355ab4465f6ebe",
+      "octets": 31024
+    },
+    {
+      "fichier": "GOUVERNANCE_EDITORIALE.md",
+      "sha256": "7fcdd12af0458c7710ec75850436781d6fab37f2a39f64e19c82f176f02ffb9c",
+      "octets": 4425
+    },
+    {
+      "fichier": "INDEX.md",
+      "sha256": "1abb6ad07a5acae4d438c2fab7dc33872fb0801250f55aa2d07a19b6c3b04ee9",
+      "octets": 15265
+    },
+    {
+      "fichier": "INDEX_PAR_COURS.md",
+      "sha256": "e7394dc38d22d832b5c622be668b87cddd8bdadd4329a7d9b838e90235d17a29",
+      "octets": 68252
+    },
+    {
+      "fichier": "INDEX_REFERENCES.md",
+      "sha256": "1b48971edb6db10d6b4b9b813e05a47ad159f0cf599660c475cdb4b84d71b8db",
+      "octets": 59281
+    },
+    {
+      "fichier": "INDEX_VISUELS.md",
+      "sha256": "3fe5dc58899d344595b5d4fd17055cf1e277b48df428554249fd49a209d91cb9",
+      "octets": 8564
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "sha256": "e4a4e8c7fad4f8cf1bc4bd3ba13bbfb3a44716bd60d40ff7eac191f3f5e83f7c",
+      "octets": 3079
+    },
+    {
+      "fichier": "PARCOURS_TRANSVERSAUX.md",
+      "sha256": "4ee8c2096d3e5a67b7ea9925c1b54dc2fa1b6de7e1b931f87cb1e7086501d249",
+      "octets": 22022
+    },
+    {
+      "fichier": "VALIDATION.md",
+      "sha256": "af1366c3f06c5823183dd1734ccd0c3cae67c2265483ca707aef39d5a205d1aa",
+      "octets": 1690
+    },
+    {
+      "fichier": "VERIFIER_MEDIATHEQUE_LOCALE.ps1",
+      "sha256": "68f1e1764848bbbbb9c49e804486446b7cf98f3e4ca2e445a17f4e890e047332",
+      "octets": 8361
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-001.md",
+      "sha256": "56f34c0b51954ae651f3de86e20d5e16b345f07e746582654cbbd0b7e37f942e",
+      "octets": 3859
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-002.md",
+      "sha256": "21f94e52e1484d1865d2aa2b57fb3fa26ba040065f02241033b3de2c8a77133f",
+      "octets": 4936
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-003.md",
+      "sha256": "1aee1827c886e777c7bffe92cdbb0ddcf988ee214e556c66557610316234799c",
+      "octets": 4027
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-004.md",
+      "sha256": "a71992229465872baf0887d179b077a406473b21682ab068706466104d3f553b",
+      "octets": 4503
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-005.md",
+      "sha256": "8cb08bcfe08ccac4eabc4272c2d4db95d31f5739e7c5034620b3b5451c9beb9e",
+      "octets": 3651
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-006.md",
+      "sha256": "2e8c957ece4ea8acac6971156da150ab104ac8a2943fd56a09b3561a80bcbad3",
+      "octets": 3369
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-007.md",
+      "sha256": "48895b2003fb1af105f9a0bb3f4494d38ee344aafb32e506401751c92e7633dd",
+      "octets": 3667
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-008.md",
+      "sha256": "816d14ea74cd9ed504cc5af296c0e6dffc465a06e2a2addcbb005ea846061dc7",
+      "octets": 3542
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-009.md",
+      "sha256": "cf3c7114b1a61b0e3044bbd9d8d45f6ca0e9595c0a147479ff9d5af56c1a6d08",
+      "octets": 3963
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-010.md",
+      "sha256": "90ff8779a4c29423a12a1f1d1c3dd752db00e293f3767954255838cfd1f01cb1",
+      "octets": 3743
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-011.md",
+      "sha256": "fdce9e0060c91793a152d3aee7a986f1dcbe43938a5f70d4bd6431205493a628",
+      "octets": 3785
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-012.md",
+      "sha256": "e8a60e3d8832e3c5a703369a4039de7112a7011361c5bf7b13f4a501bd77ee48",
+      "octets": 3218
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-013.md",
+      "sha256": "60d9bef92aa75752097107d70c118f933332387ce0e7d703672fe62127f87a3c",
+      "octets": 4104
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-014.md",
+      "sha256": "eaf45fde03d29b040d58e2f2b22732ead31be594748a6dc7f74743d05f94eef9",
+      "octets": 3748
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-015.md",
+      "sha256": "481588491064448ec7d1d9eb2c34e6b42693ee3254cf6973903cf9d2affb2d51",
+      "octets": 3643
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-016.md",
+      "sha256": "0ff481cee86ff3b448ffba84e1ae397ee9801c1369a28bc2d8b11ca1173b37ef",
+      "octets": 4145
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-017.md",
+      "sha256": "909cc3db1cf7c9a903fe28a61f298ed44f0091c18494c68a758b19b978baafb2",
+      "octets": 4208
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-018.md",
+      "sha256": "f7d090ef1723b175a38f26da6706095e7c451cd7c2dc207a9f771bb1eb464fdb",
+      "octets": 3703
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-019.md",
+      "sha256": "14a417bb18c02992f04188e080ff884dd266a442c2dcd69f14edb77e6eae76ae",
+      "octets": 3772
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-020.md",
+      "sha256": "b7433000abbc5c585fbe9e5722fbe72fd386b9072a0aee665970f4d2ce575a75",
+      "octets": 4020
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-021.md",
+      "sha256": "cdcee9ffda2cfc25f64f9a297c9064ac335d05b8cf6530c83c3f50e71230afc0",
+      "octets": 4005
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-022.md",
+      "sha256": "b658e93f8464a79217d9b0293b9f3cfa994d4718ad96b8bf1685ddf5e55637d1",
+      "octets": 3790
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-023.md",
+      "sha256": "bae82d98ec46ef36ea14dedb550187b2660ad73ca5f60f60abd49fe4c805d38b",
+      "octets": 3939
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-024.md",
+      "sha256": "42cb5200f5f7ecefba40b00f46de1238fe61fcc9840dd637e7dbbf788217165a",
+      "octets": 4106
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-025.md",
+      "sha256": "4ea66fee85fcba97d020dabb50d1d155ce5b28c4dc8680e0478eaa1ab4dc8527",
+      "octets": 3867
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-026.md",
+      "sha256": "9a41da1fad00291ce8e748faef0a37af949599883040bc578738e346242fcfca",
+      "octets": 4440
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-027.md",
+      "sha256": "c7a21afa8d0bc59142e40b834bd1bbcecebe8fdd366c6140734adc44179547d7",
+      "octets": 3803
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-028.md",
+      "sha256": "365d7221ad3426f5365b674b6c509d1f79ecdff6079e8b553da212a593c29a73",
+      "octets": 3829
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-029.md",
+      "sha256": "020c00f772087bc3f251c0bda7b61f1805545b96ff2c8485b0c7283a4156b8b2",
+      "octets": 4174
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-030.md",
+      "sha256": "dc69fbd11e0313f711fe89d801417eb579061875f15563eb8d5831f4d0ad1777",
+      "octets": 3555
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-031.md",
+      "sha256": "5c11015c1d9c38e8f75c421c913da7dc28a536bc7c4cca96031c6f142f1ac62b",
+      "octets": 3883
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-032.md",
+      "sha256": "0fc69e40a9cbb56f222cc81db7df333f38797e6b4457b69a637511b31a087c64",
+      "octets": 3821
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-033.md",
+      "sha256": "2a24609150bfdd24efce2e8b18dd6664ba184cde3bb9b173f4f63c33b9e66aeb",
+      "octets": 3676
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-034.md",
+      "sha256": "73e33aeee2adb03f087a8ef271a291eb250b97e27bef9b98ae05a5fba57d3824",
+      "octets": 4069
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-035.md",
+      "sha256": "b8b816ee42c186914d065644a7e7f90a2016411c97ef58dd87cd392429620363",
+      "octets": 3901
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-036.md",
+      "sha256": "c9d0ddb413a8d408bd2982eab637d3bd0ab7f6913c3af93e6d6983ffb6b0875b",
+      "octets": 3868
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-037.md",
+      "sha256": "b0033a8b9e0f20f83e5e21bdaaf10585a087c3a04f417dd2cb10a53c52771136",
+      "octets": 3707
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-038.md",
+      "sha256": "e0ff11c3ed74697355dde753b37c75f47b7fe15435034ecb81dae0512735e6ef",
+      "octets": 4418
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-039.md",
+      "sha256": "83540e39cb69f809cee79d75d4177899fc1822064af149f78f22c788fe931b70",
+      "octets": 4298
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-040.md",
+      "sha256": "5f2aec952b12fd22cce87fb5b9382b9356e028efba809fc0f70f28b93f59ace5",
+      "octets": 3902
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-041.md",
+      "sha256": "5816599749b1b4150785ead1dc14b94342ac3287ee62ee257a03c0249a850d95",
+      "octets": 4604
+    },
+    {
+      "fichier": "fiches/ARC/RC-ARC-042.md",
+      "sha256": "019618d35178ebeb6ad4f51ca18ff181b08b66798409d52a618e35b8ea70d5fb",
+      "octets": 3963
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-001.md",
+      "sha256": "b4acc23fa934df1b0d23085915e54a92789837dd21c37d5b9a2ca7da6cdff11a",
+      "octets": 3452
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-002.md",
+      "sha256": "7b5c98aa7a3ff942af30bf6435d4a4fe8a3e78df8411a933c1837d342a3ecd49",
+      "octets": 3550
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-003.md",
+      "sha256": "3c54edac6e3f476ee6219293fd252c1b44b74fadca8c6253c44f3cec1e83904c",
+      "octets": 3500
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-004.md",
+      "sha256": "8c281748ac81c28c0e04cb9280a584613e5a2f22cec7f93daef2de1cdebf4194",
+      "octets": 3966
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-005.md",
+      "sha256": "e4e956077fc98254fb27e65048c5f881a5e075e889cc449f0d4a71c17c8fbcec",
+      "octets": 3793
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-006.md",
+      "sha256": "f9c6cebe7d4a5ec9f8a6bf46465c01d071dae602347504cdc90975446f5b25dd",
+      "octets": 3669
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-007.md",
+      "sha256": "afb73106bd7ee1debf4ec6a3562ee0c5eb749939f89f74857989da5e6be47345",
+      "octets": 4179
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-008.md",
+      "sha256": "682ebe05da273e26d940ebe939161003afb7215efa77dd61ecad53669213ff52",
+      "octets": 3877
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-009.md",
+      "sha256": "2f054fffdd81d18d18bf735e3cb2a720565f218efd51c8349b9bb854ce33909f",
+      "octets": 4074
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-010.md",
+      "sha256": "ddbb8feaa3d28bf3284ae9322b0aa4c374cf5a076ec160b25a7e0860920b1fe1",
+      "octets": 4308
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-011.md",
+      "sha256": "e321708374b38e6c9f2adec00ff2c59f18442f0a29905d9a88fb7a442d2a3209",
+      "octets": 3780
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-012.md",
+      "sha256": "f4145513f8b4d9f6aae5025bebdb5465d337e7e82343ce7148a4854ed0afe485",
+      "octets": 4011
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-013.md",
+      "sha256": "4c78d819819a0b117efde056cdf6154e4551ea3ab1688697b30129894ea10130",
+      "octets": 4236
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-014.md",
+      "sha256": "676ed15f4d141e0c5a4e3c4b88c32bfccae2ea0fc014befa3e61f1039f5cbb79",
+      "octets": 3792
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-015.md",
+      "sha256": "9fafb7dae3d124aae2fc6322a9cbbd58eb4b556eac7caad8c1fb004b61879f3e",
+      "octets": 4358
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-016.md",
+      "sha256": "721b6fd18d30ee07b71d6e979faa8592f9f8d70892c448a27b7668ae21cd4177",
+      "octets": 3760
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-017.md",
+      "sha256": "7e407a30b0067b60691967465ff5500e29cecf65b3f4118a857729e4beda6fa7",
+      "octets": 4111
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-018.md",
+      "sha256": "cec17897429dfeac92760a7450459ab2af82cb11cf71b7ee47c78188c5afd300",
+      "octets": 3970
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-019.md",
+      "sha256": "99f1b528db9151283fa5a4f7e73222ba89a08a4c027ff96244353b781b15e5a2",
+      "octets": 4035
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-020.md",
+      "sha256": "553c1a0875bb85f7ca9024e2dd483e0ddccde125f2afbce12ed2a84f7f4e7565",
+      "octets": 4174
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-021.md",
+      "sha256": "ca9a144c9e3b69ae34001d760a11e7b51ee8f9e268e124b9cb2b754042399c54",
+      "octets": 4071
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-022.md",
+      "sha256": "efee230f6141864f7d2fe93b1d20ecfa018c8ff13455fffb89c6602c1a0b8b11",
+      "octets": 3875
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-023.md",
+      "sha256": "c8b5f197bdba645c666f4800c8b333ae570e2d14b63a2ae66537a1d0a08651dd",
+      "octets": 3748
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-024.md",
+      "sha256": "dfe15bafe3bf01bf9d76b50f01f4b7e841f1441af870049f3856d18d3f521cc2",
+      "octets": 3997
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-025.md",
+      "sha256": "de1b169b2384222d676734caa64a37aac158289ff49027321459745f7fe48b6b",
+      "octets": 4338
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-026.md",
+      "sha256": "aeef5b50eda80a52b9a71739d425c38040e8c956f7079605b428b7c8e8734e68",
+      "octets": 4023
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-027.md",
+      "sha256": "369ffa6a3c59a3641228bc81add456d6672a22cbe6ce783bb314d5ce104ee0e2",
+      "octets": 4294
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-028.md",
+      "sha256": "c5a2b74139da668f2959f64f6da3ed64687c37b80ba535ff201c01eb60041b65",
+      "octets": 4564
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-029.md",
+      "sha256": "8324c73cb46d631a978115624fba67c3da1d06a3545025ac0d8690a04ab6181b",
+      "octets": 3975
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-030.md",
+      "sha256": "c9840214b02504047a4c2a909a715532e11bd56f872816e883f93b95d7eca6f4",
+      "octets": 3800
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-031.md",
+      "sha256": "40a402b182768b40d329fc1671184212cb3707aafd64c3a5f3a077de5947b350",
+      "octets": 4006
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-032.md",
+      "sha256": "0e05adb5b5a47d6e0988109c894ed8e5382f4e086bc73f7a09acfbd222423355",
+      "octets": 4187
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-033.md",
+      "sha256": "26e056d96792ff1a169694d13a17788c5ef795bf8864648b2246d9c24d0c6274",
+      "octets": 3741
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-034.md",
+      "sha256": "385cc1dd8009ac466099a01a07b504a49ee91e751c39725648404c93734af7bf",
+      "octets": 3656
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-035.md",
+      "sha256": "297e90617e96f629052178487b0928e01e7ae8b34cde974488bdb43135118b06",
+      "octets": 4167
+    },
+    {
+      "fichier": "fiches/SOC/RC-SOC-036.md",
+      "sha256": "3d293fd0f70393afd5581ee0204098e56315a80122e2a964348b7eccda78d3d1",
+      "octets": 4097
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-001.md",
+      "sha256": "d8dc88d80bb9a9180e6d83410dd7c013b48ea23b4845ad65c1776c7bf2cecd10",
+      "octets": 3909
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-002.md",
+      "sha256": "8dee8929a88d7ece18bb318432a4d32cdfdf663e3a62c8da917425230362ab40",
+      "octets": 3466
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-003.md",
+      "sha256": "1af856fb28771baee2eb8b1d18036ad9f0bbe51bc0f8a4731dca0bb474085069",
+      "octets": 3887
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-004.md",
+      "sha256": "1d52c343e7abbfe45ba022668ef4defd817ddce2709da5e0776023e18905b0d8",
+      "octets": 3740
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-005.md",
+      "sha256": "13843ba3366c75ebe931dfc79d39f157691ce8a393b9fcdc4f3d7b77122f711b",
+      "octets": 3720
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-006.md",
+      "sha256": "effcb124bf09a66a61778b9815c5333da3b4f1a3bba0078bb02638dc97f075ef",
+      "octets": 3869
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-007.md",
+      "sha256": "61e76e7e5d748c48a710ede4bb25a5775a31fb3d7d7b241832eecb35216ab9a9",
+      "octets": 4333
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-008.md",
+      "sha256": "4ed862e7566755f0987b1a5330d2db71a2531f39d110f99a6bd5c78848941f8e",
+      "octets": 4117
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-009.md",
+      "sha256": "3ccf28c5317848dcfa36cc3d63149940ee809766a69ba599d575f224a64ef6bf",
+      "octets": 3613
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-010.md",
+      "sha256": "4cddb5d32d4c40da66d6e1662b2b68c3a7379b19f0b2d5f1eb2b0f25d36e3275",
+      "octets": 3761
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-011.md",
+      "sha256": "2a17cbd7e00e3a689f1e4b20b2257dad670fc8b84db67a25be9c1425bb1dcba0",
+      "octets": 3538
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-012.md",
+      "sha256": "366a34fa50e0a8d3bf4c4593c7713842fa5189438a26f81af67597317ac6efc5",
+      "octets": 3669
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-013.md",
+      "sha256": "b6285c80c658daee83690d378c33a49b083e9c9ceb6743c1864d43faaea0595e",
+      "octets": 3823
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-014.md",
+      "sha256": "1dd607c927b5a428fa0faa73a9fbf8e69f6d7a8ca3b36d65a426f92f0b3b41e1",
+      "octets": 3526
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-015.md",
+      "sha256": "e0241d9bdeaeaa0b90e1fd89a3cc3ebf57d505b8c9a35cc3dd653873fc752cf6",
+      "octets": 4119
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-016.md",
+      "sha256": "aed9d5458c49efa88c4906afb6ce8afd32aeb0e88050c9d17508b6e672384449",
+      "octets": 4095
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-017.md",
+      "sha256": "21d853aaf08c538b4e1e0b46777a67c8c20a07ba7eb5567e556e1b7e860c26ef",
+      "octets": 4099
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-018.md",
+      "sha256": "7b21373e739ecbf1451568f6296c8dac835b6d7ddc135f2747a88163ed0d3d51",
+      "octets": 4051
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-019.md",
+      "sha256": "9decaabce866538c76bd8718f9080f873c04094e59d0b3a851e8505485fd21f9",
+      "octets": 4486
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-020.md",
+      "sha256": "fb539588d59c0537677a4938259eda07a6b43c92bbd70a9c487eb52647a3375b",
+      "octets": 4030
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-021.md",
+      "sha256": "680ab09e6b87e3945531609d79d45857c6922b1a24dd8ac0b8e5173db85afb0a",
+      "octets": 4242
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-022.md",
+      "sha256": "d3533d5dcd1ca1afd8846f96d21c9c4c21c1d0e57bfc2e99eb0f1c7ee6371f8e",
+      "octets": 4393
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-023.md",
+      "sha256": "23228dd7d01924ab19ff140258f1f442e557fa25a1719263ba79b86b233ee2bc",
+      "octets": 4418
+    },
+    {
+      "fichier": "fiches/TC/RC-TC-024.md",
+      "sha256": "02900946aef9e3aae55322e9c5487a33ae8faf69302439f8f726c4c59d24ff6e",
+      "octets": 4338
+    },
+    {
+      "fichier": "relations_editoriales.json",
+      "sha256": "ee60ad91990980a72fa241d3c0db89e60fabda69c8e8231202b2f645f7a419d4",
+      "octets": 228969
+    },
+    {
+      "fichier": "ressources_canoniques.json",
+      "sha256": "f3c73f03540207182379688c59ec737f74206568d599367fd67b0685fd2eb4dc",
+      "octets": 320473
+    }
+  ]
+}
