@@ -1,0 +1,150 @@
+{
+  "schema": "koa.mediatheque.grandes-oeuvres/1",
+  "works": [
+    {
+      "id": "du-contrat-social",
+      "wikidata_qid": "Q190126",
+      "title": "Du contrat social",
+      "authors": [{"name": "Jean-Jacques Rousseau", "human_mesh_qid": "Q6527"}],
+      "themes": ["Citoyenneté", "Institutions"],
+      "summary": "Rousseau examine comment une association politique peut fonder une autorité légitime tout en préservant la liberté de ses membres.",
+      "editions": [
+        {"title": "Édition de 1762", "language": "fr", "provider": "Wikisource", "url": "https://fr.wikisource.org/wiki/Du_contrat_social/%C3%89dition_1762", "access": "open"}
+      ]
+    },
+    {
+      "id": "de-l-esprit-des-lois",
+      "wikidata_qid": "Q514727",
+      "title": "De l’esprit des lois",
+      "authors": [{"name": "Montesquieu", "human_mesh_qid": "Q15975"}],
+      "themes": ["Institutions", "Pouvoir"],
+      "summary": "Montesquieu compare les lois et les régimes politiques pour comprendre comment l’organisation des pouvoirs rend la liberté possible.",
+      "editions": [
+        {"title": "Édition Garnier, 1777", "language": "fr", "provider": "Wikisource", "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois%2C_Garnier%2C_1777", "access": "open"}
+      ]
+    },
+    {
+      "id": "de-la-democratie-en-amerique",
+      "wikidata_qid": "Q784882",
+      "title": "De la démocratie en Amérique",
+      "authors": [{"name": "Alexis de Tocqueville", "human_mesh_qid": "Q140694"}],
+      "themes": ["Citoyenneté", "Institutions"],
+      "summary": "À partir de son enquête aux États-Unis, Tocqueville interroge les effets de l’égalité des conditions sur la vie politique, les associations et les libertés.",
+      "editions": [
+        {"title": "Édition de 1848", "language": "fr", "provider": "Wikisource", "url": "https://fr.wikisource.org/wiki/De_la_d%C3%A9mocratie_en_Am%C3%A9rique/%C3%89dition_1848", "access": "open"}
+      ]
+    },
+    {
+      "id": "les-regles-de-la-methode-sociologique",
+      "wikidata_qid": "Q588341",
+      "title": "Les Règles de la méthode sociologique",
+      "authors": [{"name": "Émile Durkheim", "human_mesh_qid": "Q15948"}],
+      "themes": ["Enquête"],
+      "summary": "Durkheim pose les bases d’une méthode pour observer, comparer et expliquer les faits sociaux.",
+      "editions": [
+        {"title": "Félix Alcan, 1919", "language": "fr", "provider": "Wikisource", "url": "https://fr.wikisource.org/wiki/Les_R%C3%A8gles_de_la_m%C3%A9thode_sociologique", "access": "open"}
+      ]
+    },
+    {
+      "id": "gouvernance-des-biens-communs",
+      "wikidata_qid": "Q27044649",
+      "title": "Gouvernance des biens communs",
+      "authors": [{"name": "Elinor Ostrom", "human_mesh_qid": "Q153761"}],
+      "themes": ["Communs", "Enquête", "Institutions"],
+      "summary": "Ostrom compare des communautés qui gèrent des ressources partagées et examine les règles qui permettent à leur coopération de durer.",
+      "editions": [
+        {"title": "Gouvernance des biens communs, De Boeck, 2010", "language": "fr", "provider": "De Boeck Supérieur", "url": "https://www.deboecksuperieur.com/livre/9782804161415-gouvernance-des-biens-communs", "access": "catalog"},
+        {"title": "Governing the Commons, Cambridge University Press, 1990", "language": "en", "provider": "Cambridge University Press", "url": "https://www.cambridge.org/core/books/governing-the-commons/A8BB63BC4A1433A50A3FB92EDBBB97D5", "access": "catalog"}
+      ]
+    },
+    {
+      "id": "les-origines-du-totalitarisme",
+      "wikidata_qid": "Q1327843",
+      "title": "Les Origines du totalitarisme",
+      "authors": [{"name": "Hannah Arendt", "human_mesh_qid": "Q60025"}],
+      "themes": ["Institutions", "Pouvoir"],
+      "summary": "Arendt étudie l’antisémitisme et l’impérialisme, puis analyse le fonctionnement des régimes totalitaires.",
+      "editions": [
+        {"title": "Les Origines du totalitarisme suivi d’Eichmann à Jérusalem, Gallimard, 2002", "language": "fr", "provider": "Médiathèques de La Rochelle", "url": "https://mediatheques.agglo-larochelle.fr/doc/SYRACUSE/171011/les-origines-du-totalitarisme-eichmann-a-jerusalem-annah-arendt", "access": "catalog"}
+      ]
+    },
+    {
+      "id": "option-quebec",
+      "wikidata_qid": "Q3354484",
+      "title": "Option Québec",
+      "authors": [{"name": "René Lévesque", "human_mesh_qid": "Q381007"}],
+      "themes": ["Citoyenneté", "Institutions", "Québec"],
+      "summary": "René Lévesque expose son projet de souveraineté-association. L’essai donne accès aux arguments d’un acteur politique du Québec des années 1960.",
+      "editions": [
+        {"title": "Les Éditions de l’Homme, 1968", "language": "fr", "provider": "Fondation Lionel-Groulx", "url": "https://fondationlionelgroulx.org/bibliotheque/option-quebec-1968", "access": "catalog"}
+      ]
+    },
+    {
+      "id": "la-republique",
+      "wikidata_qid": "Q123397",
+      "title": "La République",
+      "authors": [{"name": "Platon", "human_mesh_qid": "Q859"}],
+      "themes": ["Citoyenneté", "Pouvoir"],
+      "summary": "Le dialogue part de la question de la justice et la met à l’épreuve à l’échelle de la personne et de la cité.",
+      "editions": [
+        {"title": "Traduction de Victor Cousin, livres I à X", "language": "fr", "provider": "Wikisource", "url": "https://fr.wikisource.org/wiki/La_R%C3%A9publique_%28trad._Cousin%29", "access": "open"}
+      ]
+    },
+    {
+      "id": "la-politique",
+      "wikidata_qid": "Q69539",
+      "title": "La Politique",
+      "authors": [{"name": "Aristote", "human_mesh_qid": "Q868"}],
+      "themes": ["Citoyenneté", "Institutions"],
+      "summary": "Aristote étudie la formation des cités, les conditions de la citoyenneté et les différences entre les constitutions.",
+      "editions": [
+        {"title": "Traduction de Jules Barthélemy-Saint-Hilaire, 1874", "language": "fr", "provider": "Wikisource", "url": "https://fr.wikisource.org/wiki/La_Politique/Traduction_Barth%C3%A9lemy-Saint-Hilaire", "access": "open"}
+      ]
+    },
+    {
+      "id": "leviathan",
+      "wikidata_qid": "Q193034",
+      "title": "Léviathan",
+      "authors": [{"name": "Thomas Hobbes", "human_mesh_qid": "Q37621"}],
+      "themes": ["Institutions", "Pouvoir"],
+      "summary": "Hobbes explique la formation du pouvoir souverain à partir d’un pacte et étudie ses rapports avec la sécurité commune.",
+      "editions": [
+        {"title": "Le Léviathan, traduction de Philippe Folliot", "language": "fr", "provider": "Les Classiques des sciences sociales, UQAC", "url": "https://classiques.uqam.ca/classiques/hobbes_thomas/leviathan/leviathan.html", "access": "open"},
+        {"title": "Leviathan, Project Gutenberg n° 3207", "language": "en", "provider": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/3207", "access": "open"}
+      ]
+    },
+    {
+      "id": "l-ethique-protestante-et-l-esprit-du-capitalisme",
+      "wikidata_qid": "Q392937",
+      "title": "L’Éthique protestante et l’esprit du capitalisme",
+      "authors": [{"name": "Max Weber", "human_mesh_qid": "Q9387"}],
+      "themes": ["Enquête", "Travail"],
+      "summary": "Weber enquête sur les rapports entre des formes d’ascèse protestante, les pratiques du travail et l’essor du capitalisme moderne.",
+      "editions": [
+        {"title": "Édition électronique d’après Plon, 1964", "language": "fr", "provider": "Les Classiques des sciences sociales, UQAC", "url": "https://classiques.uqam.ca/classiques/Weber/ethique_protestante/Ethique.html", "access": "open"}
+      ]
+    },
+    {
+      "id": "declin-et-survie-des-grandes-villes-americaines",
+      "wikidata_qid": "Q2918023",
+      "title": "Déclin et survie des grandes villes américaines",
+      "authors": [{"name": "Jane Jacobs", "human_mesh_qid": "Q234335"}],
+      "themes": ["Enquête", "Vie urbaine"],
+      "summary": "À partir de l’observation des rues et des quartiers, Jacobs examine comment la diversité des usages soutient la vie urbaine.",
+      "editions": [
+        {"title": "The Death and Life of Great American Cities, Vintage", "language": "en", "provider": "Penguin Random House", "url": "https://www.penguinrandomhouse.com/books/86058/the-death-and-life-of-great-american-cities-by-jane-jacobs/", "access": "preview"}
+      ]
+    },
+    {
+      "id": "surveiller-et-punir",
+      "wikidata_qid": "Q334370",
+      "title": "Surveiller et punir",
+      "authors": [{"name": "Michel Foucault", "human_mesh_qid": "Q44272"}],
+      "themes": ["Institutions", "Pouvoir"],
+      "summary": "Foucault retrace la formation de la prison moderne et analyse les techniques disciplinaires dans différentes institutions.",
+      "editions": [
+        {"title": "Surveiller et punir. Naissance de la prison, Gallimard, 1975", "language": "fr", "provider": "Bibliothèque nationale de France", "url": "https://catalogue.bnf.fr/ark:/12148/cb345652494", "access": "catalog"}
+      ]
+    }
+  ]
+}

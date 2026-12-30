@@ -973,6 +973,11 @@ $string['public_programs_cta_label'] = 'Voir les cours ouverts';
 $string['nav_mediatheque'] = 'Médiathèque';
 
 $string['mediatheque_title'] = 'Médiathèque UCKK';
+$string['mediatheque_encyk_heading'] = 'Grandes œuvres';
+$string['mediatheque_encyk_catalogue'] = 'Explorer le catalogue EncyK complet';
+$string['mediatheque_encyk_access_open'] = 'Lire en accès libre';
+$string['mediatheque_encyk_access_preview'] = 'Feuilleter un aperçu';
+$string['mediatheque_encyk_access_catalog'] = 'Consulter la notice';
 $string['mediatheque_eyebrow'] = 'Médiathèque publique';
 $string['mediatheque_summary'] = 'Explorer la bibliothèque publique UCKK : médias, collections, références externes, archives et passages documentés.';
 $string['mediatheque_boundarynotice'] = 'Cette page affiche seulement les contenus que les politiques de publication et d’accès autorisent à exposer publiquement. Certains médias, passages, fichiers ou détails peuvent être masqués selon les droits, les avis de contenu, la visibilité et les protocoles culturels.';

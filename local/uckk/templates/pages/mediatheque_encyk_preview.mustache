@@ -1,0 +1,57 @@
+{{!
+    @template local_uckk/pages/mediatheque_encyk_preview
+
+    Preview of public works from the independent EncyK catalogue.
+
+    Example context (json):
+    {
+        "catalogueurl": "https://example.com/catalogue/",
+        "works": [
+            {
+                "title": "La République",
+                "authors": "Platon",
+                "summary": "Dialogue sur la justice et l’organisation de la cité.",
+                "workurl": "https://example.com/catalogue/#work-la-republique",
+                "links": [
+                    {
+                        "url": "https://example.com/edition/",
+                        "title": "La République",
+                        "provider": "Bibliothèque",
+                        "label": "Lire en accès libre"
+                    }
+                ]
+            }
+        ]
+    }
+}}
+<section class="local-uckk-public-section" aria-labelledby="{{uniqid}}-encyk-grandes-oeuvres">
+    <h2 id="{{uniqid}}-encyk-grandes-oeuvres" class="local-uckk-public-section__title">
+        <span class="local-uckk-public-section__title-text">
+            {{#str}}mediatheque_encyk_heading, local_uckk{{/str}}
+        </span>
+    </h2>
+    <div class="local-uckk-public-card-grid">
+        {{#works}}
+            <article class="local-uckk-public-card">
+                <h3 class="local-uckk-public-card__title">
+                    {{#workurl}}<a href="{{workurl}}">{{title}}</a>{{/workurl}}
+                    {{^workurl}}{{title}}{{/workurl}}
+                </h3>
+                <p class="mb-2">{{authors}}</p>
+                {{#summary}}<p class="local-uckk-public-card__body">{{summary}}</p>{{/summary}}
+                {{#links}}
+                    <p class="local-uckk-public-card__action">
+                        <a href="{{url}}" class="local-uckk-public-card__action-link">
+                            {{label}}{{#title}} · {{title}}{{/title}}{{#provider}} ({{provider}}){{/provider}}
+                        </a>
+                    </p>
+                {{/links}}
+            </article>
+        {{/works}}
+    </div>
+    {{#catalogueurl}}
+        <p>
+            <a href="{{catalogueurl}}">{{#str}}mediatheque_encyk_catalogue, local_uckk{{/str}}</a>
+        </p>
+    {{/catalogueurl}}
+</section>

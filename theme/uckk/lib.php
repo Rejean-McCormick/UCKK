@@ -648,15 +648,12 @@ function theme_uckk_get_extra_scss(theme_config $theme): string {
         $scss[] = '    box-shadow: none !important;';
         $scss[] = '    filter: none !important;';
         $scss[] = '}';
-        $scss[] = 'body.pagelayout-login .login-layout-left-content {';
-        $scss[] = '    background: transparent !important;';
-        $scss[] = '}';
         $scss[] = 'body.pagelayout-login .login-layout-right {';
         $scss[] = '    background: #f7f1df !important;';
         $scss[] = '}';
         $scss[] = 'body.pagelayout-login .login-container,';
         $scss[] = 'body.pagelayout-login .card {';
-        $scss[] = '    background: rgba(247, 241, 223, .96) !important;';
+        $scss[] = '    background: #f7f1df !important;';
         $scss[] = '    border: 2px solid rgba(185, 147, 75, .55);';
         $scss[] = '    box-shadow: 0 1rem 3rem rgba(7, 7, 7, .28);';
         $scss[] = '}';

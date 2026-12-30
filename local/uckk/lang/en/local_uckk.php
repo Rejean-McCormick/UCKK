@@ -955,6 +955,11 @@ $string['symbolicrole_permission_warning'] = 'This symbolic role does not grant 
 
 // Public Médiathèque page.
 $string['mediatheque_title'] = 'UCKK Médiathèque';
+$string['mediatheque_encyk_heading'] = 'Landmark works';
+$string['mediatheque_encyk_catalogue'] = 'Browse the full EncyK catalogue';
+$string['mediatheque_encyk_access_open'] = 'Read in open access';
+$string['mediatheque_encyk_access_preview'] = 'Preview the edition';
+$string['mediatheque_encyk_access_catalog'] = 'View the catalogue record';
 $string['mediatheque_eyebrow'] = 'Public archives';
 $string['mediatheque_summary'] = 'Explore public media, collections, external works, and documented passages from the UCKK archive.';
 $string['mediatheque_search_placeholder'] = 'Search the Médiathèque';

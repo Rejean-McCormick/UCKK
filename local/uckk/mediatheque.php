@@ -32,7 +32,7 @@ require_once(__DIR__ . '/../../config.php');
 
 defined('MOODLE_INTERNAL') || die();
 
-global $PAGE, $OUTPUT, $USER;
+global $CFG, $PAGE, $OUTPUT, $USER;
 
 $context = context_system::instance();
 $pagekey = 'mediatheque';
@@ -259,6 +259,12 @@ if (class_exists('\local_uckk\output\public_page')) {
     // Search explorer is shown for normal listing only.
     // The detail page is rendered by the future `mediatheque_item` partial.
     $definition['has_mediatheque_explorer'] = !$isitemrequest;
+    if (!$isitemrequest && $cmid === 0 && $archiveid === 0 && $currentsite === \local_uckk\local\public_site_context::SITE_UCKK) {
+        $definition['mediatheque_encyk_preview'] = \local_uckk\local\encyk_grandes_oeuvres::load(
+            __DIR__ . '/atlas/encyk_grandes_oeuvres_v1.json',
+            $CFG->local_uckk_grandes_oeuvres_url ?? null
+        );
+    }
 
     /*
      * Add authenticated Médiathèque shortcuts without adding private controls

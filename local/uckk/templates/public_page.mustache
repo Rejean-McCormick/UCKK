@@ -360,6 +360,9 @@
                 {{^has_mediatheque_item}}
                     {{^has_mediatheque_item_error}}
                         {{#has_mediatheque_explorer}}
+                            {{#mediatheque_encyk_preview}}
+                                {{> local_uckk/pages/mediatheque_encyk_preview }}
+                            {{/mediatheque_encyk_preview}}
                             {{> local_uckk/pages/mediatheque_explorer }}
                         {{/has_mediatheque_explorer}}
                     {{/has_mediatheque_item_error}}

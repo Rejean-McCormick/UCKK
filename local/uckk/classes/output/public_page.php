@@ -56,6 +56,7 @@ defined('MOODLE_INTERNAL') || die();
  * - has_course_explorer, course_explorer_id, course_explorer,
  *   course_explorer_initial_state, course_explorer_initial_state_json;
  * - has_mediatheque_explorer, mediatheque_explorer_id, mediatheque_initial_state,
+ *   mediatheque_encyk_preview,
  *   mediatheque_initial_state_json;
  * - has_mediatheque_item, mediatheque_item, mediatheque_item_payload,
  *   has_mediatheque_item_error, mediatheque_item_error, mediatheque_item_back_url,
@@ -256,6 +257,7 @@ final class public_page implements renderable, templatable {
             $data->mediatheque_initial_state,
             JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES
         ) ?: '{}';
+        $data->mediatheque_encyk_preview = self::array_value($this->definition, 'mediatheque_encyk_preview');
 
         $data->mediatheque_item = self::array_value($this->definition, 'mediatheque_item');
         $data->mediatheque_item_payload = self::array_value($this->definition, 'mediatheque_item_payload');

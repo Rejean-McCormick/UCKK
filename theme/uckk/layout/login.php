@@ -22,7 +22,7 @@
  *
  * The left panel is the target for theme_uckk/login_background, which selects
  * the configured day / between / night login image. The right panel renders
- * Moodle's normal login content through $OUTPUT->main_content().
+ * the public link and Moodle's login content through $OUTPUT->main_content().
  *
  * @package    theme_uckk
  * @copyright  2026 Univers-Cité King Klown
@@ -65,46 +65,12 @@ echo $OUTPUT->doctype();
     <div id="page" class="theme-uckk-login-page">
         <div id="page-content" class="theme-uckk-login-shell">
 
-            <aside
+            <div
                 id="theme-uckk-login-visual"
                 class="login-layout-left"
                 data-region="theme-uckk-login-visual"
-                aria-labelledby="theme-uckk-login-title"
-            >
-                <div class="login-layout-left__overlay" aria-hidden="true"></div>
-
-                <div class="login-layout-left-content">
-                    <p class="theme-uckk-eyebrow">
-                        <?php echo s($login['eyebrow']); ?>
-                    </p>
-
-                    <h1 id="theme-uckk-login-title">
-                        <?php echo s($login['title']); ?>
-                    </h1>
-
-                    <p class="login-layout-left__summary">
-                        <?php echo s($login['summary']); ?>
-                    </p>
-
-                    <div class="login-layout-stats" aria-label="Repères publics">
-                        <?php foreach ($login['points'] as $point): ?>
-                            <p>
-                                <strong><?php echo s($point['title']); ?></strong>
-                                <?php echo s($point['body']); ?>
-                            </p>
-                        <?php endforeach; ?>
-                    </div>
-
-                    <p class="theme-uckk-login-skip-wrap">
-                        <a
-                            class="theme-uckk-login-skip"
-                            href="<?php echo s($skipurl); ?>"
-                        >
-                            <?php echo s($login['explorelabel']); ?>
-                        </a>
-                    </p>
-                </div>
-            </aside>
+                aria-hidden="true"
+            ></div>
 
             <main
                 id="region-main"
@@ -113,6 +79,11 @@ echo $OUTPUT->doctype();
                 aria-label="<?php echo s(get_string('login')); ?>"
             >
                 <div class="login-layout-right__inner">
+                    <p class="theme-uckk-login-skip-wrap">
+                        <a class="theme-uckk-login-skip" href="<?php echo s($skipurl); ?>">
+                            <?php echo s($login['explorelabel']); ?>
+                        </a>
+                    </p>
                     <?php echo $OUTPUT->main_content(); ?>
                 </div>
             </main>
