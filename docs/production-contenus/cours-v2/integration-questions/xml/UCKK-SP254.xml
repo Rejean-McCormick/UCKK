@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Distinguer finalité et donnée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un comité veut publier les critères de sélection et aussi les coordonnées des personnes retenues. Quels éléments sont nécessaires à la compréhension de la décision ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP254-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** les critères, le mandat et une synthèse des résultats sont pertinents. Les coordonnées n'ont pas automatiquement besoin d'être publiques. Vérifier leur finalité et les autorisations ; la transparence du mécanisme ne justifie pas l'exposition de toutes les personnes.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Construire trois niveaux</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Classez les critères généraux, le motif individuel et les pièces d'évaluation dans des niveaux de diffusion appropriés.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP254-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** critères et processus pour la publication publique ; motif se rapportant à la personne pour sa notification ; pièces utiles sous contrôle habilité. Ce modèle doit être adapté après examen de la nécessité et du cadre applicable.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Détecter une identification indirecte</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un rapport anonyme décrit un événement unique lié à une tâche et à une heure précises. Quel risque subsiste ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP254-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** une personne connaissant le contexte peut reconstruire l'identité. Examiner la combinaison des champs, réduire leur granularité ou réserver les pièces au vérificateur autorisé. Anonymiser un nom seul ne suffit pas.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Nommer le pouvoir arbitraire</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une responsable peut modifier un critère et refuser toute justification. Quelle capacité manque principalement ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP254-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** la possibilité de vérifier et de contester la règle, son application et la modification. Prévoir une version datée, un mandat de modification, une notification des motifs et un réexamen indépendant, sans supposer la mauvaise foi de la responsable.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Révocation ou réparation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Après une erreur, on retire le mandat de la personne qui décidait. Est-ce une réparation ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP254-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** pas nécessairement. La révocation limite certaines actions futures ; une décision antérieure doit être examinée, corrigée si nécessaire et ses conséquences traitées sous contrôle. Les deux opérations ont des effets distincts.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Préserver l'histoire d'une correction</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un score fictif de 40 est corrigé à 60 après examen. Comment le tracer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP254-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** conserver l'identifiant, les versions, le motif de correction, l'autorité, la date simulée et le résultat révisé. Limiter l'accès aux pièces détaillées ; ne pas prétendre que la valeur corrigée était connue depuis l'origine.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Examiner l'indépendance</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le réviseur est désigné par un texte séparé mais doit demander au décideur contesté toutes les preuves. Que vérifier ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP254-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** la dépendance pratique, l'accès autorisé aux pièces pertinentes, la possibilité d'une vérification distincte et la trace des refus de communication. Le mandat seul ne prouve ni l'indépendance fonctionnelle ni la validité de la procédure.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Une procédure réellement accessible</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le portail constitue la seule voie de contestation, mais une personne n'y a pas accès. Proposez un test et une alternative.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP254-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** simuler le dépôt par une voie autorisée non numérique ou une aide d'accès, vérifier la réception, l'examen et la réponse, sans imposer la divulgation de données supplémentaires. L'accessibilité se juge sur le parcours complet.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Vérifier sans révéler le choix</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une consultation veut vérifier l'admissibilité des participants. Cela exige-t-il de publier leurs réponses ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP254-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non. Admissibilité et choix sont des informations distinctes. Définir ce qui est attesté, qui peut contrôler les éléments pertinents et quelles protections empêchent le rapprochement indu. Une solution technique réelle doit être validée indépendamment.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Traiter un secret invoqué</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le comité refuse d'expliquer tout motif pour préserver la confidentialité. Définissez une réponse proportionnée.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP254-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** demander un motif public portant sur la règle et le mandat, une notification adéquate et, si nécessaire, un contrôle habilité distinct des pièces. Examiner aussi les raisons de préserver la confidentialité. Ni refus général ni publication totale ne garantit à lui seul l'intégrité.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Distinguer activité et résultat</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un organisme rapporte 18 rencontres et 12 personnes ayant obtenu une réponse vérifiée. Classez les deux mesures.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS203-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** les rencontres mesurent l'activité ; les réponses vérifiées peuvent indiquer un résultat défini dans le périmètre, à condition que la réponse soit utilisable et que le nombre total de demandes soit connu. Aucun des deux chiffres ne suffit à mesurer tout le bénéfice.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Définir le dénominateur</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux périodes présentent 12 réponses vérifiées, sur respectivement 16 et 24 demandes. Comparez.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS203-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** les proportions sont 75 % et 50 %. Examiner aussi les différences de charge, de complexité et de périmètre. L'écart descriptif ne démontre pas un effet causal, mais montre pourquoi les comptes absolus doivent être contextualisés.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Identifier une charge déplacée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un formulaire plus rapide pour le secrétariat demande à chaque personne de répéter trois fois une information. Quel problème possible repérer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS203-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** le temps interne peut diminuer tandis qu'une charge est transférée aux personnes. Comparer la charge totale, la qualité des renseignements, les protections et une modalité de réutilisation autorisée des données nécessaires.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Reconnaître une protection</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une étape de consentement prolonge une démarche. Faut-il la classer comme perte évitable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS203-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non par principe. Vérifier sa fonction, sa nécessité et les moyens de l'accomplir clairement. Une modalité moins lourde peut être examinée, mais la réduction du temps ne justifie pas en elle-même la suppression de la protection.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Cartographier un blocage</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une demande est reçue mais le service chargé de la traiter n'est pas identifié. Quelle action examiner ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS203-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** préciser le passage de responsabilité, la personne ou fonction habilitée à attribuer, le suivi du blocage et une voie d'escalade organisationnelle autorisée. Une réunion supplémentaire n'est utile que si elle résout effectivement ce problème.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Comparer qualitativement deux résultats</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux réponses sont envoyées ; l'une est lisible et l'autre incompréhensible pour son destinataire fictif. Quelle mesure complémentaire manque ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS203-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** une vérification de la compréhension ou de l'utilisabilité, adaptée au besoin et facultative lorsqu'elle implique une participation. Le nombre de réponses envoyées ne représente pas à lui seul la qualité du résultat.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Refuser un indicateur individuel mal conçu</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un tableau classe les travailleurs par nombre de dossiers fermés. Quel risque présente-t-il ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS203-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** créer une pression pour fermer rapidement des demandes difficiles ou négliger les protections, sans comparer les charges. Examiner le processus, les types de dossiers, les résultats utiles et les difficultés, sans établir de classement individuel abusif.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Définir un garde-fou</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un essai réduit les points de coordination. Proposez un indicateur de résultat et une condition de suspension.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS203-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** demandes ayant une réponse vérifiée ; suspension ou correction si des demandes restent durablement sans responsable ou si les erreurs compromettent une protection nécessaire. Les conditions précises sont à fixer dans la simulation avant la comparaison.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Distinguer différence et cause</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le taux de réponse progresse de 50 % à 70 % après une modification. Que peut-on affirmer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS203-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** une hausse descriptive de 20 points dans le périmètre comparé. Il faut examiner les ressources, la complexité, les dates, les définitions et d'autres explications pour attribuer un effet à l'intervention. Indiquer explicitement les limites.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Construire une trace proportionnée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>L'audit réunit des noms, motifs personnels et opinions sur des travailleurs. Que modifier ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS203-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** conserver les informations nécessaires à l'examen de processus : étapes, résultats agrégés, blocages, hypothèses et versions. Retirer les éléments individuels inutiles et réserver les éventuelles pièces nécessaires à un accès autorisé. Prévoir un moyen de signaler les difficultés sans exposition.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

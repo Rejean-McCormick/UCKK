@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Statuts</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Distinguer « demande envoyée », « responsable confirmé » et « réponse suffisante ».</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS201-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** émission, attribution, résultat administratif confirmé. Un événement ne prouve pas les suivants. Dates et rôles restent synthétiques.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Champ minimal</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une fiche comporte identifiant, objet, responsable, état et cinq détails intimes inutiles. Que conserver ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS201-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** champs nécessaires à la finalité administrative. Exclure les autres ; définir provenance, accès, conservation à valider. Aucun dossier réel.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Reprise</text>
+    </name>
+    <questiontext format="markdown">
+      <text>La chronologie indique une transmission sans confirmation. Comment procéder ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS201-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** signaler l'état inconnu, vérifier auprès d'un rôle autorisé fictif, consigner attribution ou absence et établir le suivi. Ne pas inventer de réponse.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Calculer les états</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Douze dossiers : cinq confirmés, deux contestés, cinq ouverts. Total et proportion confirmée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS201-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** douze si états exclusifs ; 5/12 = environ 41,7 % confirmés. Mesure administrative, pas qualité des soins.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Correction</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un document « réponse fournie » est réouvert. Quelle trace ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS201-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** identifiant, état antérieur, événement, motif administratif non sensible et responsabilité. Ne pas présenter la contestation comme une faute personnelle.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Observation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne fictive ne comprend pas une réponse. Est-ce un diagnostic ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS201-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non, retour sur une information. Documenter le besoin de clarification et une action administrative autorisée. Ne déduire aucun état de santé.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Séparer les vues</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Quels éléments figurent dans le suivi synthétique et le tableau collectif ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS201-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** identifiant fictif, état, événement, rôle dans le premier ; comptages ou blocages non sensibles dans le second. Examiner les risques de réidentification sans recopier de détails.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Tester la clarté</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une instruction ne contient aucune modalité de contact. Proposer un test.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS201-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** demander à des rôles simulés de retrouver la modalité et reformuler la suite. Ajouter un contact fictif, refaire le test, noter les limites.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Activité et résultat</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Vingt transmissions cette semaine signifient-elles vingt demandes résolues ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS201-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non. Vérifier réception, réponse et résultat selon une définition préalable. Ne pas extrapoler d'effet clinique.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Révision</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un champ obligatoire augmente le délai sans utilité établie. Quelle décision préparer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-IS201-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** vérifier la finalité, comparer une alternative synthétique en préservant les protections, présenter à l'instance compétente. Ne pas supprimer une obligation réelle sur ce seul test.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

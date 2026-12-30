@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Reconnaissance située</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne non diplômée présente un travail pratique correspondant à la compétence étudiée ; un candidat diplômé présente uniquement son titre. Quelle grille convient pour cet exercice ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC251-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Attribuer la compétence au titulaire du diplôme sans autre examen.</text>
+      <feedback format="markdown">
+        <text>Le titre seul ne démontre pas la réalisation précise.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Refuser toute reconnaissance d'expérience antérieure.</text>
+      <feedback format="markdown">
+        <text>La voie d'apprentissage ne détermine pas seule la qualité d'une preuve.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Examiner les preuves de réalisation selon le même standard, sans écarter les exigences réglementées applicables.</text>
+      <feedback format="markdown">
+        <text>L'acquis, sa preuve et sa reconnaissance restent distincts.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Preuve portable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un dispositif reconnaît une compétence, mais impose de recommencer l'épreuve pour consulter le résultat hors de sa plateforme. Quelle amélioration réduit le verrou ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC251-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Multiplier les reconnaissances uniquement internes à la plateforme.</text>
+      <feedback format="markdown">
+        <text>Le verrou de réutilisation demeure.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Permettre une preuve portable, des critères publics et un recours, avec protection des données.</text>
+      <feedback format="markdown">
+        <text>Le pouvoir de reconnaissance devient moins dépendant d'un passage unique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Publier l'épreuve entière de tous les participants.</text>
+      <feedback format="markdown">
+        <text>La portabilité ne justifie pas la divulgation de données personnelles.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Coût d'un parcours</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Sur une période fictive, maintenance 240, accompagnement 160 et évaluation 200 unités. Douze personnes terminent. Quel coût par parcours terminé peut être annoncé, avec la limite des données ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC251-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>50 unités, hors autres efforts ou coûts d'accès non mesurés.</text>
+      <feedback format="markdown">
+        <text>600 divisé par 12 vaut 50 ; il s'agit du périmètre documenté.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>600 unités hors coûts d'accès.</text>
+      <feedback format="markdown">
+        <text>C'est le total de période, pas le coût unitaire.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>40 unités, en excluant l'évaluation.</text>
+      <feedback format="markdown">
+        <text>L'évaluation fait partie du coût indiqué.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Grille indépendante</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux apprenants ont suivi des voies différentes pour apprendre une même méthode. Quel critère d'évaluation préserve le standard ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC251-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre d'heures inscrites comme seul critère.</text>
+      <feedback format="markdown">
+        <text>Le temps consacré ne suffit pas à démontrer la maîtrise.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La beauté du dossier comme seul indicateur.</text>
+      <feedback format="markdown">
+        <text>La présentation ne prouve pas à elle seule la compétence.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Un résultat observable, exact et justifié, ainsi que la capacité de révision.</text>
+      <feedback format="markdown">
+        <text>La grille examine les résultats plutôt que le parcours déclaré.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Gouvernance de reconnaissance</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un parcours est gratuit à consulter, mais l'obtention et la contestation du justificatif sont coûteuses. Que révèle une carte complète ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC251-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Que la consultation devrait nécessairement devenir payante.</text>
+      <feedback format="markdown">
+        <text>Cette conclusion ne traite pas le problème d'accès à la preuve.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Les passages entre apprentissage, preuve, validation, accès au résultat et contestation.</text>
+      <feedback format="markdown">
+        <text>L'accessibilité d'un seul passage n'assure pas celle du parcours complet.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Que le dispositif est accessible puisque les ressources sont gratuites.</text>
+      <feedback format="markdown">
+        <text>Le coût de reconnaissance peut constituer un obstacle distinct.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

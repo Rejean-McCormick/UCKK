@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Consultation et décision</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une simulation Smart Vote présente un résultat pondéré consultatif ; une assemblée UCKK doit adopter le texte. Quelle archive distingue les autorités ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP254-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Conserver séparément le calcul consultatif, la délibération et la décision institutionnelle.</text>
+      <feedback format="markdown">
+        <text>Les traces montrent les différentes autorités et étapes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Enregistrer la lecture pondérée comme décision humaine adoptée.</text>
+      <feedback format="markdown">
+        <text>Cette fusion accorde au calcul une portée non reconnue.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Effacer les résultats consultatifs après la décision.</text>
+      <feedback format="markdown">
+        <text>Leur conservation adaptée peut éclairer le raisonnement et ses limites.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Recours effectif</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une procédure affirme qu'un recours est disponible, mais la seule personne qui peut le traiter est celle dont la décision est contestée. Quel point vérifier ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP254-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>L'absence de demandes de recours comme preuve de non-domination.</text>
+      <feedback format="markdown">
+        <text>Les personnes peuvent ne pas pouvoir utiliser le recours.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>L'indépendance et la possibilité pratique d'obtenir un examen effectif de cette décision.</text>
+      <feedback format="markdown">
+        <text>Une garantie affichée ne suffit pas contre le pouvoir arbitraire.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre de pages décrivant la procédure seulement.</text>
+      <feedback format="markdown">
+        <text>Le volume de documentation ne garantit pas l'indépendance.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Matrice de divulgation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une attribution de places doit être contrôlable. Quelles données publier largement de préférence ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP254-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Toutes les informations personnelles ayant servi à l'attribution.</text>
+      <feedback format="markdown">
+        <text>L'exposition générale excède souvent le besoin de contrôle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Aucun critère ni résultat puisque les dossiers sont confidentiels.</text>
+      <feedback format="markdown">
+        <text>La confidentialité des personnes ne justifie pas l'opacité procédurale.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Les critères, la procédure et des résultats agrégés nécessaires au contrôle, sans exposer les dossiers individuels.</text>
+      <feedback format="markdown">
+        <text>La transparence est proportionnée à la finalité du contrôle.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Corriger avec provenance</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un score fictif erroné a été reporté dans une décision. Quelle démarche protège l'auditabilité ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP254-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier la donnée d'origine puis inscrire la correction et son motif en conservant l'histoire nécessaire.</text>
+      <feedback format="markdown">
+        <text>La contestation produit une correction explicable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Écraser l'avis initial sans lien ni trace de la modification.</text>
+      <feedback format="markdown">
+        <text>L'erreur et sa correction ne seraient plus reconstructibles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conserver la trace erronée comme seule version officielle pour préserver l'historique.</text>
+      <feedback format="markdown">
+        <text>La correction doit pouvoir modifier le résultat reconnu sans effacer la provenance.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Tester les dépendances</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un dossier est théoriquement contestable, mais le registre dépend d'une seule personne indisponible. Quel essai est pertinent ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP254-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Confier tous les accès à chacun sans limite pour compenser l'absence.</text>
+      <feedback format="markdown">
+        <text>La résilience du recours ne requiert pas une divulgation incontrôlée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier si les rôles habilités peuvent poursuivre l'accès, le contrôle et le recours selon les règles.</text>
+      <feedback format="markdown">
+        <text>La non-domination s'éprouve dans des conditions adverses ordinaires.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Évaluer seulement une journée où la personne est présente.</text>
+      <feedback format="markdown">
+        <text>Ce test ne questionne pas la dépendance.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

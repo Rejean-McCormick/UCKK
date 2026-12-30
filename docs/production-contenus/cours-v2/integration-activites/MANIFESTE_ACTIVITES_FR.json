@@ -1,0 +1,35 @@
+{
+  "lot": "UCKK — Activités pédagogiques natives francophones",
+  "date": "2026-12-29",
+  "cours": 71,
+  "devoirs": 213,
+  "mode": "Additif, masqué, sans notation native",
+  "fichiers": [
+    {
+      "fichier": "ACTIVITES_FR.json",
+      "sha256": "cd60a481591cc58fe834461a8a4d4a5837d2fa0743779fae46b9efd4b727752f",
+      "octets": 1018807
+    },
+    {
+      "fichier": "INTEGRER_ACTIVITES_FR.ps1",
+      "sha256": "c2aec82b66d84f68bfcd7a8c6459380422179558cc3ce163d285fa663bc8b712",
+      "octets": 15179
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "sha256": "e244df4b39de3618510b5808439dba53a2fd0afd89a9c422d54113f5c090238b",
+      "octets": 5665
+    },
+    {
+      "fichier": "devoirs_fr.php",
+      "sha256": "865461a16243842c7570bd3f1ea78bd8211726cca50bd341dc84d56a295a5210",
+      "octets": 19679
+    },
+    {
+      "fichier": "integrer_activites_fr.php",
+      "sha256": "0f36d39011d2ce35cc25f7ad2df859775515e0c76c71b3e7f4d769ebd058e0a0",
+      "octets": 33732
+    }
+  ],
+  "revision": "Reprise ciblée : deltas carnet natif, diagnostic et isolement des cinq prochains cours"
+}

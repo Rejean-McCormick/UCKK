@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Attribuer un rôle</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une résidente décrit une difficulté d'accès, un technicien explique un mécanisme et un comité agit selon un mandat. Classer leurs contributions.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC102-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** expérience située de la résidente, expertise technique du technicien, décision autorisée du comité dans son périmètre. Chaque rôle peut apporter des questions supplémentaires; aucun n'efface les autres.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Délimiter une expertise</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne compétente en entretien revendique le choix des usages d'une salle.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC102-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** son expertise éclaire les conditions d'entretien et les charges prévues. Les usages répondent aussi aux besoins des personnes concernées et aux objectifs du mandat. La compétence en entretien ne confère pas cette décision.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Lecture numérique</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Calculer la répartition de 11 préférences A et 9 B sur 20 réponses.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC102-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** A représente 55 % des réponses, B 45 %. Cela ne mesure pas la part de tous les habitants et ne qualifie pas les options techniquement. Les absents ne sont pas des votes implicites contre l'une ou l'autre.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Avis distinct</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un avis situé recommande B dans l'exercice 3. Comment le présenter?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC102-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** conserver la lecture 55/45 et exposer l'avis dans un tableau séparé avec son domaine, ses bases et ses limites. Ne pas multiplier arbitrairement des voix pour obtenir un résultat différent.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Comparaison multicritère</text>
+    </name>
+    <questiontext format="markdown">
+      <text>A satisfait mieux la disponibilité, B réduit les coûts estimés. Donner une représentation utile.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC102-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** tableau de deux lignes et deux critères, précisant les unités et les incertitudes; ajouter les contraintes obligatoires à vérifier. La préférence finale dépend de l'arbitrage et de son mandat. Aucune somme de scores n'est nécessaire.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Mandat</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Rédiger en une phrase le mandat d'un comité dont le choix est limité à deux options.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC102-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** « Après consultation annoncée, le comité choisit A ou B pour cet essai fictif, dans les ressources autorisées, justifie son choix et le réexamine à la date prévue. » Une nouvelle option nécessite une procédure conforme au mandat.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Conflit d'intérêts</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un conseiller a participé à l'élaboration de l'option qu'il recommande. Proposer deux garanties proportionnées.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC102-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** déclarer le rôle pertinent et solliciter une contre-analyse indépendante des arguments; séparer si nécessaire la recommandation de l'autorisation. Ne pas déduire une intention frauduleuse de la seule déclaration.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Contribution minoritaire</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux personnes signalent un obstacle ignoré par dix-huit autres participants. L'avis doit-il disparaître?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC102-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non; conserver l'objection et demander sur quoi elle repose. Si elle met en cause une condition importante, prévoir une vérification. Le nombre de personnes qui l'expriment ne prouve pas son exactitude ni son absence de pertinence.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Défaillance d'outil</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Comment conduire l'assemblée si l'outil numérique est indisponible?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC102-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** consulter les modalités autorisées, adopter un support alternatif si prévu ou annoncer un report justifié. Documenter les modalités de collecte, la règle de dépouillement, le résultat et les limites d'accès. Ne pas inventer de réponses manquantes.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Recours</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne établit qu'une erreur de comptage figurait dans le dossier. Écrire la première réponse.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC102-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** accuser réception de l'information, vérifier les traces, rectifier de manière versionnée si l'erreur est confirmée, examiner si elle affecte la décision selon les règles, puis motiver la suite. La correction n'implique pas automatiquement une annulation.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Question révisable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Reformuler « Pourquoi les agents sont-ils inefficaces? » sans présumer une faute.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC101-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** « Quelles étapes du traitement des demandes expliquent les différences de délais observées, et quelles informations faudrait-il recueillir pour les distinguer? » La question identifie un phénomène à mesurer et ne lui attribue pas d'emblée un auteur responsable.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Cadre</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Délimiter une enquête portant sur l'accès à un atelier communautaire.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC101-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** une période d'observation déterminée, les personnes inscrites et potentiellement intéressées, l'information initiale, le transport, l'inscription et la présence. Écarter les informations privées non nécessaires. Préciser que le cadre peut être révisé si un obstacle important apparaît.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Flèche nommée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>« Horaires — transports — accès » ne forme pas encore trois propositions. Les reformuler.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC101-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** « l'horaire peut contraindre les déplacements »; « la disponibilité d'un transport peut faciliter l'accès »; « la compatibilité entre horaire et transport reste à examiner ». Les deux premières relations sont des H, la troisième une Q.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Statut des énoncés</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Dans le cas 1, étiqueter le nombre de mai, le rôle du transport, une modification d'horaire suggérée et la fréquentation de l'année précédente.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC101-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** O dans la simulation pour 28; H pour le rôle du transport; R pour la modification; Q pour l'historique inconnu. Aucun statut O ne signifie que les données fictives ont été mesurées dans une bibliothèque réelle.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Consigne d'exploration</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Proposer une consigne demandant les perspectives d'un usager et d'un responsable.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC101-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** donner la même question et les mêmes données synthétiques aux deux perspectives, demander des liens nommés et des statuts, interdire tout ajout de faits, puis demander une liste d'omissions possibles. La comparaison porte sur les mécanismes proposés, pas sur la force persuasive du texte.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Provenance</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une carte attribue une relation à un article dont seul le titre est connu. Que faire?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC101-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** noter la notice et son identifiant de médiathèque, inscrire « texte non consulté » et maintenir la relation en H ou Q. Consulter ultérieurement la source accessible et vérifier le contenu précis. Ne pas présenter un titre comme une confirmation.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Contre-exemple</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Réfuter la proposition « tous les non-inscrits ignorent le service » par un scénario plausible.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC101-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** imaginer un usager informé du service mais indisponible à l'horaire proposé. Le contre-exemple montre que la proposition universelle est trop forte; un scénario fictif ne mesure toutefois pas la fréquence réelle de ce cas.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Relations causales</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Les inscriptions baissent après un changement de calendrier. Peut-on conclure que ce changement est la cause?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC101-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non, la succession temporelle seule ne suffit pas. Inscrire la relation comme H, rechercher d'autres changements possibles, choisir une comparaison pertinente et déterminer quelles observations permettraient de renforcer ou d'affaiblir l'hypothèse.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Confidentialité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un collègue propose de fournir à l'IA la liste nominative des usagers pour compléter une carte.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC101-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** refuser l'envoi non nécessaire et non autorisé. Employer plutôt des catégories non identifiantes ou des données synthétiques, conserver les données protégées dans l'environnement autorisé et documenter les limites de la représentation simplifiée.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Révision motivée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une carte initiale indique « absences → manque d'intérêt ». Produire une correction et sa trace.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-TC101-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** remplacer par « un écart entre inscriptions et présences pose une question sur les obstacles ou les définitions ». Trace : relation initiale H insuffisamment justifiée; nouvelle relation Q; raison : le dossier ne permet pas d'attribuer un état mental aux personnes absentes; contrôle proposé : définitions et observations complémentaires.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

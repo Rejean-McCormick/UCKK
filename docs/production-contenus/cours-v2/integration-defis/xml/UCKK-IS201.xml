@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Note documentaire</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un dossier de suivi fictif contient seulement « situation améliorée ». Quelle révision facilite une reprise responsable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS201-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Ajouter tout détail personnel disponible pour prévenir chaque incertitude.</text>
+      <feedback format="markdown">
+        <text>Une collecte excessive peut exposer la personne sans nécessité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Réserver exclusivement une case « amélioration » sans possibilité de précision.</text>
+      <feedback format="markdown">
+        <text>Une case isolée ne distingue pas preuve, interprétation et action.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Préciser l'observation, l'interprétation distincte, l'action et ce qui reste à vérifier, sans données superflues.</text>
+      <feedback format="markdown">
+        <text>La note permet de reprendre le dossier avec une portée claire.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Passage entre équipes</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une demande de rendez-vous administratif est reçue par une équipe puis réorientée. Quel signal établit la continuité attendue ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS201-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Le rôle destinataire confirme la prise en charge et reçoit les informations nécessaires autorisées.</text>
+      <feedback format="markdown">
+        <text>La responsabilité et le contexte du passage deviennent observables.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un courriel est envoyé, même sans preuve de réception.</text>
+      <feedback format="markdown">
+        <text>L'envoi atteste la transmission, non la prise en charge.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le dossier est retiré de la liste initiale.</text>
+      <feedback format="markdown">
+        <text>Cette opération peut masquer une rupture.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Apprendre sans exposer</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un collectif veut examiner les ruptures de suivi d'un service fictif sur un mois. Quel tableau préférer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS201-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Classement des agents par nombre de dossiers fermés.</text>
+      <feedback format="markdown">
+        <text>Cet indicateur ne suffit pas à expliquer les obstacles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Demandes reçues, ouvertes et résolues sur la période, avec limites et agrégats autorisés.</text>
+      <feedback format="markdown">
+        <text>Les écarts orientent l'enquête sans publier de dossiers personnels.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Liste publique des noms et motifs détaillés de toutes les demandes.</text>
+      <feedback format="markdown">
+        <text>Une telle diffusion excède ce que requiert l'apprentissage agrégé.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Registre minimal</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une demande administrative close est rouverte après une contestation. Comment conserver l'historique ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS201-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Remplacer la clôture ancienne par le nouvel état sans trace.</text>
+      <feedback format="markdown">
+        <text>On perd les conditions de la réouverture.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Créer une demande sans lien avec l'ancienne, même si la même personne poursuit le même objet.</text>
+      <feedback format="markdown">
+        <text>La continuité et la provenance deviennent plus difficiles à comprendre.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Maintenir le dossier identifié et ajouter un événement de réouverture lié à une nouvelle version.</text>
+      <feedback format="markdown">
+        <text>L'état courant reste distinct de la suite d'événements.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Confirmation du résultat</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Sur douze réponses administratives envoyées, huit besoins sont confirmés satisfaits, deux contestés et deux non confirmés. Quel bilan est exact ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS201-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Douze réponses envoyées, huit satisfactions confirmées, deux contestations et deux situations incertaines.</text>
+      <feedback format="markdown">
+        <text>Les états décrits restent distincts.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Douze besoins satisfaits puisque toutes les réponses sont parties.</text>
+      <feedback format="markdown">
+        <text>L'envoi ne démontre pas la résolution.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Quatre échecs établis et huit réussites.</text>
+      <feedback format="markdown">
+        <text>Deux résultats demeurent inconnus et la contestation doit être examinée.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

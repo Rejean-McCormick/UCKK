@@ -1,0 +1,35 @@
+{
+  "schema": "uckk.manifeste.parcours.fr.v1",
+  "date": "2026-12-29",
+  "langue": "fr",
+  "guides": 74,
+  "cours": 71,
+  "chantiers": 3,
+  "fichiers": [
+    {
+      "fichier": "INTEGRER_PARCOURS_FR.ps1",
+      "sha256": "45fc0ca40a5136fcf55386d655eaf1ec18498e3da527d89e3bb8fe2ea6cc9d6f",
+      "octets": 15478
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "sha256": "d401a3e5ad246ddfa0e94c1e8b9856cbdb51ff2ea4aa632454fbd1cf7f8cf5de",
+      "octets": 2019
+    },
+    {
+      "fichier": "PARCOURS_FR.json",
+      "sha256": "74aa4f5601f853d6fea7272374075d000ab72d3a365c291b4f0bfdf8fbf652c7",
+      "octets": 74128
+    },
+    {
+      "fichier": "integrer_parcours_fr.php",
+      "sha256": "b6b4205346f40cc8e8e31cb7fa80ddcfed0eba05c2a9811d9a0d97ee16253865",
+      "octets": 13752
+    },
+    {
+      "fichier": "pages_parcours.php",
+      "sha256": "df8cd154c52b195d15bb828da8e64ac9f5b12d3469e2c835cc762c5f0eafcedf",
+      "octets": 7080
+    }
+  ]
+}

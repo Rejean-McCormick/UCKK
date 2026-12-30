@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Fonction essentielle</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Lors d'une panne du catalogue, la réservation est suspendue. Des personnes ont besoin de consulter des notices autorisées. Quelle priorité exprime la résilience ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS201-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Maintenir la consultation fiable, même avec moins de fonctions.</text>
+      <feedback format="markdown">
+        <text>Elle préserve le besoin essentiel sous les contraintes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Maintenir toutes les fonctions avant de rouvrir la consultation.</text>
+      <feedback format="markdown">
+        <text>Cette exigence retarde une prestation essentielle qui peut rester disponible.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Maintenir uniquement la fonction qui génère le plus de visites.</text>
+      <feedback format="markdown">
+        <text>La fréquentation ne définit pas seule le besoin prioritaire.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mode dégradé</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une copie locale validée des notices est disponible, mais la connexion au registre des droits est interrompue. Quel mode est défendable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS201-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Faire passer la dernière copie locale pour le registre actif des droits.</text>
+      <feedback format="markdown">
+        <text>Une copie ne possède pas automatiquement l'autorité du registre.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Consultation locale autorisée, sans nouvelle opération dont les droits ne sont pas vérifiables.</text>
+      <feedback format="markdown">
+        <text>Le fonctionnement temporaire garde une frontière de sûreté.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Accorder temporairement tous les droits normalement vérifiés à distance.</text>
+      <feedback format="markdown">
+        <text>La coupure ne déplace pas l'autorité d'admission.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Épreuve de résilience</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux dispositifs affirment tenir lors d'une panne. Quelle démarche permet de comparer leurs résultats réels ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS201-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Comparer uniquement le temps de fonctionnement en période normale.</text>
+      <feedback format="markdown">
+        <text>Une période normale n'éprouve pas la perturbation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Comparer le nombre d'éléments sauvegardés.</text>
+      <feedback format="markdown">
+        <text>Ce nombre décrit un moyen, non le service maintenu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Simuler la même panne et mesurer détection, service maintenu, erreurs et reprise.</text>
+      <feedback format="markdown">
+        <text>Ces observations permettent une comparaison sur des conditions communes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Matrice des perturbations</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un agent responsable est absent et le réseau fonctionne. Quelle information ajouter à la matrice de résilience ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS201-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Les dépendances de la fonction, les conséquences de l'absence et les conditions de remplacement autorisé.</text>
+      <feedback format="markdown">
+        <text>Une perturbation peut toucher les rôles et pas seulement le réseau.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La procédure de remplacement des câbles réseau.</text>
+      <feedback format="markdown">
+        <text>Elle ne traite pas la dépendance au rôle absent.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre de personnes inscrites au service, sans lien aux responsabilités.</text>
+      <feedback format="markdown">
+        <text>Cette mesure ne révèle pas la dépendance fonctionnelle.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Activation et reprise</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une nouvelle version locale est prête, mais sa compatibilité n'a pas été vérifiée. Quel état lui donner ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS201-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Restaurée, puisque la version est disponible hors ligne.</text>
+      <feedback format="markdown">
+        <text>La restauration renvoie à un état précédemment reconnu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Préparée, en attente des contrôles et de l'autorisation d'activation.</text>
+      <feedback format="markdown">
+        <text>La préparation ne vaut pas admission opérationnelle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Activée sous réserve de vérifier les erreurs plus tard.</text>
+      <feedback format="markdown">
+        <text>L'entrée en service doit respecter les conditions de validation.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

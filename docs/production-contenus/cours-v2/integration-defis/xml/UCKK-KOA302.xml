@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Identité logique</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une connaissance est reçue sur deux supports sous des emballages différents. Comment déterminer s’ils transportent le même état ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA302-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Comparer la référence à l’état logique et ses engagements puis contrôler chaque emballage.</text>
+      <feedback format="markdown">
+        <text>Le transport est distinct de l’identité de la connaissance.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Comparer seulement la ressemblance visuelle des fichiers.</text>
+      <feedback format="markdown">
+        <text>Leur apparence ne garantit pas leur contenu logique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conclure à deux états différents puisque les emballages diffèrent.</text>
+      <feedback format="markdown">
+        <text>Un état logique peut être transporté sous plusieurs formes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Index et propriétaire</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un index local contient une erreur. Quelle correction préserve le statut de la source de connaissance ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA302-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier l’engagement source et reconstruire la dérivation si son traitement est défectueux.</text>
+      <feedback format="markdown">
+        <text>Une vue dérivée n’acquiert pas une seconde autorité sur l’état logique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Modifier directement les données de référence à partir de l’affichage.</text>
+      <feedback format="markdown">
+        <text>L’affichage ne définit pas le chemin admis de révision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Modifier l’index et le traiter désormais comme source canonique.</text>
+      <feedback format="markdown">
+        <text>Une correction de projection ne remplace pas une mutation autorisée de la connaissance.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Consultation autonome</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une liaison réseau tombe alors qu’un état vérifié demeure disponible localement. Quelle affirmation est justifiée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA302-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>La connaissance locale est forcément au dernier état mondial.</text>
+      <feedback format="markdown">
+        <text>L’absence de liaison empêche de constater une éventuelle évolution externe.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Toute activité liée à un état local devient impossible.</text>
+      <feedback format="markdown">
+        <text>La coupure n’empêche pas nécessairement les usages autonomes qualifiés.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La consultation locale peut continuer dans son périmètre ; la fraîcheur et les services distants restent à examiner.</text>
+      <feedback format="markdown">
+        <text>Un état local vérifié ne rend pas tous les services autonomes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Réception d’un paquet</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un paquet reçu hors ligne possède les empreintes annoncées. Quel contrôle demeure nécessaire avant admission ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA302-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Accepter dès que les fichiers correspondent aux empreintes fournies.</text>
+      <feedback format="markdown">
+        <text>Le contrôle des octets ne prouve ni l’admissibilité ni la compatibilité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Activer dès que le paquet peut être ouvert.</text>
+      <feedback format="markdown">
+        <text>L’ouverture technique ne constitue pas une qualification.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Examiner authenticité, versions, dépendances, provenance et conditions d’usage applicables.</text>
+      <feedback format="markdown">
+        <text>L’intégrité du transport ne suffit pas à autoriser le contenu dans le contexte local.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Activation et présentation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une maquette Koali Spaces affiche les informations d’un paquet prêt à être examiné. Quelle preuve faut-il pour annoncer son état actif ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA302-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Le résultat du contrôle de compatibilité et de la transition chez le responsable d’activation étudié.</text>
+      <feedback format="markdown">
+        <text>kristal_runtime porte la vérification et l’état actif ; la présentation ne les établit pas.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La présence des informations dans la maquette.</text>
+      <feedback format="markdown">
+        <text>Une représentation visible ne prouve pas une activation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La réussite de la compilation du paquet à elle seule.</text>
+      <feedback format="markdown">
+        <text>Une preuve de construction ne suffit pas à confirmer une transition active.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

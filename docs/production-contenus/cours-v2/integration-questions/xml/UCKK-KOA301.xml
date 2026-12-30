@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Observation et interprétation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>« Une affiche peu claire a causé notre faible participation. » Décomposer la phrase si seuls les nombres 6 présents et 12 attendus sont connus.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA301-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Observation : 6 présents, 12 attendus, avec date et source. Interprétation : possible effet de l'affiche, non établi. Suite : examiner les versions de l'annonce et interroger des sources admissibles, avant de proposer un test.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Applicabilité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une méthode d'inventaire fonctionne sur une boîte de vingt objets homogènes. Écrire une leçon réutilisable.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA301-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Identifier la méthode, la boîte, les vingt objets, la mesure et ses sources ; limiter la leçon aux objets et conditions comparables ; prévoir un essai sur d'autres tailles et catégories plutôt qu'une généralisation.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Comparer des délais</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Sur quatre dossiers d'un atelier fictif, la recherche d'une ancienne décision prend 4, 6, 10 et 12 minutes. Après ajout d'un index, un autre groupe trouve quatre décisions comparables en 3, 4, 5 et 8 minutes. Calculer les moyennes et leurs limites.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA301-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Avant : 8 minutes ; après : 5 minutes. L'observation suggère une réduction de 3 minutes dans ce petit exercice. Différences de groupes, dossiers ou accès doivent être examinées ; l'index seul n'est pas prouvé causal.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Règle remplacée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une règle A est remplacée par B le lundi. Mardi, le groupe doit expliquer une décision prise le vendredi précédent. Quelle version citer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA301-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** La version A applicable vendredi avec sa justification ; indiquer séparément B en vigueur mardi et la date du remplacement. Ne pas réécrire la décision ancienne.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Effet inattendu</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un nouveau mode de distribution réduit le délai mais hausse les erreurs. Écrire deux observations et une suite.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA301-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Documenter séparément les délais et les erreurs avec unités, périmètres et preuves ; soumettre une proposition qui préserve ou rétablit la qualité et prévoit la vérification des deux dimensions.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Limiter l'accès</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un bilan collectif contient des coordonnées de participants. Comment le rendre réutilisable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA301-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Produire une leçon dépersonnalisée avec éléments nécessaires, références et limites ; restreindre les pièces ayant des identifiants personnels aux accès autorisés. Ne pas publier les listes pour prouver l'existence du bilan.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Exception</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une demande de délai est acceptée dans un cas spécial. Un agent propose d'appliquer ce nouveau délai à tous les dossiers.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA301-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Archiver la décision et son contexte ; soumettre une éventuelle règle candidate, portée et conditions. L'exception ne transforme pas les règles en vigueur sans décision autorisée (R-097).</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Traçabilité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Remplir les quatre maillons théorie, exigence, moyen, vérification pour « l'expérience se perd à chaque relève ».</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA301-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Risque : perte d'expérience ; exigence : retrouver motifs, preuves et versions ; moyen : décisions versionnées et liées aux pièces ; vérification : reprise par une personne extérieure avec critères fixés, en signalant les preuves introuvables (R-098).</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Compte rendu manquant</text>
+    </name>
+    <questiontext format="markdown">
+      <text>La recommandation ancienne est utilisée chaque semaine mais sa preuve d'origine est introuvable. Que faire ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA301-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Conserver clairement l'usage et le défaut de preuve, réévaluer le statut et les risques, rechercher de nouveaux éléments et saisir le responsable compétent pour confirmer, modifier ou retirer la recommandation.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Bilan incomplet</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Après un essai, le groupe archive une liste de trois actions terminées. Que faudrait-il ajouter pour apprendre ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA301-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Objectifs, résultats, obstacles, écarts, décisions et motifs, preuves, hypothèses et limites, enseignements candidats, conditions de réévaluation et responsables. Une liste d'achèvements ne constitue pas seule une leçon.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

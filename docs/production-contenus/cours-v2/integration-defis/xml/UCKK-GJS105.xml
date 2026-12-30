@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Vote et faisabilité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Neuf personnes préfèrent une option et l'examen technique favorise sa variante. Que doit montrer le compte rendu ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS105-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>La préférence brute, l'avis de faisabilité justifié et la règle de décision.</text>
+      <feedback format="markdown">
+        <text>Des lectures complémentaires restent distinctes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un seul score fusionnant rétroactivement les deux.</text>
+      <feedback format="markdown">
+        <text>Cette fusion n'était pas une règle annoncée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>L'avis technique comme résultat officiel.</text>
+      <feedback format="markdown">
+        <text>Une consultation ne vaut pas mandat de décision.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mémoire du choix</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une assemblée approuve une expérimentation de trois semaines. Quelle trace permet le réexamen ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS105-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une liste des noms des personnes présentes.</text>
+      <feedback format="markdown">
+        <text>Elle ne permet pas de reconstruire le mécanisme décidé.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre de voix seul.</text>
+      <feedback format="markdown">
+        <text>Ce nombre ne décrit ni la portée ni les actions attendues.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Le choix et ses limites, les objections, les responsables, le délai et le résultat à observer.</text>
+      <feedback format="markdown">
+        <text>La mémoire relie l'intention à l'exécution et aux effets.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Variantes examinables</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une assemblée doit choisir entre organiser une activité de soir ou abandonner le projet. Comment améliorer les options ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS105-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Choisir l'activité de soir avant d'examiner les moyens.</text>
+      <feedback format="markdown">
+        <text>La préférence initiale ne démontre pas la faisabilité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Explorer aussi une activité répartie sur deux plages et expliciter moyens, accès et report.</text>
+      <feedback format="markdown">
+        <text>Le choix gagne en pertinence lorsque les variantes représentent réellement le problème.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Forcer un vote binaire pour accélérer la séance.</text>
+      <feedback format="markdown">
+        <text>La vitesse occulte des options plausibles.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Quorum et majorité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Selon une règle fictive, dix personnes sont habilitées, huit présentes ; quorum de six, majorité stricte des suffrages exprimés. Résultat : quatre pour, trois contre, une abstention. Le choix est-il adopté ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS105-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Oui : quorum atteint et quatre voix sur sept exprimées.</text>
+      <feedback format="markdown">
+        <text>Quatre dépasse strictement la moitié de sept.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Non, parce que quatre n'est pas supérieur à la moitié des présents.</text>
+      <feedback format="markdown">
+        <text>L'abstention est exclue du dénominateur annoncé.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Non, car une majorité des dix habilités est requise.</text>
+      <feedback format="markdown">
+        <text>Cette autre règle n'est pas celle de la simulation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Choix conditionnel</text>
+    </name>
+    <questiontext format="markdown">
+      <text>L'assemblée préfère un atelier mais la disponibilité du lieu reste incertaine. Quelle décision conditionnelle est examinable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS105-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Retenir l'atelier si le responsable juge opportun de le faire.</text>
+      <feedback format="markdown">
+        <text>Le critère n'est ni explicite ni indépendant d'une volonté.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Annoncer définitivement l'atelier sans confirmation.</text>
+      <feedback format="markdown">
+        <text>Le dossier masquerait une condition non levée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Retenir l'atelier sous réserve d'une confirmation à une date connue, puis réexaminer en cas d'échec.</text>
+      <feedback format="markdown">
+        <text>La condition porte sur un fait observable et une suite annoncée.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

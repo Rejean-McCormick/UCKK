@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Fiabilité et contrôle</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un outil donne de bons résultats, mais son fournisseur peut modifier seul les tarifs et empêcher l'export. Quelle conclusion retenir ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC203-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Évaluer séparément la fiabilité et la dépendance économique ou technique.</text>
+      <feedback format="markdown">
+        <text>La performance des sorties ne démontre pas la maîtrise des moyens de production.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Déclarer l'organisation autonome parce que les résultats sont bons.</text>
+      <feedback format="markdown">
+        <text>Les conditions d'accès restent contraignantes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Déclarer l'outil nécessairement peu fiable à cause de la dépendance.</text>
+      <feedback format="markdown">
+        <text>Le contrôle et la fiabilité sont des dimensions distinctes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Distribution des gains</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une automatisation libère du temps de rédaction et impose des corrections supplémentaires à l'équipe de vérification. Quelle décision faut-il éclairer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC203-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Réduire les effectifs de rédaction selon le temps gagné localement.</text>
+      <feedback format="markdown">
+        <text>Ce gain n'intègre pas toutes les tâches déplacées.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Attribuer tout le bénéfice à l'achat de l'outil.</text>
+      <feedback format="markdown">
+        <text>Les autres contributions et risques sont alors ignorés.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Mesurer la distribution du travail, les responsabilités et l'allocation du gain net.</text>
+      <feedback format="markdown">
+        <text>Le gain technique ne dicte pas son mode de redistribution.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Test de coût complet</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un procédé manuel demande 40 minutes, contrôle inclus. Un outil demande 5 minutes de préparation, 10 de production, 14 de vérification et 8 de correction. Quel gain de temps de travail estime-t-on à qualité égale ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC203-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>25 minutes, car préparation et production durent 15 minutes.</text>
+      <feedback format="markdown">
+        <text>Vérification et correction restent nécessaires.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>3 minutes, car le total outillé est de 37 minutes.</text>
+      <feedback format="markdown">
+        <text>Toutes les étapes sont prises en compte.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>30 minutes, car la production initiale dure 10 minutes.</text>
+      <feedback format="markdown">
+        <text>Les autres étapes sont exclues à tort.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Reprise autonome</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un prestataire annonce qu'un projet peut exporter ses données. Quel essai vérifie mieux l'autonomie opérationnelle ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC203-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Reconstituer effectivement une tâche avec les exports autorisés, la documentation, les compétences et le mandat disponibles.</text>
+      <feedback format="markdown">
+        <text>La reprise exige des ressources et une capacité réelle d'action.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Télécharger un fichier sans tenter sa réutilisation.</text>
+      <feedback format="markdown">
+        <text>La disponibilité du fichier seule ne prouve pas une reprise.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Mesurer la rapidité de l'outil avant son interruption.</text>
+      <feedback format="markdown">
+        <text>La vitesse initiale ne mesure pas la résilience.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Travail déplacé</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une nouvelle méthode réduit le délai du rédacteur, mais les destinataires doivent relire davantage de documents contradictoires. Quelle observation est utile ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC203-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le seul temps de rédaction, puisque c'est l'activité automatisée.</text>
+      <feedback format="markdown">
+        <text>La charge transférée est alors invisible.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le taux d'adhésion à la méthode des rédacteurs uniquement.</text>
+      <feedback format="markdown">
+        <text>La satisfaction locale ne mesure pas l'effort de réception.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une carte avant/après incluant le temps des destinataires, les responsabilités et le recours en cas d'erreur.</text>
+      <feedback format="markdown">
+        <text>L'évaluation doit suivre le travail jusqu'aux personnes qui supportent le coût.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

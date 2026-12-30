@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Affirmation et référent</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un compte rendu comporte « le guide est accessible » et « créer une version audio ». Comment le structurer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS202-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Transformer les deux phrases en tâches sans conserver leur texte ni leur provenance.</text>
+      <feedback format="markdown">
+        <text>On perd la portée et les raisons de chaque énoncé.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Distinguer une affirmation au référent identifié et une proposition d'action.</text>
+      <feedback format="markdown">
+        <text>Les énoncés n'ont pas le même statut ni les mêmes conditions de vérification.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Créer deux faits reconnus de même statut.</text>
+      <feedback format="markdown">
+        <text>La proposition n'atteste aucune réalisation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Intégrité et vérité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une note signée contient une estimation manifestement erronée. Que peut-on retenir ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS202-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>L'estimation devient valide parce que la note a été signée.</text>
+      <feedback format="markdown">
+        <text>La signature ne vérifie pas le raisonnement de l'auteur.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La présence de l'erreur prouve que la signature technique est fausse.</text>
+      <feedback format="markdown">
+        <text>L'erreur de contenu n'implique pas à elle seule une altération.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La signature peut soutenir l'intégrité ou l'origine, sans établir la validité de l'estimation.</text>
+      <feedback format="markdown">
+        <text>Intégrité, provenance et validité sont distinctes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>État et index</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux paquets portent la même carte logique ; l'un fournit un index par mot, l'autre par thème. Quelle relation envisager ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS202-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Un même état logique peut être empaqueté ou projeté différemment.</text>
+      <feedback format="markdown">
+        <text>Les structures de consultation ne définissent pas nécessairement un nouvel état.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Deux états logiques sont obligatoires car les index diffèrent.</text>
+      <feedback format="markdown">
+        <text>Une représentation différenciée ne prouve pas une divergence logique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un paquet peut remplacer le contenu logique par son index.</text>
+      <feedback format="markdown">
+        <text>L'index ne doit pas effacer l'état de référence.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Proposition révisable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une ressource décrit trois fonctions. Un commentaire en recommande une quatrième. Quelle représentation conserve le sens du commentaire ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS202-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Éliminer le commentaire de la carte tant qu'il n'est pas approuvé.</text>
+      <feedback format="markdown">
+        <text>Une proposition non reconnue peut néanmoins être documentée et examinée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Lier la quatrième fonction à une proposition dépendant de sa source, distincte des trois fonctions documentées.</text>
+      <feedback format="markdown">
+        <text>La distinction garde le statut et la provenance visibles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Inscrire les quatre fonctions comme règles admises.</text>
+      <feedback format="markdown">
+        <text>Cette fusion reconnaît une modification non établie.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Comparer trois preuves</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une hypothèse est soutenue par une note ; une fiche décrit la construction de sa représentation ; un reçu atteste sa publication. Que démontrent ensemble ces pièces ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS202-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Trois confirmations indépendantes de la vérité de l'hypothèse.</text>
+      <feedback format="markdown">
+        <text>La construction et la diffusion ne constituent pas deux validations épistémiques.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un reçu suffisamment récent rend les deux autres pièces superflues.</text>
+      <feedback format="markdown">
+        <text>Une trace de diffusion ne documente ni méthode ni raisonnement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Trois aspects distincts à examiner : soutien, production et diffusion.</text>
+      <feedback format="markdown">
+        <text>Le nombre de pièces ne transforme pas leur rôle respectif.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Lectures multiples</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une consultation donne A dominant en lecture brute et B dominant selon un poids d'expertise fictif. Comment présenter les résultats ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP202-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Conserver les deux lectures, leurs critères et leur portée consultative.</text>
+      <feedback format="markdown">
+        <text>Les perspectives restent comparables sans être fusionnées.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Afficher uniquement la lecture pondérée parce qu'elle est plus détaillée.</text>
+      <feedback format="markdown">
+        <text>Cela efface une information démocratique distincte.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Additionner les résultats bruts et pondérés sans nouvelle règle.</text>
+      <feedback format="markdown">
+        <text>Ces mesures ne partagent pas une unité directement additionnable.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Expertise située</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une contribution documente une compétence en maintenance. Une équipe doit choisir des personnes pour un projet pédagogique. Que faire du signal EkoH ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP202-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Ignorer toute preuve de maintenance parce qu'il s'agit d'un projet éducatif.</text>
+      <feedback format="markdown">
+        <text>Le rôle technique peut être pertinent même dans un autre secteur.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>L'examiner pour les responsabilités de maintenance pertinentes, sans lui attribuer une compétence pédagogique générale.</text>
+      <feedback format="markdown">
+        <text>L'expertise reste contextualisée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Utiliser le signal comme classement universel pour tous les rôles.</text>
+      <feedback format="markdown">
+        <text>Une preuve locale ne qualifie pas n'importe quel domaine.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Calcul consultatif</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Dans une simulation, A reçoit quatre choix de poids 1 et B trois choix de poids 2. Quelle présentation est exacte ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP202-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Lecture brute A 4, B 6 ; pondérée identique.</text>
+      <feedback format="markdown">
+        <text>La somme pondérée n'est pas un décompte de personnes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>A est finalisé automatiquement, car quatre personnes sont plus nombreuses.</text>
+      <feedback format="markdown">
+        <text>La lecture brute ne définit pas seule l'autorité ou la procédure finale.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Lecture brute A 4, B 3 ; lecture pondérée A 4, B 6 ; retenir distinctement les deux.</text>
+      <feedback format="markdown">
+        <text>Le poids modifie la comparaison, pas le nombre de personnes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Reproduire une pondération</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une règle simulée est modifiée et donne un autre classement. Quelle trace permet de reproduire les deux comparaisons ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP202-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Version de chaque règle, choix, poids et justification contextualisée de ces poids.</text>
+      <feedback format="markdown">
+        <text>Le calcul reste intelligible et refaisable selon ses hypothèses.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Total final sans indiquer les coefficients.</text>
+      <feedback format="markdown">
+        <text>Le total seul ne permet pas de refaire le calcul.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Nouveau classement qui efface l'ancien tableau.</text>
+      <feedback format="markdown">
+        <text>La comparaison des hypothèses disparaît.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Autorité finale</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Dans un tableau, le résultat pondéré consultatif est titré « décision définitive » avant la délibération. Quel correctif apporter ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP202-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Masquer la lecture pondérée pour éviter toute divergence.</text>
+      <feedback format="markdown">
+        <text>La divergence peut être examinée si les rôles des lectures sont distincts.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Présenter symétriquement les lectures, indiquer leur portée et réserver la décision au mandat reconnu.</text>
+      <feedback format="markdown">
+        <text>Le vocabulaire ne doit pas imposer la conclusion.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conserver le titre si la pondération repose sur des preuves de qualité.</text>
+      <feedback format="markdown">
+        <text>Même de bonnes preuves ne substituent pas un calcul à l'autorité.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

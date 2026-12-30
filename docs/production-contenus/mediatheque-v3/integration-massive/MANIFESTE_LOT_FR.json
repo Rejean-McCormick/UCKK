@@ -1,0 +1,31 @@
+{
+  "lot": "UCKK-FR-INTEGRATION-MASSIVE-02-2026-12-29",
+  "mode": "Intégration locale réelle, additive, sans publication",
+  "fichiers": [
+    {
+      "fichier": "AUDIT_LOTS_FR.md",
+      "sha256": "7eec3c9e286a76119dd6719731083d3cb15caf96d93858ce72e267d5ac902a64",
+      "octets": 3463
+    },
+    {
+      "fichier": "INTEGRER_LOT_FR.ps1",
+      "sha256": "cc438cd21bb9df05306c55959be724d0139cff90efc930057c9a2e54fb654312",
+      "octets": 13729
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "sha256": "c5a753cd3317b00a0d705058f04f6a248639bbdbcefaebf1da25ee1ff63c7c2e",
+      "octets": 4804
+    },
+    {
+      "fichier": "LOTS_FR.json",
+      "sha256": "0b1d7b7e61bafb07c69973673f9976c274209592c85bbe30a398c977321783dd",
+      "octets": 241519
+    },
+    {
+      "fichier": "integrer_lot_fr.php",
+      "sha256": "c591322c2788439ab420cef6362aa716f393884004a1d6ea4c01f6c610e2a29b",
+      "octets": 29607
+    }
+  ]
+}

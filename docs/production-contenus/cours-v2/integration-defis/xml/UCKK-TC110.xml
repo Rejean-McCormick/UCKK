@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Statut des énoncés</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Dans une assemblée, un membre dit : « Je préfère fermer plus tôt ». Comment consigner cet énoncé ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC110-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Comme preuve que l'ouverture tardive est nuisible.</text>
+      <feedback format="markdown">
+        <text>La préférence n'établit aucun effet observé.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Comme décision puisque l'énoncé a été présenté à l'assemblée.</text>
+      <feedback format="markdown">
+        <text>Une parole ne vaut pas décision adoptée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Comme préférence ou proposition, distincte d'une information factuelle.</text>
+      <feedback format="markdown">
+        <text>L'énoncé exprime une orientation à argumenter.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Version d'une décision</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une assemblée modifie une date approuvée le mois précédent. Quelle trace conserver ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC110-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Conserver la nouvelle date sans rattachement au texte antérieur.</text>
+      <feedback format="markdown">
+        <text>La portée du changement reste difficile à comprendre.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une nouvelle version motivée, reliée à la décision précédente et aux actions de suivi.</text>
+      <feedback format="markdown">
+        <text>Le changement devient compréhensible et traçable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Remplacer la date dans l'ancien procès-verbal sans signalement.</text>
+      <feedback format="markdown">
+        <text>Le parcours de décision disparaît.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mandat excédé</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe chargé de recommander des catégories propose leur publication immédiate. Quel traitement convient ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC110-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Consigner cette proposition et saisir l'instance habilitée à autoriser la publication.</text>
+      <feedback format="markdown">
+        <text>La recommandation peut être transmise sans usurper un autre mandat.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Publier puisque la majorité du groupe est favorable.</text>
+      <feedback format="markdown">
+        <text>Une majorité ne crée pas une compétence absente.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Effacer la proposition du procès-verbal.</text>
+      <feedback format="markdown">
+        <text>La proposition et ses limites peuvent utilement être conservées.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Avis minoritaire</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une option remporte une majorité, mais une objection expose un risque de mise en œuvre. Quelle synthèse est utile ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC110-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Dissimuler l'objection pour donner une image cohérente.</text>
+      <feedback format="markdown">
+        <text>Le dossier perd une information importante.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Annuler automatiquement toute décision dès qu'une objection subsiste.</text>
+      <feedback format="markdown">
+        <text>Le traitement des objections dépend des règles et du mandat.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Présenter le choix, les critères et l'objection pertinente avec son statut.</text>
+      <feedback format="markdown">
+        <text>La décision reste intelligible et réexaminable.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Registre transmissible</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une autre équipe reprend une décision six mois plus tard. Que doit lui permettre de retrouver le registre ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC110-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le nom de l'animateur, sans conditions ni échéances.</text>
+      <feedback format="markdown">
+        <text>L'identité de l'animateur ne suffit pas à guider l'exécution.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Mandat, version, motifs, actions, responsables, échéances et accès aux sources pertinentes.</text>
+      <feedback format="markdown">
+        <text>Cette structure permet une continuité réelle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La liste exhaustive des opinions informelles seulement.</text>
+      <feedback format="markdown">
+        <text>Elle ne décrit pas les responsabilités ou le résultat.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

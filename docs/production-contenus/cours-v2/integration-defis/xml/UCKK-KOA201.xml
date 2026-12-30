@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Assertion située</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un dossier indique « le stock est suffisant ». Quelle révision rend l’assertion plus facilement vérifiable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA201-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Ajouter uniquement un lien vers le dossier.</text>
+      <feedback format="markdown">
+        <text>Le lien seul ne précise pas ce qui a été mesuré.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Remplacer « suffisant » par « très suffisant ».</text>
+      <feedback format="markdown">
+        <text>Le renforcement verbal n’ajoute pas de mesure ni de contexte.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Préciser le stock mesuré, la quantité, la période, l’unité et le critère de suffisance.</text>
+      <feedback format="markdown">
+        <text>Les conditions d’application permettent de confronter la proposition à des éléments de preuve.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Intégrité et vérité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>L’empreinte d’un relevé correspond à celle d’une version archivée. Quelle conclusion est justifiée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA201-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le relevé est exact puisque ses octets sont inchangés.</text>
+      <feedback format="markdown">
+        <text>Une affirmation erronée peut être intègre.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Le contenu contrôlé correspond à la version de référence ; son assertion doit encore être examinée.</text>
+      <feedback format="markdown">
+        <text>L’intégrité ne règle ni la justesse ni le statut de reconnaissance.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La mesure a nécessairement été reconnue par une autorité compétente.</text>
+      <feedback format="markdown">
+        <text>La reconnaissance constitue une décision distincte.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Statut en lecture</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe affiche une assertion contestée dans un tableau de travail. Comment conserver son statut ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA201-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Afficher son statut contesté et les conditions éventuelles de réutilisation.</text>
+      <feedback format="markdown">
+        <text>Une projection de lecture ne transforme pas une proposition en référence reconnue.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Présenter l’assertion comme référence parce qu’elle figure dans le tableau.</text>
+      <feedback format="markdown">
+        <text>L’affichage ne vaut pas reconnaissance.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Supprimer le statut pour simplifier les comparaisons.</text>
+      <feedback format="markdown">
+        <text>La simplification ferait perdre l’information sur le degré d’admission.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Granularité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un compte rendu affirme que trente personnes ont participé et maîtrisent désormais un savoir. Le registre prouve seulement la présence. Que faire ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA201-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Conserver l’assertion composée et reconnaître l’ensemble.</text>
+      <feedback format="markdown">
+        <text>Une preuve partielle ne soutient pas chaque proposition.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Séparer les deux assertions et chercher une preuve d’apprentissage distincte.</text>
+      <feedback format="markdown">
+        <text>Une source de présence ne prouve pas une compétence acquise.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Remplacer les deux assertions par un total de participants satisfaits.</text>
+      <feedback format="markdown">
+        <text>Cela introduit encore une propriété non mesurée.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Projection reproductible</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une bibliothèque présente un total calculé à partir de plusieurs états de connaissance. Quel enregistrement permet de refaire le calcul ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA201-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Les versions d’origine, le périmètre, les règles de sélection, les unités et le calcul.</text>
+      <feedback format="markdown">
+        <text>La projection doit pouvoir être reconstruite sans deviner ses transformations.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>L’ensemble des documents archivés sans identifier ceux utilisés.</text>
+      <feedback format="markdown">
+        <text>Un inventaire général n’établit pas le périmètre effectif du calcul.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le total final avec la date de présentation uniquement.</text>
+      <feedback format="markdown">
+        <text>Cela ne donne pas les entrées ni la méthode.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

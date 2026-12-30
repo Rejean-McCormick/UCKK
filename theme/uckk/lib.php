@@ -475,15 +475,19 @@ function theme_uckk_get_setting_file_url(string $filearea): string {
 }
 
 /**
- * Return the configured login background image URLs.
+ * Return the configured day, twilight and night background image URLs.
  *
- * The old loginbackground setting is kept as a fallback. The three new file
- * areas support the day / between / night visual cycle on the login page.
+ * Each period can be overridden by an administrator. An explicit fallback
+ * (such as the home page background) takes precedence over the legacy login
+ * image and the bundled artwork when a period has no override.
  *
+ * @param string $fallback Explicit background URL for the current page, if configured.
  * @return array<string, string>
  */
-function theme_uckk_get_login_background_urls(): array {
-    $legacy = theme_uckk_get_setting_file_url('loginbackground');
+function theme_uckk_get_login_background_urls(string $fallback = ''): array {
+    if ($fallback === '') {
+        $fallback = theme_uckk_get_setting_file_url('loginbackground');
+    }
 
     // Bundled defaults are versioned with the theme so a fresh Moodle DB/moodledata
     // keeps the UCKK day / twilight / night identity without manual re-upload.
@@ -498,27 +502,11 @@ function theme_uckk_get_login_background_urls(): array {
     $between = theme_uckk_get_setting_file_url('loginbackgroundbetween');
     $night = theme_uckk_get_setting_file_url('loginbackgroundnight');
 
-    // The legacy single background remains a global fallback when configured.
-    // Otherwise use the bundled, source-controlled UCKK artwork.
-    if ($day === '') {
-        $day = $legacy !== '' ? $legacy : $defaults['day'];
-    }
-
-    if ($between === '') {
-        $between = $legacy !== '' ? $legacy : $defaults['between'];
-    }
-
-    if ($night === '') {
-        $night = $legacy !== '' ? $legacy : $defaults['night'];
-    }
-
-    $fallback = $legacy !== '' ? $legacy : $night;
-
     return [
-        'day' => $day,
-        'between' => $between,
-        'night' => $night,
-        'fallback' => $fallback,
+        'day' => $day ?: ($fallback ?: $defaults['day']),
+        'between' => $between ?: ($fallback ?: $defaults['between']),
+        'night' => $night ?: ($fallback ?: $defaults['night']),
+        'fallback' => $fallback ?: ($night ?: $defaults['night']),
     ];
 }
 

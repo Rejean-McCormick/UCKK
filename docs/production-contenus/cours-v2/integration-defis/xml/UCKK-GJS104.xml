@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Indépendance des sources</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un rapport et une publication reproduisent le même témoignage sur un incident. Combien de confirmations indépendantes apportent-ils sur ce récit ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS104-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Aucune information, puisque les sources se répètent.</text>
+      <feedback format="markdown">
+        <text>Le témoignage demeure un élément situé.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une provenance commune, à compléter par d'autres traces ou témoignages indépendants.</text>
+      <feedback format="markdown">
+        <text>La duplication documentaire ne constitue pas une triangulation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Deux confirmations, puisque les documents sont distincts.</text>
+      <feedback format="markdown">
+        <text>Il faut examiner la source initiale, non le nombre de supports.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Rapport et correction</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une enquête révèle plusieurs retards documentés sans établir leur cause. Comment présenter une amélioration ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS104-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Distinguer les retards, les hypothèses ouvertes, l'autorité compétente et l'essai correctif.</text>
+      <feedback format="markdown">
+        <text>La recommandation peut avancer sans supposer une faute.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Accuser le responsable dont le nom apparaît le plus souvent.</text>
+      <feedback format="markdown">
+        <text>La présence dans les traces ne démontre pas une causalité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Attendre que toutes les intentions soient connues avant toute recommandation.</text>
+      <feedback format="markdown">
+        <text>Un changement testable peut être proposé avec des limites explicites.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Portée d'une pièce</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un reçu indique qu'un dossier a été déposé lundi. Que prouve-t-il directement ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS104-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Que toutes les pièces étaient présentes lundi.</text>
+      <feedback format="markdown">
+        <text>Le reçu ne renseigne pas nécessairement leur contenu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Que la décision finale devait intervenir le lundi.</text>
+      <feedback format="markdown">
+        <text>Le délai dépend de règles et d'autres événements.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La réception indiquée, sous réserve d'authenticité, pas la complétude du dossier.</text>
+      <feedback format="markdown">
+        <text>Il faut limiter la proposition soutenue par chaque trace.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Hypothèses concurrentes</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une hausse des dossiers en attente coïncide avec une nouvelle règle. Quel contrôle réduit une fausse attribution ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS104-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Écarter l'hypothèse réglementaire sans vérifier les étapes.</text>
+      <feedback format="markdown">
+        <text>La règle reste une piste à éprouver.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Comparer volume d'entrées, définitions des états, période et étapes du traitement.</text>
+      <feedback format="markdown">
+        <text>L'évolution peut avoir plusieurs causes combinées.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Attribuer toute la hausse à la nouvelle règle seule.</text>
+      <feedback format="markdown">
+        <text>La coïncidence temporelle n'établit pas un mécanisme unique.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Contradiction du rapport</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une réponse documentée conteste une généralisation dans un projet de rapport. Quelle suite respecte la démarche ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS104-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Revoir la généralisation, garder les observations étayées et enregistrer la correction motivée.</text>
+      <feedback format="markdown">
+        <text>La contradiction vise les propositions et améliore la portée de la conclusion.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Supprimer toute l'enquête pour préserver la relation.</text>
+      <feedback format="markdown">
+        <text>On perd des observations toujours valables.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Ignorer la réponse puisqu'elle intervient après la rédaction.</text>
+      <feedback format="markdown">
+        <text>Le réexamen doit rester possible avant la conclusion.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

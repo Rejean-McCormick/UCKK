@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Mandat d’un agent</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un agent reçoit pour tâche de comparer deux dossiers à un référentiel. Peut-il choisir une nouvelle finalité de travail ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA211-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Oui, si sa nouvelle finalité facilite le calcul.</text>
+      <feedback format="markdown">
+        <text>L’utilité apparente ne modifie pas la responsabilité du choix.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Oui, dès lors qu’il maîtrise techniquement la comparaison.</text>
+      <feedback format="markdown">
+        <text>La capacité d’exécution ne confère pas le pouvoir de définir la finalité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Non, son mandat porte sur une comparaison bornée et des sorties identifiées.</text>
+      <feedback format="markdown">
+        <text>Distribuer les tâches ne transfère pas l’autorité sur leur finalité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Statut d’un artefact</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un agent assemble plusieurs connaissances dont une contestée. Comment doit-il transmettre le résultat de travail ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA211-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Supprimer le statut ancien pour obtenir un résultat homogène.</text>
+      <feedback format="markdown">
+        <text>Cela masquerait une limite substantielle du travail.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Promouvoir l’élément contesté parce qu’il entre dans un nouveau calcul.</text>
+      <feedback format="markdown">
+        <text>Une transformation ne vaut pas reconnaissance.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Conserver provenance, portée et statut de l’élément contesté.</text>
+      <feedback format="markdown">
+        <text>Sa consommation ne le transforme pas en référence reconnue.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Conflit entre agents</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux agents livrent des résultats incompatibles sur les mêmes entrées. Quelle coordination est appropriée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA211-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Fusionner les deux résultats sans analyser leur divergence.</text>
+      <feedback format="markdown">
+        <text>La fusion peut cacher le conflit sans le résoudre.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Conserver les traces et retourner le dossier au mécanisme d’examen désigné.</text>
+      <feedback format="markdown">
+        <text>L’incompatibilité exige une vérification des conditions et des preuves.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Retenir automatiquement le résultat livré en premier.</text>
+      <feedback format="markdown">
+        <text>La priorité temporelle ne démontre pas sa justesse.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Révision humaine</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un calcul produit les éléments nécessaires pour examiner un cas d’exception réservé à une personne habilitée. Quelle sortie autoriser ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA211-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Appliquer l’exception si les éléments du calcul sont complets.</text>
+      <feedback format="markdown">
+        <text>La complétude technique ne confère pas le droit de décider.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Remettre les éléments pour examen humain sans prendre la décision à sa place.</text>
+      <feedback format="markdown">
+        <text>Préparer une appréciation et décider d’une exception sont des responsabilités différentes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Produire une décision définitive et demander une validation facultative.</text>
+      <feedback format="markdown">
+        <text>L’étape réservée à l’humain ne peut pas devenir un simple contrôle facultatif.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Retour répété</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un résultat d’agent est transmis deux fois au propriétaire du dossier. Quelle condition protège le travail distribué ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA211-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Corréler les remises et préserver l’unicité de la conséquence logique.</text>
+      <feedback format="markdown">
+        <text>Une communication peut être répétée sans provoquer une mutation durable supplémentaire.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Ajouter automatiquement un résultat valide par remise.</text>
+      <feedback format="markdown">
+        <text>La répétition risquerait de doubler un effet métier.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Écraser sans vérification toute sortie existante du propriétaire.</text>
+      <feedback format="markdown">
+        <text>Une reprise ne dispense pas d’examiner l’identité de l’intention ni l’autorité locale.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

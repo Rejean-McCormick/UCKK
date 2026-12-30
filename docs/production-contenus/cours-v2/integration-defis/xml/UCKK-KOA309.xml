@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Hypothèse locale</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe souhaite tester un parcours de partage documentaire. Quelle première étape respecte une démarche locale et révisable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA309-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Déployer d’emblée le même parcours dans plusieurs groupes sans examen préalable.</text>
+      <feedback format="markdown">
+        <text>Le changement d’échelle ne remplace pas la compréhension des besoins locaux.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Définir le besoin avec les intéressés, les conditions de refus et une hypothèse d’essai observable.</text>
+      <feedback format="markdown">
+        <text>Un pilote se construit avec un problème réel et des conditions d’évaluation explicites.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Traiter le document de cadrage d’une cohorte envisagée comme preuve de succès.</text>
+      <feedback format="markdown">
+        <text>Une proposition de cohorte ne rend pas compte d’une expérimentation réalisée.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Découverte et état logique</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une fiche conserve son identité et son engagement précis, mais son lieu d’hébergement change. Que faut-il mettre à jour ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA309-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Tous les identifiants historiques de la fiche dans chaque archive.</text>
+      <feedback format="markdown">
+        <text>Une modification d’hébergement n’implique pas nécessairement la perte des références.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Les informations de découverte du lieu, sans inventer une nouvelle version de l’état.</text>
+      <feedback format="markdown">
+        <text>Le lieu de découverte et les références logiques aux états remplissent des fonctions différentes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La signification de la fiche, puisque le lieu change.</text>
+      <feedback format="markdown">
+        <text>La sémantique ne découle pas du serveur qui la présente.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Fédérer sans uniformiser</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux groupes veulent échanger des fiches mais leurs horaires d’atelier diffèrent. Quel accord est utile ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA309-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Fixer les règles communes de références, formats, droits et admission, en conservant les calendriers locaux.</text>
+      <feedback format="markdown">
+        <text>La compatibilité nécessaire à l’échange n’exige pas l’uniformité des usages internes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Échanger les fiches sans définir leur référence ni les droits applicables.</text>
+      <feedback format="markdown">
+        <text>Cette absence d’accord empêcherait une coopération intelligible.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Imposer le même horaire aux deux groupes pour garantir la fédération.</text>
+      <feedback format="markdown">
+        <text>Les calendriers ne sont pas forcément une condition d’interopérabilité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Copie locale et fraîcheur</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une liaison indisponible oblige un groupe à travailler avec une copie identifiée d’une fiche. Quel statut afficher ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA309-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Version locale identifiée, synchronisation indisponible et fraîcheur non confirmée.</text>
+      <feedback format="markdown">
+        <text>La continuité d’usage est distincte de la connaissance de l’état externe le plus récent.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Document inutilisable par nature dès que le réseau est coupé.</text>
+      <feedback format="markdown">
+        <text>Une copie locale peut rester utile dans le périmètre prévu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Version mondiale la plus récente parce qu’elle est accessible.</text>
+      <feedback format="markdown">
+        <text>La disponibilité locale ne prouve pas l’absence de révisions ailleurs.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Indicateur de fédération</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une expérimentation semble efficace car une personne répond sans cesse aux difficultés des deux groupes. Quel test renseigne mieux sur sa durabilité ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA309-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Mesurer uniquement le nombre de fiches jointes à l’archive finale.</text>
+      <feedback format="markdown">
+        <text>L’archive seule ne renseigne pas sur leur reprise ni la charge humaine.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Mesurer l’effort de coordination, les références retrouvées et la possibilité de reprendre sans cette personne.</text>
+      <feedback format="markdown">
+        <text>Un résultat apparent peut reposer sur une dépendance invisible.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Mesurer seulement le nombre de messages envoyés par cette personne.</text>
+      <feedback format="markdown">
+        <text>L’activité de coordination ne démontre pas l’autonomie du dispositif.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

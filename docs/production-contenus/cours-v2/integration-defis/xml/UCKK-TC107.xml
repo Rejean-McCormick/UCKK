@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Connaissance examinable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un témoignage signale qu'une tâche est difficile. Comment l'intégrer à un dossier de connaissance ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC107-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Faire du témoignage un constat général sur tous les utilisateurs.</text>
+      <feedback format="markdown">
+        <text>La généralisation n'est pas étayée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>L'écarter parce qu'il est qualitatif.</text>
+      <feedback format="markdown">
+        <text>Une connaissance située peut éclairer une question.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Identifier provenance, portée et limites, et distinguer ses interprétations.</text>
+      <feedback format="markdown">
+        <text>Le témoignage reste utile sans prétendre représenter tous les cas.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Orientation motivée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux solutions sont techniquement possibles mais utilisent des ressources différentes. Que faut-il pour choisir collectivement ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC107-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Demander à l'outil numérique de trancher seul.</text>
+      <feedback format="markdown">
+        <text>L'outil ne porte ni mandat ni responsabilité de la décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Rendre visibles le mandat, les critères et les arbitrages fondés sur les informations disponibles.</text>
+      <feedback format="markdown">
+        <text>Les connaissances éclairent le choix sans le remplacer.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Adopter l'option qui comporte le plus de documents.</text>
+      <feedback format="markdown">
+        <text>La quantité de documentation ne fixe pas le critère de décision.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Exécution bornée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne autorisée à mettre en page un règlement découvre une ambiguïté dans le texte. Quelle action respecte son mandat ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC107-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Signaler l'ambiguïté au responsable habilité, sans changer la règle.</text>
+      <feedback format="markdown">
+        <text>L'autorisation de forme ne comprend pas une réforme du fond.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Réécrire la clause pour la rendre plus claire.</text>
+      <feedback format="markdown">
+        <text>Même une amélioration apparente dépasse le mandat.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Suspendre le règlement dans son ensemble.</text>
+      <feedback format="markdown">
+        <text>Le rôle de mise en page ne dispose pas de cette autorité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mémoire utile</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un projet a livré l'objet prévu, mais une difficulté d'usage subsiste. Qu'inscrire dans la mémoire ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC107-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Uniquement les preuves de livraison.</text>
+      <feedback format="markdown">
+        <text>Elles ne renseignent pas l'effet réel ou la difficulté.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Tous les messages sans organisation ni contexte.</text>
+      <feedback format="markdown">
+        <text>L'accumulation ne facilite pas nécessairement l'apprentissage.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La décision, la réalisation, les éléments vérifiables, la difficulté et les suites possibles.</text>
+      <feedback format="markdown">
+        <text>Le retour d'expérience nourrit le prochain cycle de compréhension.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Trois dimensions</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une équipe confond les capacités d'un logiciel avec les objectifs pédagogiques de l'école. Quelle distinction rétablir ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC107-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>L'école et l'outil sont identiques dès qu'ils diffusent des ressources.</text>
+      <feedback format="markdown">
+        <text>La diffusion ne résume pas la fonction pédagogique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Le mouvement donne un cadre de coopération, l'école structure l'apprentissage et l'infrastructure fournit des moyens.</text>
+      <feedback format="markdown">
+        <text>Ces dimensions répondent à des questions différentes et complémentaires.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>L'outil définit seul les finalités du mouvement.</text>
+      <feedback format="markdown">
+        <text>Un moyen technique ne fixe pas les finalités.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

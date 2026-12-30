@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Conflit narratif</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un conte met en scène deux gardiens en désaccord sur le partage d'une bibliothèque. Par où commencer l'analyse ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC105-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Par la personnalité supposée de l'auteur.</text>
+      <feedback format="markdown">
+        <text>Le récit ne démontre pas les intentions réelles de son créateur.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Par les obstacles, choix et conséquences décrites pour chaque gardien.</text>
+      <feedback format="markdown">
+        <text>La structure du conflit précède l'attribution d'un sens moral unique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Par une morale préalable à illustrer avec chaque scène.</text>
+      <feedback format="markdown">
+        <text>Une conclusion imposée peut effacer les tensions du récit.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Fonction d'un récit</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une école raconte une fable chaque année lors de son accueil. Que permet d'établir cette observation ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC105-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Une pratique de transmission à examiner ; ses effets d'appartenance restent à étudier.</text>
+      <feedback format="markdown">
+        <text>L'observation est distincte de l'hypothèse sur la fonction sociale.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Que tous les élèves adhèrent à la même valeur.</text>
+      <feedback format="markdown">
+        <text>La répétition n’établit pas une adhésion uniforme.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Que les événements de la fable ont eu lieu.</text>
+      <feedback format="markdown">
+        <text>L'usage social d'un récit ne démontre pas sa réalité historique.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Analogies limitées</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une fiction compare un registre collectif à un jardin qu'il faut entretenir. Quelle conclusion est défendable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC105-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Appliquer directement les règles de jardinage à la gestion des données.</text>
+      <feedback format="markdown">
+        <text>Des contraintes différentes rendent cette transposition injustifiée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Déduire que le registre appartient nécessairement à son jardinier.</text>
+      <feedback format="markdown">
+        <text>La métaphore n'énonce pas une règle réelle de propriété.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Examiner en quoi les deux exigent un entretien, puis identifier les limites de la comparaison.</text>
+      <feedback format="markdown">
+        <text>L'analogie éclaire un aspect sans confondre les objets.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Rôle et autorité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Dans une scène, un personnage proclamé juge rend une sentence symbolique. Que peut-on en conclure sur son interprète ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC105-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Ses paroles décrivent toutes ses opinions personnelles.</text>
+      <feedback format="markdown">
+        <text>L'identité du créateur n'est pas réductible au personnage.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Il exerce un rôle fictif, sans mandat réel découlant de la scène.</text>
+      <feedback format="markdown">
+        <text>Le masque et l'autorité institutionnelle sont distincts.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Il acquiert une autorité disciplinaire par son interprétation.</text>
+      <feedback format="markdown">
+        <text>Le rôle fictif ne crée aucun mandat réel.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Choix non caricaturés</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une histoire veut traiter le partage d'une ressource fragile. Quelle écriture favorise la délibération ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC105-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Deux options sérieuses, chacune avec ses raisons, bénéfices et difficultés possibles.</text>
+      <feedback format="markdown">
+        <text>La tension devient examinable sans imposer l'adhésion à un message.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un héros généreux et un opposant présenté sans motif.</text>
+      <feedback format="markdown">
+        <text>Ce contraste réduit la réflexion à un choix attendu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une morale annoncée avant une seule option réussie.</text>
+      <feedback format="markdown">
+        <text>La structure invite à répéter une leçon plutôt qu'à délibérer.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

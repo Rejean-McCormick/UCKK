@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Relations explicites</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une carte relie « dossier » et « comité » par une flèche sans légende. Quelle amélioration rend la relation vérifiable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC101-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Remplacer la flèche par un trait plus épais.</text>
+      <feedback format="markdown">
+        <text>L'épaisseur ne précise pas la relation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Ajouter trois concepts voisins.</text>
+      <feedback format="markdown">
+        <text>Des concepts supplémentaires ne résolvent pas l'ambiguïté.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Indiquer « le dossier déclenche l'examen du comité », puis fournir une pièce d'appui.</text>
+      <feedback format="markdown">
+        <text>Le verbe expose le mécanisme et la pièce permet de le contrôler.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Cartes concurrentes</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Vous demandez à une IA d'explorer un retard à partir de données fictives. Quelle consigne favorise deux interprétations examinables ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC101-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Fusionner immédiatement les résultats en une carte définitive.</text>
+      <feedback format="markdown">
+        <text>La fusion prématurée masque les divergences.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Construire une carte des responsabilités et une carte des obstacles, en distinguant hypothèses et observations.</text>
+      <feedback format="markdown">
+        <text>Deux cadres différents font apparaître des relations différentes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Produire deux mises en page de la même carte.</text>
+      <feedback format="markdown">
+        <text>Le changement esthétique ne crée pas de véritable alternative.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Sources insuffisantes</text>
+    </name>
+    <questiontext format="markdown">
+      <text>L'IA ajoute qu'un comité refuse régulièrement les demandes, mais aucune donnée initiale ne le mentionne. Quel statut donner à cette affirmation ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC101-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Hypothèse à vérifier, avec une source à rechercher.</text>
+      <feedback format="markdown">
+        <text>La proposition nouvelle n'est pas établie par les données reçues.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Observation confirmée si l'explication semble cohérente.</text>
+      <feedback format="markdown">
+        <text>La vraisemblance ne constitue pas une preuve.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Erreur certaine à effacer définitivement.</text>
+      <feedback format="markdown">
+        <text>Il faut examiner la provenance avant de trancher.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mémoire révisable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Après quinze échanges avec une IA, un groupe souhaite reprendre l'enquête la semaine suivante. Quel support préparer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC101-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une copie du dernier message uniquement.</text>
+      <feedback format="markdown">
+        <text>Les versions, sources et objections précédentes disparaissent.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une image finale de la carte sans références.</text>
+      <feedback format="markdown">
+        <text>Une représentation seule ne conserve pas la justification.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une fiche stable du problème, un tableau des propositions et les sources attribuées.</text>
+      <feedback format="markdown">
+        <text>Ces éléments permettent de poursuivre sans dépendre du fil conversationnel.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Contradiction utile</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un collègue montre que deux liens de votre carte confondent causalité et corrélation. Comment réviser ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC101-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Changer les couleurs des liens litigieux sans explication.</text>
+      <feedback format="markdown">
+        <text>La couleur ne clarifie ni la preuve ni la relation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Modifier les liens concernés, conserver la justification et documenter l'objection.</text>
+      <feedback format="markdown">
+        <text>La modification traite la relation contestée et préserve la trace de révision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Éliminer toute la carte pour éviter la controverse.</text>
+      <feedback format="markdown">
+        <text>Les éléments solides sont perdus inutilement.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

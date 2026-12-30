@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Délibération examinable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Trois membres déposent des propositions différentes concernant un service. Que préparer avant de solliciter un choix ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA206-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Retenir la proposition la plus longue pour gagner du temps.</text>
+      <feedback format="markdown">
+        <text>La longueur ne constitue pas un critère de validité ou de décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Réunir les trois textes dans un seul document sans relever leur divergence.</text>
+      <feedback format="markdown">
+        <text>La fusion masque les désaccords qui éclairent le choix.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Clarifier l’enjeu, les options, les raisons, les objections et les contraintes.</text>
+      <feedback format="markdown">
+        <text>La matière délibérative devient examinable sans prétendre décider.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Lecture et finalisation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une consultation pondérée privilégie une option peu soutenue au scrutin brut. Comment préparer une décision selon le modèle présenté ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA206-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Conserver les deux lectures et faire intervenir l’autorité compétente selon une procédure justifiée.</text>
+      <feedback format="markdown">
+        <text>Une lecture aide à choisir, mais ne finalise pas à elle seule une décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Masquer la lecture défavorable avant de publier le choix.</text>
+      <feedback format="markdown">
+        <text>Il faut conserver une matière examinable et ne pas créer un faux consensus.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Déclarer vainqueur le résultat pondéré sans examiner la procédure.</text>
+      <feedback format="markdown">
+        <text>La lecture ne détient pas automatiquement l’autorité de finalisation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Décision et dossier</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Dans le parcours étudié, une décision Konnaxion est finalisée et un travail doit être créé. Quel partage des responsabilités convient ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA206-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Copier la décision dans Orgo et en faire une décision civique autonome.</text>
+      <feedback format="markdown">
+        <text>L’état civique conserve son propriétaire.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Noter dans Konnaxion que l’opération est achevée dès la finalisation.</text>
+      <feedback format="markdown">
+        <text>Finaliser la décision ne garantit aucun résultat opérationnel.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Relier le DecisionRecord civique à un dossier Orgo, qui conserve la responsabilité opérationnelle.</text>
+      <feedback format="markdown">
+        <text>La référence relie les objets sans fusionner leurs états.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Nature d’une objection</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une option de prêt est soutenue, mais une personne affirme que le matériel n’est pas disponible. Quelle étape traiter en premier ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA206-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Transformer l’objection en vote contre toute l’activité.</text>
+      <feedback format="markdown">
+        <text>Une réserve de faisabilité n’est pas forcément un désaccord sur l’objectif.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier la faisabilité en identifiant les preuves nécessaires.</text>
+      <feedback format="markdown">
+        <text>L’objection concerne ici une contrainte matérielle vérifiable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Écarter l’objection en mesurant seulement l’adhésion à l’objectif.</text>
+      <feedback format="markdown">
+        <text>L’adhésion ne résout pas la question de disponibilité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Objection après choix</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Après finalisation d’une décision, une objection sérieuse apparaît. Quel traitement protège la mémoire de la décision ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA206-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Ignorer toute objection au motif que le dossier est clos.</text>
+      <feedback format="markdown">
+        <text>Une clôture n’empêche pas le recours prévu par la procédure.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Ouvrir l’examen prévu pour une correction ou une nouvelle décision, sans effacer l’ancienne.</text>
+      <feedback format="markdown">
+        <text>Le passé et les raisons du choix doivent rester intelligibles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Réécrire discrètement la justification initiale pour l’adapter.</text>
+      <feedback format="markdown">
+        <text>Cette réécriture cacherait la chronologie des raisons.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

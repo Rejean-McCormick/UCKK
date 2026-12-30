@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Dossier intégrateur</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe veut faciliter l’emprunt de matériel. Quelle carte de départ permet d’examiner la cohérence du projet ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA399-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Confier toutes les décisions et observations à un seul registre indifférencié.</text>
+      <feedback format="markdown">
+        <text>Cette fusion empêcherait d’identifier les étapes et preuves propres à chaque domaine.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Séparer besoin, assertions à vérifier, décision, tâches, preuves et leurs responsables.</text>
+      <feedback format="markdown">
+        <text>Chaque état a un rôle distinct dans une chaîne explicable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Tracer uniquement tous les noms de composants numériques disponibles.</text>
+      <feedback format="markdown">
+        <text>Le nombre de composants ne démontre pas l’attribution des responsabilités.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Essai de répétition</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le démonstrateur renvoie la même demande après perte d’une réponse. Puis une demande de contenu différent reprend la même clé. Que doit montrer le test ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA399-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Une reprise identique sans effet dupliqué, et un conflit explicite pour l’intention divergente.</text>
+      <feedback format="markdown">
+        <text>L’idempotence et l’identification de l’intention se vérifient par ces deux cas.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Deux effets du premier type et aucun contrôle du contenu divergent.</text>
+      <feedback format="markdown">
+        <text>Cela confond répétition technique et nouvelle conséquence logique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une acceptation immédiate de toutes les variantes avec la même clé.</text>
+      <feedback format="markdown">
+        <text>Une clé réutilisée ne permet pas de considérer des intentions différentes comme identiques.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Portefeuille de preuve</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un projet intégrateur affiche plusieurs essais réussis. Que demander avant de retenir la compétence démontrée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA399-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Les critères, preuves vérifiables, essais, limites et révisions documentés.</text>
+      <feedback format="markdown">
+        <text>Le portefeuille doit permettre de constater une compétence exercée dans un périmètre.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un certificat attribuant automatiquement une qualification à chaque membre du groupe.</text>
+      <feedback format="markdown">
+        <text>Le document de travail consacré aux portefeuilles ne délivre aucune certification par lui-même.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le seul nombre d’essais réunis dans un dossier.</text>
+      <feedback format="markdown">
+        <text>Le volume ne rend pas visible ce que chaque essai démontre.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Transition privilégiée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Dans une simulation, une maquette d’espace affiche un paquet que l’équipe espère activer. Quel découpage respecter ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA399-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Assimiler toute composition visible à une activation réussie.</text>
+      <feedback format="markdown">
+        <text>La présence dans une interface ne constitue pas une transition confirmée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Maintenir la composition, la vérification d’activation, l’opération privilégiée et la présentation distinctes.</text>
+      <feedback format="markdown">
+        <text>Le modèle distingue kOA-Linux, kristal_runtime, kOA Node Agent et Koali Spaces selon leurs responsabilités.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Attribuer l’autorité d’activation au groupe qui réalise la maquette visuelle.</text>
+      <feedback format="markdown">
+        <text>La réalisation de la présentation ne confère pas l’autorité de mutation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Réception contradictoire</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le groupe a préparé son démonstrateur et le présente dans un scénario idéal. Quel complément éprouve réellement sa réception ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA399-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Compter les interfaces fonctionnelles sans examiner les contrats.</text>
+      <feedback format="markdown">
+        <text>La présence d’interfaces n’établit pas la validité des transitions ni des refus.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Rejouer uniquement la démonstration fluide plusieurs fois.</text>
+      <feedback format="markdown">
+        <text>La répétition d’un cas favorable ne qualifie pas les exceptions.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Choisir une exigence puis éprouver un cas de refus, de rupture ou de non-satisfaction avec traces.</text>
+      <feedback format="markdown">
+        <text>L’essai contradictoire vérifie les frontières et les échecs prévus, pas seulement le déroulement idéal.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

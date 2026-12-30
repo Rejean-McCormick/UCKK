@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Passage obligé</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un distributeur propose un service utile, mais les producteurs ne peuvent plus vendre ailleurs sans perte majeure. Quel aspect de pouvoir faut-il auditer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC202-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre de ventes comme preuve du libre choix.</text>
+      <feedback format="markdown">
+        <text>Une forte activité ne démontre pas l'existence d'alternatives.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La possibilité réelle de négocier, changer de distributeur et contester ses conditions.</text>
+      <feedback format="markdown">
+        <text>L'utilité d'un service peut coexister avec une forte dépendance.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Les seules qualités logistiques du distributeur.</text>
+      <feedback format="markdown">
+        <text>La qualité ne décrit pas les facultés de négociation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Contrepoids viable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une association souhaite mutualiser une infrastructure pour réduire une dépendance. Quel plan rend l'alternative opérable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC202-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Décrire le coût d'entretien, l'accessibilité, les règles de gouvernance et les recours.</text>
+      <feedback format="markdown">
+        <text>Le contrepoids doit être viable, accessible et responsable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Mettre en commun le matériel sans plan de maintenance.</text>
+      <feedback format="markdown">
+        <text>La disponibilité future n'est pas assurée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Déclarer l'alternative gratuite, sans définir ses responsables.</text>
+      <feedback format="markdown">
+        <text>L'absence de tarif ne supprime pas les coûts ni le besoin d'organisation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Hypothèse d'extraction</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un organisme augmente ses frais et contrôle l'accès aux clients. Avant de qualifier le mécanisme d'extraction, quelles pièces examiner ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC202-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le seul montant des frais comparé à l'année précédente.</text>
+      <feedback format="markdown">
+        <text>Le montant ne renseigne pas tous les mécanismes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La réputation de l'organisme sur la place publique.</text>
+      <feedback format="markdown">
+        <text>La réputation ne remplace pas la démonstration.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Service fourni, coûts et risques, conditions annoncées et subies, et possibilité réelle de choix.</text>
+      <feedback format="markdown">
+        <text>La qualification exige de distinguer contribution et position de contrôle.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Règles d'un commun</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Des personnes mettent librement des outils en partage. Quelle condition transforme le partage en commun organisé ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC202-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Un propriétaire identifiable, sans conditions d'accès partagées.</text>
+      <feedback format="markdown">
+        <text>La propriété seule ne constitue pas une organisation collective.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Des règles collectives d'accès, réservation, entretien et résolution des conflits.</text>
+      <feedback format="markdown">
+        <text>La ressource commune suppose une gouvernance de son usage.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>L'absence de prix à l'entrée uniquement.</text>
+      <feedback format="markdown">
+        <text>La gratuité ne finance pas nécessairement l'entretien.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Réforme vérifiable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Des producteurs se plaignent de frais difficiles à comprendre. Quelle proposition permet une évaluation ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC202-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Définir une règle explicite de présentation des frais, tester ses effets et examiner les coûts déplacés.</text>
+      <feedback format="markdown">
+        <text>La réforme cible un mécanisme mesurable et ses conséquences.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Demander une économie équitable sans préciser la règle.</text>
+      <feedback format="markdown">
+        <text>Un objectif général ne spécifie pas de transformation testable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Imposer un tarif nul sans étudier le financement du service.</text>
+      <feedback format="markdown">
+        <text>La proposition peut déplacer ou créer des coûts importants.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

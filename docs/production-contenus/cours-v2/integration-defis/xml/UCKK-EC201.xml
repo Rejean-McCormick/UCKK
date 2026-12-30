@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Intermédiation évaluée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une plateforme prend une commission et garantit la distribution. Quels renseignements permettent de déterminer si elle apporte un service proportionné ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC201-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le montant des commissions seul.</text>
+      <feedback format="markdown">
+        <text>La retenue ne révèle pas l'utilité ni les risques assumés.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre de producteurs inscrits.</text>
+      <feedback format="markdown">
+        <text>La participation ne mesure pas nécessairement le choix disponible ou le bénéfice.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Le coût, la qualité, les risques, les solutions alternatives et les conditions de recours.</text>
+      <feedback format="markdown">
+        <text>Ces dimensions renseignent la contribution réelle et le caractère incontournable du passage.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Retour collectif</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupement dispose d'une réserve financière et envisage un service mutualisé. Comment apprécier sa contribution collective ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC201-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Présumer que toute mutualisation est équitable.</text>
+      <feedback format="markdown">
+        <text>Les conditions de gouvernance et la répartition doivent être examinées.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Évaluer les bénéficiaires, les exclus, les frais d'entretien et l'accès à la décision.</text>
+      <feedback format="markdown">
+        <text>La réserve vaut aussi par ses usages et ses règles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Comparer uniquement le montant distribué à chaque personne.</text>
+      <feedback format="markdown">
+        <text>Un montant ne décrit ni l'accès ni les capacités créées.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Trois registres</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un producteur reçoit son paiement habituel mais obtient les tarifs concurrents trop tard pour négocier. Quel registre met ce problème en évidence ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC201-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Le registre informationnel, relié aux registres financier et opérationnel.</text>
+      <feedback format="markdown">
+        <text>L'accès à l'information présente une unité et un calendrier distincts.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le registre financier seul, car la rémunération est stable.</text>
+      <feedback format="markdown">
+        <text>Il ne montre pas forcément la perte de capacité de négociation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le seul registre opérationnel des heures travaillées.</text>
+      <feedback format="markdown">
+        <text>Les heures ne renseignent pas le moment d'accès aux prix.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Économie déplacée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une baisse de frais de 80 unités transfère au producteur un contrôle qualité estimé à 110 unités. À qualité constante, quel effet global immédiat estime-t-on ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC201-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une économie de 80 unités.</text>
+      <feedback format="markdown">
+        <text>Ce résultat ignore le travail transféré.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une hausse de 110 unités.</text>
+      <feedback format="markdown">
+        <text>Elle ne tient pas compte de la baisse des frais.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une hausse du coût complet de 30 unités.</text>
+      <feedback format="markdown">
+        <text>110 unités ajoutées moins 80 économisées donnent 30 supplémentaires.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Pouvoir d'allocation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux collectifs détiennent chacun une réserve de 1 000 unités. Dans le premier, une personne décide seule des retraits. Dans le second, les retraits sont soumis à une règle de décision partagée. Que faut-il comparer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-EC201-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre de personnes dans chaque collectif uniquement.</text>
+      <feedback format="markdown">
+        <text>Les effectifs ne suffisent pas à montrer les modalités d'allocation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Les droits de proposer, valider et contester l'usage des fonds.</text>
+      <feedback format="markdown">
+        <text>Un montant identique peut masquer des pouvoirs de décision distincts.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Uniquement la valeur des réserves.</text>
+      <feedback format="markdown">
+        <text>Le stock n'indique pas comment on peut le mobiliser.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Une leçon réutilisable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un bilan indique seulement qu’une formation s’est terminée à temps. Que faut-il ajouter avant de recommander son modèle à d’autres groupes ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA301-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Archiver seulement la liste des tâches achevées.</text>
+      <feedback format="markdown">
+        <text>La liste ne montre pas ce qui explique le résultat.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Décrire l’objectif, les observations, les hypothèses explicatives et leurs limites.</text>
+      <feedback format="markdown">
+        <text>Terminer dans les délais ne renseigne pas à lui seul sur les conditions du résultat.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Transformer la durée observée en règle valable pour toutes les formations.</text>
+      <feedback format="markdown">
+        <text>Une observation locale ne justifie pas une généralisation universelle.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mémoire nuancée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>La prochaine équipe consulte un dossier contenant un événement et une recommandation. Comment organiser ces informations ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA301-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Distinguer observation, interprétation, recommandation, conditions et validations.</text>
+      <feedback format="markdown">
+        <text>Le repreneur doit pouvoir apprécier la portée et les questions restées ouvertes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conserver uniquement les recommandations les plus récentes.</text>
+      <feedback format="markdown">
+        <text>Les éléments qui permettent de les examiner seraient perdus.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Présenter la recommandation comme un événement constaté.</text>
+      <feedback format="markdown">
+        <text>Cela transforme une proposition en fait.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Vérifier la relève</text>
+    </name>
+    <questiontext format="markdown">
+      <text>L’organisation souhaite que les raisons d’une décision survivent au départ d’un responsable. Quel test répond à cette exigence ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA301-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Demander au responsable initial de confirmer qu’il connaît les raisons.</text>
+      <feedback format="markdown">
+        <text>Ce contrôle ne démontre pas une capacité de reprise par autrui.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Mesurer simplement le nombre de fichiers archivés.</text>
+      <feedback format="markdown">
+        <text>Le volume ne démontre pas leur utilité pour reconstituer la décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Faire reconstruire la justification par une personne étrangère au dossier initial.</text>
+      <feedback format="markdown">
+        <text>Le test constate si la mémoire répond concrètement au besoin de continuité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Bilan rétrospectif</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une équipe sait aujourd’hui pourquoi son intervention a échoué. Comment analyser la décision initiale sans biais rétrospectif ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA301-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Reconstituer d’abord les informations et contraintes disponibles lors du choix.</text>
+      <feedback format="markdown">
+        <text>L’analyse distingue ce qui était connu alors du résultat observé ensuite.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Décrire l’échec seulement comme une erreur évidente.</text>
+      <feedback format="markdown">
+        <text>Cette conclusion ne permet pas de reconstruire les raisons et alternatives.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Attribuer au décideur de l’époque toutes les connaissances acquises après coup.</text>
+      <feedback format="markdown">
+        <text>Ce raisonnement efface l’incertitude présente au moment de la décision.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Expérience et nouvelle règle</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une exception réussit auprès d’un groupe. Une personne propose de l’utiliser automatiquement pour tous les dossiers. Quel chemin est préférable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA301-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Laisser l’outil automatiser seul toutes les exceptions qu’il observe.</text>
+      <feedback format="markdown">
+        <text>L’expérience accumulée ne lui confère pas l’autorité de réécrire les règles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Modifier immédiatement la règle puisqu’une exception a fonctionné.</text>
+      <feedback format="markdown">
+        <text>Une réussite située ne suffit pas à autoriser une révision générale.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Documenter l’expérience puis soumettre tout changement de règle à décision explicite dans une portée définie.</text>
+      <feedback format="markdown">
+        <text>Une observation transmissible ne constitue pas encore une règle admise.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

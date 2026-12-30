@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Écrire une règle comme mécanisme</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une activité exige une inscription et un matériel disponible. Décrivez le parcours ordinaire et l'exception.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-GJS108-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** si l'inscription est valide et le matériel disponible, la fonction habilitée autorise l'activité. Sinon, elle motive le refus, propose une vérification ou une prochaine possibilité selon les conditions annoncées. Décrire également le moyen de contester une erreur.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Distinguer objectif et condition</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une preuve imprimée est nécessaire pour participer. Quel objectif pourrait justifier cette règle, sans considérer le papier comme une fin ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-GJS108-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** vérifier l'admissibilité ou la présence. La forme imprimée est un moyen ; il faut comparer une autre preuve présentant des garanties équivalentes, en justifiant l'accès, la fiabilité et la charge.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Identifier une erreur d'exécution</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le règlement autorise un dépôt en personne, mais le responsable le refuse par habitude. Faut-il modifier le règlement ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-GJS108-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** commencer par vérifier le texte et sa version, clarifier l'application et offrir une contestation. Une modification du texte peut être nécessaire si l'ambiguïté persiste, mais l'erreur observée ne prouve pas un défaut de conception de la règle.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Construire une chaîne d'effet</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une attestation réutilisable doit réduire les délais de prêt. Écrivez le mécanisme et une hypothèse.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-GJS108-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** informations stables attestées une fois, réutilisation autorisée, réduction du nombre de vérifications répétées, délai moyen éventuellement réduit. Hypothèse : les informations sont à jour et la portée claire. Si elle ne tient pas, prévoir une vérification complémentaire.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Détecter un effet indirect</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une règle accélère les décisions en supprimant la notification du refus. Quel effet défavorable possible examiner ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-GJS108-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** difficulté accrue à comprendre et contester une erreur, charge transférée aux personnes affectées. Tester le délai et le parcours de recours ; rechercher une notification concise qui préserve l'explication plutôt que sacrifier celle-ci à la seule vitesse.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Comparer les alternatives</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une procédure répétitive est jugée trop coûteuse. Proposez deux changements de portée différente.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-GJS108-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** clarifier et harmoniser les formulaires existants ; ou mutualiser une attestation à portée définie. Comparer effort initial, risque d'erreur, protection de données, dépendances et moyens de correction. L'option plus ambitieuse n'est pas nécessairement préférable.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Simuler un scénario adverse</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une nouvelle règle dépend d'une connexion permanente. Proposez une situation qui éprouve sa robustesse.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-GJS108-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** simuler une indisponibilité de la connexion lors d'une échéance, puis tester une alternative autorisée ou un report motivé. Vérifier le dépôt, le traitement, la consolidation et l'absence de pénalité indue.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Distinguer vérification et contestation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne peut lire sa décision mais ne peut en demander l'examen. Quelle faculté manque ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-GJS108-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** la contestation effective. La lisibilité de la décision facilite une demande mais ne suffit pas. Définir un mécanisme accessible, les pièces pertinentes, l'autorité de réexamen et la réponse motivée.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Définir un retour arrière</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un essai révèle un refus erroné qui ne peut pas être corrigé. Que doit contenir la condition de suspension ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-GJS108-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** un critère déclencheur, une responsabilité de suspension, la version précédente ou une alternative, le traitement des conséquences déjà produites et le mécanisme de reprise après correction. Revenir à une ancienne règle ne suffit pas nécessairement à réparer le refus.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Documenter une décision compétente</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe pédagogique a choisi une version de règle. Peut-il l'annoncer comme adoptée dans l'association fictive ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-GJS108-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non. Il doit distinguer la recommandation pédagogique, l'éventuel essai sous mandat simulé et la décision de l'instance habilitée. Une trace précise le statut, les conditions, les preuves et les objections non résolues.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

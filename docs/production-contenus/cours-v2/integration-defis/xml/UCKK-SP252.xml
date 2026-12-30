@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Corridors complémentaires</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une initiative de réparation souhaite informer, recueillir des avis et accueillir des volontaires. Quel dispositif respecte ces différentes contributions ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP252-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Un canal d'information seul dont les lecteurs sont comptés comme volontaires.</text>
+      <feedback format="markdown">
+        <text>La réception d'information ne démontre pas un engagement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Trois voies explicites avec finalité, conditions de participation et responsable propres.</text>
+      <feedback format="markdown">
+        <text>Les formes d'engagement peuvent rester complémentaires.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une inscription unique qui engage automatiquement à réparer après une consultation.</text>
+      <feedback format="markdown">
+        <text>L'avis ne vaut pas consentement à l'action.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mesurer la coopération</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une action compte beaucoup de messages, mais peu de travaux réalisés. Quel tableau renseigne mieux sur son succès ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP252-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Nombre de messages et de soutiens publics exclusivement.</text>
+      <feedback format="markdown">
+        <text>Ces volumes ne démontrent pas les résultats.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Classement des personnes les plus actives sans examiner les besoins.</text>
+      <feedback format="markdown">
+        <text>Un rang d'activité ne mesure pas la contribution effective.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Tâches accomplies, qualité des contributions, compréhension des règles et obstacles signalés.</text>
+      <feedback format="markdown">
+        <text>La coopération se juge aussi à ses effets utiles et volontaires.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Dossier commun</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux corridors traitent le même projet avec des moyens différents, mais leurs observations ne sont pas reliées. Quelle solution protège la cohérence ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP252-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Une question maîtresse et un dossier commun de références, sans imposer une participation unique.</text>
+      <feedback format="markdown">
+        <text>Les contributions distinctes peuvent ainsi être comparées.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Fermer un corridor pour que tous suivent exactement le même parcours.</text>
+      <feedback format="markdown">
+        <text>L'uniformité n'est pas nécessaire et peut créer des obstacles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conserver des dossiers autonomes sans référence partagée.</text>
+      <feedback format="markdown">
+        <text>La fragmentation rendrait le résultat difficile à réunir.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Participation réversible</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un bénévole doit quitter un projet à cause d'une contrainte de temps. Quelle condition rend son engagement vraiment volontaire ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP252-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Compter le retrait comme absence de solidarité et rendre ce jugement public.</text>
+      <feedback format="markdown">
+        <text>Le retrait d'un engagement ne justifie pas une stigmatisation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Connaître les modalités de retrait, les responsabilités et les conséquences annoncées, sans sanction arbitraire.</text>
+      <feedback format="markdown">
+        <text>Le consentement suppose des conditions intelligibles de participation et de retrait.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Maintenir indéfiniment les tâches attribuées au bénévole.</text>
+      <feedback format="markdown">
+        <text>Une responsabilité non libérée peut devenir une charge imposée.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Capacité et mandat</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une équipe dispose de personnes et de matériel, mais aucune autorité n'a confirmé qu'elle peut modifier l'espace commun. Comment qualifier l'état du projet ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP252-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Projet exécutable car les ressources sont réunies.</text>
+      <feedback format="markdown">
+        <text>La faisabilité ne remplace pas l'autorisation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Projet définitivement inutile puisque le mandat est encore inconnu.</text>
+      <feedback format="markdown">
+        <text>Une clarification peut permettre de poursuivre.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Capacité de contribution disponible, action à autoriser selon le mandat.</text>
+      <feedback format="markdown">
+        <text>Les ressources seules ne créent pas le droit d'intervenir.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

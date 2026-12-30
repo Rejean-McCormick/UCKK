@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Contrôle d’une citation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une IA produit un résumé avec un passage présenté comme citation. Le passage semble plausible. Que faire ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA105-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Admettre la citation si elle correspond au thème du document.</text>
+      <feedback format="markdown">
+        <text>La cohérence thématique ne garantit pas l’exactitude textuelle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Retrouver le passage exact dans la source avant de retenir la proposition.</text>
+      <feedback format="markdown">
+        <text>Une génération plausible ne prouve pas l’existence d’une citation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Valider la citation si une seconde génération la répète.</text>
+      <feedback format="markdown">
+        <text>La répétition de la proposition ne constitue pas une preuve indépendante.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Délégation effective</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un responsable confirme systématiquement les recommandations d’un outil sans pouvoir examiner leurs paramètres. Quel contrôle manque ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA105-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une approbation plus rapide de chacune des recommandations.</text>
+      <feedback format="markdown">
+        <text>La rapidité ne résout pas l’absence d’examen.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une possibilité effective d’examen, de refus et de parcours alternatif.</text>
+      <feedback format="markdown">
+        <text>Une approbation formelle ne garantit pas la maîtrise de la décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une signature humaine supplémentaire sans accès aux critères.</text>
+      <feedback format="markdown">
+        <text>Une confirmation supplémentaire peut rester purement formelle.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Action automatisable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un calcul reproductible est caractérisé comme automatisable. Que faut-il encore établir avant une modification d’un système ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA105-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>La reproductibilité, puisque celle-ci suffit à donner le droit d’agir.</text>
+      <feedback format="markdown">
+        <text>Elle décrit une propriété du calcul, pas un droit de mutation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>L’autorité, les opérations admises et les conditions d’arrêt.</text>
+      <feedback format="markdown">
+        <text>Automatisabilité et autorisation d’exécution sont différentes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La compatibilité du format de sortie seulement.</text>
+      <feedback format="markdown">
+        <text>La compatibilité n’attribue pas la responsabilité d’exécuter.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mandat de l’assistance</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une équipe commande une analyse des propositions d’une réunion. L’outil suggère ensuite de publier un résultat. Quel mandat appliquer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA105-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Conserver la sortie comme proposition à relire ; traiter la publication comme une décision distincte.</text>
+      <feedback format="markdown">
+        <text>Un mandat d’analyse ne confère pas de droit de publication.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Publier si l’équipe a initialement autorisé la lecture des propositions.</text>
+      <feedback format="markdown">
+        <text>La lecture et la publication sont deux usages distincts.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Publier si le résumé est grammaticalement satisfaisant.</text>
+      <feedback format="markdown">
+        <text>La qualité linguistique ne détermine pas l’autorisation d’exposer.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Évaluer l’aide</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux méthodes de lecture d’un dossier doivent être comparées. Quel protocole évite une comparaison trompeuse ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA105-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Même document et mêmes questions ; mesurer erreurs retrouvées, temps d’examen et limites.</text>
+      <feedback format="markdown">
+        <text>Le gain de temps doit être confronté à la qualité et au coût de vérification.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Comparer les durées sur des dossiers de tailles et difficultés différentes.</text>
+      <feedback format="markdown">
+        <text>Sans base commune, les différences peuvent venir des dossiers.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Comparer uniquement le nombre de synthèses générées.</text>
+      <feedback format="markdown">
+        <text>Ce volume ne mesure ni leur exactitude ni leur coût de relecture.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

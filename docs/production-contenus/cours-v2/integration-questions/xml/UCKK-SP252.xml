@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Définir les rôles concernés</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Pour un atelier de partage d'outils, indiquez trois situations différentes de concernement et une conséquence pour l'invitation.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP252-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** une personne prêteuse, une personne susceptible d'emprunter et un responsable du matériel ont des besoins différents. Les inviter à contribuer à des questions clairement délimitées : disponibilités, difficultés d'accès et contraintes de gestion, sans postuler une adhésion collective.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Distinguer les corridors</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un affichage, un formulaire de propositions et une équipe qui réalise une tâche correspondent-ils à la même fonction ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP252-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non, ils correspondent respectivement à l'information, à la consultation et à l'action. Il manque encore une voie de suivi et la définition du mandat de décision. Chaque voie doit produire un résultat identifiable qui rejoint le dossier commun.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Rendre l'invitation transparente</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Rédigez une invitation fictive à un atelier sans y mêler de promesse de décision.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP252-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** « Le comité examine deux modalités d'accueil. Cet atelier documentera les obstacles et les options ; l'instance responsable décidera après examen, puis publiera ses motifs. Votre participation est facultative. » Le statut consultatif et la liberté de retrait sont explicites.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Repérer une fragmentation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux groupes annoncent, l'un un accès gratuit, l'autre une contribution nécessaire, sans que l'instance ait décidé. Quel contrôle manque ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP252-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** une version commune du statut de la proposition et une coordination du mandat. Corriger les annonces, distinguer options et règles approuvées, puis expliquer la situation à toutes les personnes concernées avant une inscription.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Vérifier un parcours complet</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Décrivez la trajectoire d'une objection produite par écrit jusqu'à son traitement.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP252-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** dépôt, accusé de réception, enregistrement dans le dossier de propositions, examen sous un mandat identifié, réponse motivée et communication accessible. L'acceptation de l'objection n'est pas garantie, mais son cheminement doit être vérifiable.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Choisir les données nécessaires</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une initiative de réparation demande une adresse personnelle et des préférences politiques au moment de consulter. Que faut-il modifier ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP252-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** supprimer les préférences politiques, sans rapport avec le besoin. Vérifier si une coordonnée est nécessaire pour une réponse ; une demande anonyme ou un contact facultatif peuvent suffire. Ne pas réutiliser les données à une autre fin non annoncée.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Simuler un retrait</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne cesse une tâche de documentation après deux contributions. Distinguez deux décisions du groupe.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP252-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** arrêter les demandes futures liées à cette tâche et réévaluer la capacité restante. Traiter séparément l'usage des documents déjà transmis selon les conditions annoncées et les autorisations applicables, sans présumer qu'ils peuvent être repris indéfiniment ou effacés de toute trace.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Mesurer autrement</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Quarante inscriptions et quatre documents produits suffisent-ils à démontrer le résultat d'une coopération ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP252-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non. Définir l'objectif, examiner la qualité et l'utilité des documents, la charge des tâches et les obstacles signalés. Les inscriptions sont un indice d'activité, non la preuve d'une amélioration ou d'une représentation équilibrée.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Distinguer contribution et appui</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne assiste à l'atelier puis refuse la proposition retenue. Peut-on publier son nom comme soutien ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP252-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non. L'assistance ne signifie pas le soutien ni le consentement à une publication. Présenter les résultats de l'atelier sous une forme limitée et non attribuée, signaler le désaccord et traiter toute diffusion nominative séparément.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Réviser un calendrier</text>
+    </name>
+    <questiontext format="markdown">
+      <text>La consultation se termine après le début de la réalisation. Proposez un autre calendrier et un test.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-SP252-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** organiser la consultation avant la décision, publier sa synthèse et les réponses, puis commencer la réalisation seulement après validation compétente. Tester une contribution reçue à la date limite et vérifier qu'elle peut toujours être examinée.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

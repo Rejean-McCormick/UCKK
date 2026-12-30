@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Barrière cumulée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une apprenante peut consulter un cours, mais partage son ordinateur et ne peut assister à des rendez-vous fixes. Quelle analyse répond à sa situation ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS202-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Identifier avec elle les obstacles matériels et temporels et le prochain geste rendu difficile.</text>
+      <feedback format="markdown">
+        <text>Le parcours dépend de conditions concrètes non de suppositions sur ses capacités.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Considérer l'accès acquis puisque son compte existe.</text>
+      <feedback format="markdown">
+        <text>L'inscription ne garantit pas un moyen effectif d'apprendre.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Réduire les exigences en présumant une moindre aptitude.</text>
+      <feedback format="markdown">
+        <text>Les contraintes ne démontrent pas une capacité inférieure.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Apprendre en produisant</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un étudiant souhaite démontrer qu'il sait écrire un guide utile. Quel dispositif s'accorde le mieux avec cette pédagogie ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS202-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Faire un guide une fois et interdire toute révision.</text>
+      <feedback format="markdown">
+        <text>La révision est une occasion d'apprentissage, non une faute.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Produire une version, la faire examiner selon des critères et présenter ses révisions.</text>
+      <feedback format="markdown">
+        <text>Les capacités deviennent observables par des productions corrigées.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Lire cinq exemples puis certifier la compétence après consultation.</text>
+      <feedback format="markdown">
+        <text>La lecture n'atteste pas seule une capacité de production.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Reconnaissance située</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une preuve de compétence dans une tâche éducative reçoit un repère élevé. Quelle utilisation est justifiée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS202-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Définir une priorité générale de citoyenneté selon ce repère.</text>
+      <feedback format="markdown">
+        <text>Une compétence ne mesure pas la valeur politique ou humaine.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Publier sans consentement toutes les preuves pour accroître la reconnaissance.</text>
+      <feedback format="markdown">
+        <text>Le dossier demande des critères de visibilité et de protection.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Renseigner la progression dans ce domaine, selon visibilité contrôlée et droit de révision.</text>
+      <feedback format="markdown">
+        <text>Le repère décrit des acquis contextualisés.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Modalités équivalentes</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un parcours propose atelier accompagné ou consignes écrites asynchrones. Quelle condition rend l'évaluation équitable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS202-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Un même objectif, des livrables équivalents et des critères communs aux deux modalités.</text>
+      <feedback format="markdown">
+        <text>Les conditions de participation peuvent varier sans relâcher la qualité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un critère distinct qui récompense automatiquement la présence physique.</text>
+      <feedback format="markdown">
+        <text>La modalité deviendrait un avantage non lié à la compétence.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Laisser chaque parcours fixer un résultat sans rapport à l'objectif commun.</text>
+      <feedback format="markdown">
+        <text>L'évaluation ne serait plus comparable.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Reconnaître une expérience</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne dispose d'un document relatif à son expérience, mais certaines compétences restent invisibles. Quelle décision est proportionnée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS202-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Refuser toute reconnaissance car certains détails sont confidentiels.</text>
+      <feedback format="markdown">
+        <text>Une production équivalente ou anonymisée peut compléter le dossier.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier la provenance autorisée, reconnaître les éléments établis et proposer une démonstration complémentaire.</text>
+      <feedback format="markdown">
+        <text>La reconnaissance est progressive et fondée sur des preuves.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Accréditer toute compétence annoncée parce que le document est authentique.</text>
+      <feedback format="markdown">
+        <text>L'authenticité ne suffit pas à prouver toutes les capacités.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

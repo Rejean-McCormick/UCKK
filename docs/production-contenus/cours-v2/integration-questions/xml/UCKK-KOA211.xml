@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Séparer délégation et décision</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un agent extrait trois expressions d'un dossier de travail. La tâche lui donne le droit d'écrire une sortie dans l'atelier. Peut-il en déduire le droit de changer les définitions reconnues ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA211-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Non. Extraction et écriture du résultat de tâche sont bornées ; la reconnaissance nécessite le parcours distinct du propriétaire et le maintien des statuts de source (R-095).</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Carte de travail</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Rédiger une carte de tâche pour relever cinq expressions d'un document fictif sans modifier ce dernier.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA211-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Attendu : identifiant de tâche, responsable, référence/version du document, périmètre de lecture admissible, méthode de repérage, cinq expressions maximum avec emplacement et statut, résultat adressé au propriétaire ; interdiction de mutation et arrêt si document absent.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Choisir un mode</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Classer a) comparaison déterministe autorisée d'unités ; b) choix d'une exception réglementaire ; c) extrait sans provenance ; d) modification explicitement interdite de la base d'un autre propriétaire.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA211-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** a) automatique sous conditions, b) décision humaine, c) information insuffisante, d) interdit. L'automaticité ne crée pas de permission (R-074).</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Tracer une observation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un agent détecte une contradiction entre une fiche de travail et une référence reconnue. Proposer une sortie utile.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA211-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Consigner les deux identités/versions/statuts, les assertions contradictoires, la méthode et les limites ; soumettre l'observation au parcours gouverné. Ne pas éditer ni promouvoir directement le Kristal.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Interruption ciblée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un glossaire contient six entrées indépendantes. La troisième utilise une source inaccessible. Faut-il supprimer les six ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA211-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Non nécessairement : geler la troisième et toute synthèse qui en dépend, préserver les cinq autres résultats admissibles avec leurs traces, revenir au responsable pour fixer un périmètre de reprise.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Examiner un doublon</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux comptes rendus identiques se réclament de T-08, puis un autre compte rendu du même identifiant porte un contenu différent.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA211-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Rapprocher le duplicata sans nouvel effet métier ; enregistrer le troisième en conflit, vérifier la version autorisée et réconcilier avant tout traitement dépendant selon le principe exposé dans R-091.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Ordre accepté</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le responsable reçoit un avis « accepté » pour une tâche de vérification. Le contrôle est-il terminé ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA211-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Non : l'avis atteste l'admission, non le résultat final. Suivre l'état, obtenir des preuves de contrôle et rapprocher le résultat auprès du propriétaire avant de déclarer l'achèvement.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Compter les sorties</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Sur 20 expressions examinées en huit minutes, 4 sont exclues faute de sources et 16 sont vérifiées ; un second groupe en examine 20 en six minutes mais ne signale aucune exclusion malgré deux fiches non référencées. Comparer.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA211-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Le premier vérifie 16 expressions sur 20 en signalant les limites ; la couverture effective du second reste incertaine. La vitesse seule ne permet pas la comparaison. Examiner preuves, exclusions et relectures selon le même protocole.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Frontière d'autorité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un essaim détecte un écart et sait comment corriger directement un registre appartenant à un autre composant. Quelle suite proposer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA211-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Préparer la demande référencée, obtenir la décision et passer par le contrat explicite du propriétaire cible. Ni l'accès technique ni la perception d'urgence ne légitiment une mutation interpropriétaires (R-074, R-095).</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Reprendre autrement</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Après un arrêt, un nouveau participant doit remplacer une tâche automatisée par un contrôle manuel. Quelles traces sont indispensables ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA211-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Consigne, référence/version/statut des entrées, périmètre et méthode du premier travail, raisons d'arrêt, exigences et autorité de reprise, résultat partiel, vérifications attendues. Le remplacement manuel n'efface pas les divergences ni les critères d'admission.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

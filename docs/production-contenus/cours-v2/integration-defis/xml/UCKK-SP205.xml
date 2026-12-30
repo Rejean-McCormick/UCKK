@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Parcours d'une demande</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une commune fictive reçoit une demande de prêt de salle. Quelle carte permet de savoir si elle progresse ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP205-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Point d'entrée, conditions, contrôles, autorité de décision et suite de la demande.</text>
+      <feedback format="markdown">
+        <text>Le parcours montre les obligations et les permissions à chaque étape.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Liste de tous les services municipaux sans relation à la demande.</text>
+      <feedback format="markdown">
+        <text>Un organigramme général ne décrit pas les conditions du parcours.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Nombre de personnes employées dans les services concernés.</text>
+      <feedback format="markdown">
+        <text>Ce nombre ne permet pas de savoir où ni comment la demande avance.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Trois lectures institutionnelles</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une décision suit les règles officielles mais l'accès au service demeure difficile. Quelle analyse est complète ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP205-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Conclure que la décision est nécessairement illégale puisque son effet est critiqué.</text>
+      <feedback format="markdown">
+        <text>Une difficulté n'établit pas une irrégularité juridique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Distinguer conformité procédurale, efficacité du service et objections relatives aux effets.</text>
+      <feedback format="markdown">
+        <text>Une procédure régulière ne prouve pas la satisfaction d'un besoin.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conclure que le service est efficace puisque la procédure a été suivie.</text>
+      <feedback format="markdown">
+        <text>L'efficacité demande des résultats observés.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Autorité et limites</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une association aide à constituer des dossiers de réservation et un gestionnaire les examine. Quel élément faut-il distinguer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP205-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le rôle qui parle le plus au demandeur est nécessairement décisionnaire.</text>
+      <feedback format="markdown">
+        <text>La proximité ne détermine pas la compétence.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le gestionnaire et l'association sont interchangeables parce qu'ils partagent le même objectif.</text>
+      <feedback format="markdown">
+        <text>Un but commun ne confère pas les mêmes responsabilités.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Le rôle d'accompagnement et la compétence habilitée à accorder ou refuser la réservation.</text>
+      <feedback format="markdown">
+        <text>Les fonctions peuvent être séparées dans le même parcours.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Normes informelles</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le règlement prévoit le dépôt écrit d'un dossier, mais les personnes connues du service obtiennent plus vite une réponse. Comment étudier ce phénomène ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP205-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Comparer des parcours comparables, documenter la pratique et examiner ses effets sur l'accès.</text>
+      <feedback format="markdown">
+        <text>Une règle informelle peut modifier les possibilités réelles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Traiter la pratique rapportée comme une règle officiellement adoptée.</text>
+      <feedback format="markdown">
+        <text>Une pratique observée n'est pas automatiquement une norme déclarée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Ignorer le délai différentiel parce que le règlement écrit est identique pour tous.</text>
+      <feedback format="markdown">
+        <text>L'application peut diverger du texte.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Décision révisable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un service communique un refus, sans citer la condition qui n'a pas été satisfaite. Quel ajout facilite le contrôle ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP205-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le nom d'un agent sans motif ni voie de recours.</text>
+      <feedback format="markdown">
+        <text>Ce nom ne permet pas d'examiner la décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Motif lié à la règle, portée de la décision et conditions de révision ou recours.</text>
+      <feedback format="markdown">
+        <text>La lisibilité rend l'application de la règle contestable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une phrase générale affirmant que la procédure a été respectée.</text>
+      <feedback format="markdown">
+        <text>Elle n'explique pas l'application au dossier.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

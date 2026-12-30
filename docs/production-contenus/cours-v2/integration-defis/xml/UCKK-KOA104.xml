@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Homonymie</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux dossiers utilisent le mot « réseau », l’un pour des équipements, l’autre pour des relations sociales. Quel choix de graphe est préférable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA104-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Relier les concepts comme s’ils étaient identiques sans examen.</text>
+      <feedback format="markdown">
+        <text>La ressemblance lexicale n’établit pas une identité canonique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Distinguer les concepts selon leur contexte et associer les libellés appropriés.</text>
+      <feedback format="markdown">
+        <text>Une graphie commune ne garantit pas une identité de sens.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Fusionner les deux concepts afin d’éviter un doublon de mot.</text>
+      <feedback format="markdown">
+        <text>Cela confond deux domaines et leurs relations.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Identité et traduction</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le libellé d’un concept est traduit pour un public différent. Quelle modification convient ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA104-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Créer une nouvelle identité canonique chaque fois qu’un mot change.</text>
+      <feedback format="markdown">
+        <text>Un nouveau mot n’implique pas nécessairement un nouveau concept.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Modifier sa représentation lexicale en conservant son identité sémantique si le concept reste le même.</text>
+      <feedback format="markdown">
+        <text>Le projet étudié sépare libellés et identifiants sémantiques.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Remplacer l’identifiant canonique par le libellé traduit.</text>
+      <feedback format="markdown">
+        <text>Le libellé n’assure ni unicité ni stabilité de référence.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mesures distinctes</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un registre indique quarante inscrits et un comptage vingt-sept présents. Comment représenter la situation ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA104-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Deux assertions portant sur des mesures différentes, avec leurs sources et contextes.</text>
+      <feedback format="markdown">
+        <text>Inscription et présence ne désignent pas le même phénomène.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un conflit entre sources, résolu en choisissant le nombre le plus élevé.</text>
+      <feedback format="markdown">
+        <text>Les mesures ne sont pas nécessairement contradictoires.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une seule assertion moyenne sur la fréquentation.</text>
+      <feedback format="markdown">
+        <text>Moyenner deux propriétés différentes ne résout pas la question.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Graphe révisable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un graphe pédagogique relie une entité à une valeur mesurée. Que compléter pour rendre l’assertion examinable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA104-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le seul nom courant de l’entité.</text>
+      <feedback format="markdown">
+        <text>Le nom ne permet pas d’identifier les conditions de la mesure.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La définition de la propriété, le contexte, la date et la source.</text>
+      <feedback format="markdown">
+        <text>La relation doit être identifiable et soutenue dans un contexte précis.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La seule couleur de la relation dans le graphe.</text>
+      <feedback format="markdown">
+        <text>Un codage visuel ne constitue pas une provenance.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Définition et conséquences</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une organisation change le sens de « participant actif ». Elle recalcule aussi les résultats historiques. Quel geste prévient la perte de contexte ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA104-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Versionner la définition et examiner le traitement des références anciennes.</text>
+      <feedback format="markdown">
+        <text>Les anciens classements peuvent dépendre d’une définition différente.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Appliquer mécaniquement la nouvelle définition à tous les résultats.</text>
+      <feedback format="markdown">
+        <text>Cette opération peut modifier le sens de résultats passés.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conserver uniquement le nom de la catégorie.</text>
+      <feedback format="markdown">
+        <text>Un libellé stable n’empêche pas une modification de la définition.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

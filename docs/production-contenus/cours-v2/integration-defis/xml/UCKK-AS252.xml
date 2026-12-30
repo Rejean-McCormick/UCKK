@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Production d'une réunion</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une réunion d'information n’adopte aucune décision. Dans quel cas peut-elle pourtant être utile ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS252-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Uniquement si un dossier est fermé le jour même.</text>
+      <feedback format="markdown">
+        <text>La clôture n'est pas le seul résultat possible.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Si une compréhension attendue et observable du problème est produite.</text>
+      <feedback format="markdown">
+        <text>Une transformation cognitive peut être un résultat défini.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Uniquement si les participants y consacrent plusieurs heures.</text>
+      <feedback format="markdown">
+        <text>La durée ne garantit pas la contribution.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Trace de décision</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un compte rendu dit seulement « plan d'accueil traité ». Quel ajout rend cette mention exploitable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS252-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Nombre d'interventions et durée totale.</text>
+      <feedback format="markdown">
+        <text>Ils ne déterminent pas la décision ou son exécution.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Nom du rédacteur uniquement.</text>
+      <feedback format="markdown">
+        <text>Le rédacteur ne suffit pas à établir le mandat et la suite.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Texte adopté, autorité, conditions, responsabilité du travail dérivé et critère de fin.</text>
+      <feedback format="markdown">
+        <text>Ces éléments distinguent décision, action et achèvement.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Coût transféré</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une réforme réduit deux réunions mais oblige une autre équipe à préparer un dossier plus long. Comment conclure ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS252-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Comparer la charge totale distribuée, la qualité et les possibilités de participation.</text>
+      <feedback format="markdown">
+        <text>Une économie déclarée peut déplacer la dépense de travail.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Déclarer un gain égal aux deux réunions supprimées.</text>
+      <feedback format="markdown">
+        <text>Cela ignore la préparation transférée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conclure que la réforme échoue puisque la préparation a augmenté.</text>
+      <feedback format="markdown">
+        <text>L'effet global doit être mesuré, pas présumé.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Double comptage</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Quatre personnes préparent ensemble une séance pendant 45 minutes. Vingt minutes de rédaction sont incluses dans ce temps. Quelle charge collective compter ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS252-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Quarante-cinq minutes puisqu'il s'agit d'une durée commune.</text>
+      <feedback format="markdown">
+        <text>Cette durée calendaire ne représente pas la charge de quatre personnes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Trois heures de travail pour la préparation, sans ajouter une seconde fois la rédaction incluse.</text>
+      <feedback format="markdown">
+        <text>Quatre fois 45 minutes donnent trois heures.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Trois heures vingt pour comptabiliser aussi la rédaction.</text>
+      <feedback format="markdown">
+        <text>Cela compterait deux fois une opération incluse.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Fonction protectrice</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une validation indépendante retarde un dossier mais détecte certaines erreurs. Quelle réforme comparer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS252-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>L'élimination immédiate puisque le délai est mesurable.</text>
+      <feedback format="markdown">
+        <text>Cela sacrifierait une fonction avant évaluation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le maintien à l'identique de toute opération du seul fait qu'elle est réglementée.</text>
+      <feedback format="markdown">
+        <text>Une fonction nécessaire peut être organisée autrement, sous réserve d'autorisation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une alternative qui maintient la détection et la possibilité de correction, en évaluant les charges.</text>
+      <feedback format="markdown">
+        <text>L'utilité d'une protection ne se juge pas à son coût seul.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

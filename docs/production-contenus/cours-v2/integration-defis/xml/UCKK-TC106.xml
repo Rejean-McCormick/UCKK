@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Noyau commun</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une initiative s'adresse à des étudiants et à des techniciens. Que faut-il unifier entre les deux présentations ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC106-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Le besoin, objectifs, contraintes, actions et décisions, dans une fiche versionnée.</text>
+      <feedback format="markdown">
+        <text>Le référentiel commun évite des promesses incompatibles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le vocabulaire et la durée de chaque présentation.</text>
+      <feedback format="markdown">
+        <text>L'adaptation du langage ou du temps peut rester utile.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Les exemples propres au parcours technique.</text>
+      <feedback format="markdown">
+        <text>Les exemples peuvent varier si le fond reste cohérent.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Corridors accessibles</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une rencontre de coopération a lieu le soir ; certaines personnes travaillent à cette heure. Quelle adaptation conserve le but ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC106-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Publier l'affiche dans davantage de lieux.</text>
+      <feedback format="markdown">
+        <text>La visibilité ne résout pas le conflit d'horaire.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Considérer les absents comme désintéressés.</text>
+      <feedback format="markdown">
+        <text>Une impossibilité pratique n'est pas un manque d'intérêt.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Ajouter une voie de contribution différée, avec les mêmes informations et critères.</text>
+      <feedback format="markdown">
+        <text>Elle réduit l'obstacle sans modifier les objectifs communs.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Suite des contributions</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un participant dépose une proposition et ignore qui la traite. Quelle procédure est pertinente ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC106-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Demander au participant de relancer chaque membre du projet.</text>
+      <feedback format="markdown">
+        <text>La charge d'organisation est reportée sur le contributeur.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Accuser réception, nommer un responsable d'examen, motiver la décision et communiquer la suite.</text>
+      <feedback format="markdown">
+        <text>La contribution devient une démarche examinable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Publier automatiquement toute proposition acceptée par le formulaire.</text>
+      <feedback format="markdown">
+        <text>Un dépôt n'implique pas validation ou permission de publication.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Coopération mesurée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une campagne produit 400 consultations et un document réutilisable. Un atelier produit 20 consultations et quatre documents exploitables. Que comparer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC106-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Les résultats examinés et leur utilité, en conservant les chiffres d'audience séparément.</text>
+      <feedback format="markdown">
+        <text>La portée d'une diffusion n'est pas la qualité de coopération.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Déclarer la campagne supérieure sur la base des vues.</text>
+      <feedback format="markdown">
+        <text>L'indicateur d'audience ne mesure pas les productions.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Déclarer l'atelier plus efficace sans examiner ses ressources.</text>
+      <feedback format="markdown">
+        <text>Le nombre de documents ne révèle pas seul le coût complet.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Responsabilités limitées</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une figure appréciée d'un projet veut désormais approuver les contributions techniques sans mandat. Quel cadre préserve la coopération ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC106-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Lui déléguer la validation puisque sa visibilité favorise le projet.</text>
+      <feedback format="markdown">
+        <text>La visibilité ne prouve pas la compétence ou le mandat.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Écarter entièrement les contributions de la figure.</text>
+      <feedback format="markdown">
+        <text>Ses contributions peuvent rester utiles dans leur périmètre.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Préciser les responsabilités attribuées et confier l'approbation au rôle habilité.</text>
+      <feedback format="markdown">
+        <text>La popularité symbolique ne remplace pas l'autorité vérifiée.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

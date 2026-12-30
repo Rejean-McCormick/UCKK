@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Extraction conditionnelle</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une réunion mentionne qu’un prêt de matériel sera possible si la validation est obtenue. Quel énoncé extraire ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA203-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Un prêt définitivement refusé.</text>
+      <feedback format="markdown">
+        <text>L’absence d’annonce de validation ne signifie pas refus.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une possibilité de prêt conditionnée à une validation.</text>
+      <feedback format="markdown">
+        <text>L’extraction conserve modalité et condition sans inventer de réalisation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un prêt effectivement conclu.</text>
+      <feedback format="markdown">
+        <text>La réalisation n’est pas énoncée.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Ressemblance et assertion</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un outil rapproche deux descriptions d’entités grâce à leur similitude textuelle. Quel statut attribuer à ce rapprochement ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA203-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Assertion source directement attribuée à l’un des auteurs.</text>
+      <feedback format="markdown">
+        <text>Le rapprochement est une production distincte de chaque texte source.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Assertion reconnue, puisque deux descriptions concordent.</text>
+      <feedback format="markdown">
+        <text>La concordance textuelle ne prouve pas l’identité ni la reconnaissance.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Signal de ressemblance à examiner, sans reconnaissance automatique.</text>
+      <feedback format="markdown">
+        <text>La similitude peut motiver un examen mais ne valide pas une identité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Trajet linguistique</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une formulation alternative omet le mot « aucun » présent dans un énoncé candidat. Quelle décision prendre ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA203-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Retenir la version plus fluide en faisant confiance au résumé.</text>
+      <feedback format="markdown">
+        <text>La fluidité peut masquer une inversion du sens.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Valider la formulation si la plupart des termes sont inchangés.</text>
+      <feedback format="markdown">
+        <text>La fidélité exige aussi la conservation des opérateurs de sens.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Rejeter ce rendu et conserver la négation dans la représentation examinée.</text>
+      <feedback format="markdown">
+        <text>La négation fait partie du sens ; un bon style ne compense pas son omission.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Ambiguïté d’un événement</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un compte rendu annonce qu’un atelier est envisagé pour juin si un local est libre. Quel objet est déjà attesté ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA203-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une réservation confirmée de local.</text>
+      <feedback format="markdown">
+        <text>La disponibilité du local reste précisément une condition.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une proposition d’événement assortie de conditions, pas un atelier tenu.</text>
+      <feedback format="markdown">
+        <text>L’énoncé concerne une intention et un contexte possible.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un atelier organisé et tenu en juin.</text>
+      <feedback format="markdown">
+        <text>L’événement n’est pas constaté.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Conflit apparent</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux sources indiquent des quantités différentes. L’une porte sur une semaine, l’autre sur un mois. Comment examiner leur rapport ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA203-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier d’abord objets de mesure, unités et périodes avant de conclure à un conflit.</text>
+      <feedback format="markdown">
+        <text>Des périmètres différents peuvent expliquer un écart.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Marquer directement une source comme contredite par l’autre.</text>
+      <feedback format="markdown">
+        <text>Le conflit n’est pas établi tant que les contextes diffèrent.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Privilégier immédiatement la valeur la plus élevée.</text>
+      <feedback format="markdown">
+        <text>La magnitude n’établit pas la fiabilité.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

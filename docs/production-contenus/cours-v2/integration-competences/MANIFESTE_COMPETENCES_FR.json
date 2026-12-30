@@ -1,0 +1,47 @@
+{
+  "schema": "uckk.manifeste.competences.fr.v1",
+  "date": "2026-12-29",
+  "langue": "fr",
+  "cadres": 1,
+  "noeuds": 294,
+  "competences": 213,
+  "pages": 71,
+  "associations_differees": 426,
+  "fichiers": [
+    {
+      "fichier": "ASSOCIATIONS_DIFFEREES_FR.json",
+      "sha256": "3436ce883a5466c8317681e7dd4dd40a16bed0bed42c5e36d1bc4e715691153c",
+      "octets": 71321
+    },
+    {
+      "fichier": "COMPETENCES_FR.json",
+      "sha256": "ceaa58109f798ee544761d75d7c0cb9ea5847414fd5a75bbc4a9fa4bd3b1e921",
+      "octets": 342495
+    },
+    {
+      "fichier": "INTEGRER_COMPETENCES_FR.ps1",
+      "sha256": "4e4a7d10aba23d8238f2bc03e9697d2d62f0d95cf86596bcc39f1350af04533f",
+      "octets": 15656
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "sha256": "c343856e03a461efb2438e9f09c51e45180d69979176473047defb8aa7193258",
+      "octets": 2512
+    },
+    {
+      "fichier": "competences_natives.php",
+      "sha256": "1c26f4b9c340332dee2acb60616a4116cec7a657318145b543aab1bfabdcd40d",
+      "octets": 12601
+    },
+    {
+      "fichier": "integrer_competences_fr.php",
+      "sha256": "ef87994d9785b53381faf110a42e0831b4e51cd99903b5a037c9627b85068e84",
+      "octets": 15223
+    },
+    {
+      "fichier": "pages_competences.php",
+      "sha256": "1a8c84226201220526bff95550a12abdb9c1b52a0ee0ad00387fd8e425e3eeaf",
+      "octets": 4349
+    }
+  ]
+}

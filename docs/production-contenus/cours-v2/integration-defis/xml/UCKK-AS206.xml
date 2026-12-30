@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Séparation des responsabilités</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une équipe diffuse des guides et une assemblée adopte des règles. Qui peut changer le mandat de l'assemblée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS206-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>L'équipe de diffusion parce qu'elle connaît les guides.</text>
+      <feedback format="markdown">
+        <text>Son expertise opérationnelle ne lui attribue pas ce mandat.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>L'acteur qui détient le plus de documents.</text>
+      <feedback format="markdown">
+        <text>Le contrôle d'information ne suffit pas à justifier l'autorité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>L'autorité définie par le cadre institutionnel, selon la procédure prévue.</text>
+      <feedback format="markdown">
+        <text>La coordination sépare diffusion et compétence décisionnelle.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Intention et processus</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un collectif veut « améliorer l'accès aux guides ». Que transformer en objet de travail ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS206-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Des tâches définies, dépendances, responsables et preuves d'achèvement.</text>
+      <feedback format="markdown">
+        <text>L'objectif devient suivi et attribuable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un statut global « en cours » pour toute l'année.</text>
+      <feedback format="markdown">
+        <text>Ce statut ne délimite pas les opérations nécessaires.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un ordre d'ouvrir tous les guides sans qualifier les droits.</text>
+      <feedback format="markdown">
+        <text>Cette réponse ne respecte pas les conditions d'accès.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Répétition d'un message</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une demande d'action est réémise après une réponse réseau incertaine. Quel comportement vérifier en priorité ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS206-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Que le système supprime le dossier à chaque réponse manquante.</text>
+      <feedback format="markdown">
+        <text>Une incertitude de réponse ne justifie pas l'effacement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Que le même identifiant de demande ne provoque pas une deuxième action involontaire.</text>
+      <feedback format="markdown">
+        <text>L'idempotence distingue répétition de transmission et nouveau travail.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Que toutes les répétitions déclenchent une opération supplémentaire.</text>
+      <feedback format="markdown">
+        <text>Le résultat serait involontairement multiplié.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Transmission d'une tâche</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un responsable reçoit « régler les demandes rapidement ». Quel contenu transforme ce signal en objet de travail exploitable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS206-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une copie du signal et une date d'envoi, sans autre détail.</text>
+      <feedback format="markdown">
+        <text>Ces traces n'indiquent pas les conditions d'acceptation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un délai et une liste des personnes actives, sans résultat défini.</text>
+      <feedback format="markdown">
+        <text>Le délai ne permet pas de constater l'achèvement utile.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Finalité, résultat attendu, responsabilité, conditions, statut et retour.</text>
+      <feedback format="markdown">
+        <text>Le dossier explicite les engagements opérationnels.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Éprouver les règles</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un processus réduit la durée de traitement mais rend les objections difficiles à déposer. Comment apprécier le changement ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS206-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Comparer la qualité du service, les responsabilités et la possibilité effective d'objection.</text>
+      <feedback format="markdown">
+        <text>L'efficacité ne se résume pas au gain de temps.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Considérer le processus meilleur dès lors que le délai diminue.</text>
+      <feedback format="markdown">
+        <text>Le gain peut déplacer ou supprimer une fonction protectrice.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Considérer le processus identique car les dossiers restent enregistrés.</text>
+      <feedback format="markdown">
+        <text>L'inscription technique ne prouve pas le maintien des garanties.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

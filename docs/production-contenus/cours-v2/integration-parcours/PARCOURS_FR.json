@@ -1,0 +1,1431 @@
+{
+  "schema": "uckk.parcours.fr.v1",
+  "date": "2026-12-29",
+  "langue": "fr",
+  "cours": [
+    {
+      "code": "UCKK-TC101",
+      "diagnostic": "Comment distingueriez-vous une relation établie d'une hypothèse proposée par l'IA dans la carte d'un problème ?",
+      "decouverte": "Reformulez une inquiétude concrète en question d'enquête, puis reliez les éléments de votre première carte par des verbes explicites.",
+      "approfondissement": "Comparez deux représentations concurrentes, examinez leurs omissions et stabilisez les propositions vérifiables dans un document versionné.",
+      "application": "Reprenez une relation contestée par un pair et corrigez-la sans supprimer la trace de son objection.",
+      "preuve": "Remettez une carte annotée où chaque proposition indique son statut, sa justification et, le cas échéant, sa source à rechercher.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-TC102",
+      "diagnostic": "Une expertise pertinente sur un sujet précis autorise-t-elle à prendre une décision collective dans tous les domaines ?",
+      "decouverte": "Distinguez les connaissances situées des personnes concernées, des spécialistes et des responsables, puis examinez les limites de chaque contribution.",
+      "approfondissement": "Comparez les lectures de consultation, les règles de délibération, les voies de recours et les conditions d'un réexamen.",
+      "application": "Simulez une consultation présentant un désaccord entre la préférence majoritaire et un avis de faisabilité.",
+      "preuve": "Produisez une synthèse qui préserve ces deux lectures, identifie le mandat et justifie la décision ou son report.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-TC103",
+      "diagnostic": "Le nombre de dossiers terminés suffit-il à savoir si un processus administratif améliore réellement le service rendu ?",
+      "decouverte": "Définissez la finalité de service et représentez le parcours d'une demande, de sa réception jusqu'au résultat utile.",
+      "approfondissement": "Calculez le coût complet chez les usagers et les agents, puis examinez les limites des indicateurs et conditions de comparaison.",
+      "application": "Proposez un essai réversible portant sur une étape précise, sans présumer l'origine des difficultés observées.",
+      "preuve": "Présentez un tableau avant-après explicitant unités, hypothèses, dossiers non clôturés et critère de maintien ou d'arrêt.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-TC104",
+      "diagnostic": "Comment distinguer le stock d'une ressource de sa circulation et du pouvoir qu'exerce celui qui autorise son transfert ?",
+      "decouverte": "Identifiez les ressources d'une petite organisation, leurs unités, leurs flux et les périodes de mesure pertinentes.",
+      "approfondissement": "Représentez les conversions entre information, crédibilité et décisions, puis examinez les passages obligés et les retours collectifs.",
+      "application": "Suivez un transfert précis depuis son origine jusqu'au bénéficiaire et posez une question sur une dépendance observée.",
+      "preuve": "Livrez une carte des flux légendée qui identifie les acteurs, les unités, les preuves disponibles et les limites de l'audit.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-TC105",
+      "diagnostic": "Comment expliquer la portée morale d'un récit sans présenter ses événements fictifs comme des faits historiques établis ?",
+      "decouverte": "Séparez les couches d'affirmation et résumez le conflit narratif en suivant les choix des personnages et leurs conséquences.",
+      "approfondissement": "Examinez les fonctions sociales du récit, les limites de l'analogie, le masque et la responsabilité réelle de son interprète.",
+      "application": "Écrivez une scène courte opposant deux décisions intelligibles concernant une ressource commune fragile.",
+      "preuve": "Présentez le scénario et une note critique qui distingue fiction, enseignement possible et questions restant ouvertes au désaccord.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-TC106",
+      "diagnostic": "Une initiative peut-elle atteindre de nombreux publics sans créer de nouvelles promesses incompatibles ni sous-estimer les obstacles d'accès ?",
+      "decouverte": "Recensez les capacités disponibles et formulez un noyau commun décrivant les besoins, objectifs, contraintes et décisions ouvertes.",
+      "approfondissement": "Examinez les corridors de participation, le traitement des contributions, les résultats utiles et les limites des responsabilités.",
+      "application": "Concevez deux modalités de participation adaptées à des contraintes différentes, à partir du même référentiel de projet.",
+      "preuve": "Remettez un plan de mobilisation qui précise les contributions attendues, leurs responsables d'examen et les critères de coopération réelle.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-TC107",
+      "diagnostic": "Quelles transformations séparent une information recueillie d'une décision assumée, d'une réalisation constatée et d'un apprentissage réutilisable ?",
+      "decouverte": "Représentez le cycle de connaissance, décision, action et mémoire, en distinguant les sources des interprétations proposées.",
+      "approfondissement": "Étudiez les critères d'arbitrage, les limites du mandat d'exécution, la mémoire des résultats et les dimensions du mouvement, de l'école et de l'infrastructure.",
+      "application": "Décrivez une amélioration fictive depuis la question initiale jusqu'au retour d'expérience.",
+      "preuve": "Livrez une fiche à quatre étapes précisant preuves, responsable de décision, actions autorisées et apprentissage documenté.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-TC108",
+      "diagnostic": "Comment protéger les personnes pendant l'examen d'un incident sans assimiler une mesure provisoire à une sanction définitive ?",
+      "decouverte": "Fixez les limites d'une activité publique, puis séparez les chronologies rapportées, éléments vérifiables et conclusions encore ouvertes.",
+      "approfondissement": "Examinez la portée du rôle méthodologique, les protections temporaires, les biais de popularité et les possibilités de réparation.",
+      "application": "Simulez l'examen d'une diffusion contestée, en proposant une mesure limitée avant de rendre une conclusion argumentée.",
+      "preuve": "Présentez un dossier distinguant faits, incertitudes, autorité compétente, conditions de réexamen et voies de recours.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-TC109",
+      "diagnostic": "Une scène très applaudie permet-elle de conclure que les spectateurs ont mieux compris le mécanisme social représenté ?",
+      "decouverte": "Définissez le résultat pédagogique d'une scène et distinguez les procédés fictifs des affirmations factuelles qu'elle peut évoquer.",
+      "approfondissement": "Étudiez les conditions de participation, de captation, de diffusion, puis les indicateurs de compréhension et les modalités de révision.",
+      "application": "Élaborez un scénario court avec une tâche de reformulation du mécanisme et une modalité de participation alternative.",
+      "preuve": "Livrez un protocole qui précise le scénario, les permissions distinctes, la question d'apprentissage et les critères de réussite.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-TC110",
+      "diagnostic": "Quelles informations faut-il consigner pour qu'une personne absente puisse distinguer une proposition discutée d'une décision autorisée ?",
+      "decouverte": "Préparez le mandat et les règles d'une assemblée, puis séparez affirmations factuelles, besoins, préférences et propositions.",
+      "approfondissement": "Étudiez les traces versionnées, l'examen des options, le traitement des objections et les responsabilités de suivi.",
+      "application": "Simulez une assemblée chargée de recommander une modification, mais non habilitée à l'exécuter directement.",
+      "preuve": "Remettez un procès-verbal exploitable comportant mandat, options, objections pertinentes, résultat, motifs et suites attribuées.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-GJS101",
+      "diagnostic": "Une carte des acteurs permet-elle d'expliquer qui détient réellement le pouvoir d'ouvrir ou de fermer une occasion ?",
+      "decouverte": "Délimitez un mécanisme social observable et distinguez les capacités disponibles des relations qui contrôlent leur mobilisation.",
+      "approfondissement": "Repérez les conversions et rétroactions, précisez le sens des liens, puis examinez les personnes absentes du parcours décrit.",
+      "application": "Construisez deux cartes complémentaires d'un service, l'une représentant les dossiers et l'autre les autorisations.",
+      "preuve": "Remettez des cartes légendées qui rendent vérifiables les relations, distinguent observations et hypothèses et signalent les accès non documentés.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-GJS102",
+      "diagnostic": "Lorsque la réputation facilite l'accès aux occasions, comment identifier les capacités effectivement démontrées et les barrières cumulatives ?",
+      "decouverte": "Étudiez les mécanismes de coordination et la reconnaissance qui rend une contribution lisible auprès de tiers.",
+      "approfondissement": "Analysez les conversions d'attention et d'argent, les écarts entre règles et routines, les charges déplacées et les contre-rétroactions.",
+      "application": "Représentez un dispositif de sélection où des participants qualifiés n'ont pas encore acquis de visibilité.",
+      "preuve": "Livrez une carte de la boucle de reconnaissance et une voie testable de preuve située, sans supprimer les critères de qualité.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-GJS103",
+      "diagnostic": "Une équipe capable de produire un résultat dispose-t-elle nécessairement des moyens confirmés pour prendre un engagement auprès d'un partenaire ?",
+      "decouverte": "Définissez le résultat vérifiable d'une proposition et faites l'inventaire des compétences, permissions et ressources disponibles ou conditionnelles.",
+      "approfondissement": "Examinez les méthodes de négociation, l'adaptation fidèle du dossier, les variantes budgétaires et la révision sous objection.",
+      "application": "Préparez une offre d'essai limité puis une variante étendue, sans présenter les financements envisagés comme acquis.",
+      "preuve": "Présentez un dossier de soutenance avec preuves, coûts complets, conditions d'engagement, limites et réponse à une objection documentée.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-GJS104",
+      "diagnostic": "Deux rapports reprenant un même témoignage constituent-ils deux confirmations indépendantes de la cause d'un écart de fonctionnement ?",
+      "decouverte": "Formulez une question d'enquête bornée et recueillez des traces attribuables ainsi que plusieurs explications concurrentes.",
+      "approfondissement": "Examinez la portée exacte des pièces, les hypothèses combinables, les calculs et le rôle de la contradiction dans la correction.",
+      "application": "Analysez un retard fictif en distinguant procédure, réception, délai effectivement observé et cause encore incertaine.",
+      "preuve": "Livrez un rapport séparant faits, provenance, hypothèses, limites, objections et recommandation adressée à l'autorité compétente.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-GJS105",
+      "diagnostic": "Une préférence majoritaire et un avis de faisabilité divergent : comment préserver les deux lectures sans modifier la règle annoncée ?",
+      "decouverte": "Installez les conditions de l'assemblée et identifiez les différents éclairages apportés par la consultation.",
+      "approfondissement": "Approfondissez la formulation d'options comparables, les règles de quorum et de majorité, la mémoire du choix et les conditions de réexamen.",
+      "application": "Conduisez un vote simulé selon une règle écrite préalablement et introduisez une contrainte technique incertaine.",
+      "preuve": "Produisez le calcul du résultat, sa justification, le désaccord restant et les conditions explicites de réalisation ou de report.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-GJS106",
+      "diagnostic": "Comment mettre en scène la contradiction d'une règle publique sans humilier une personne ni transformer la fiction en preuve ?",
+      "decouverte": "Identifiez le mécanisme à représenter et choisissez un contraste satirique portant sur ses conditions ou ses effets.",
+      "approfondissement": "Étudiez les variables du scénario, les permissions de participation et de diffusion, ainsi que les limites des réactions du public.",
+      "application": "Écrivez deux scènes comparables dont seule une règle ou une information change, puis posez une question de compréhension.",
+      "preuve": "Présentez les scénarios, la variable isolée, la distinction entre fiction et observation, et le protocole d'évaluation volontaire.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-GJS107",
+      "diagnostic": "Comment transformer une occasion de financement en projet capable de produire un résultat utile, sans confondre ressources reçues et effet réel ?",
+      "decouverte": "Partez d'un besoin précis et dessinez une architecture de réalisation décomposée en composantes responsables et résultats attendus.",
+      "approfondissement": "Examinez les passages entre composantes, les coûts complets, les jalons observables et la gouvernance de l'essai.",
+      "application": "Concevez un projet fictif comprenant accueil, formation, accompagnement et évaluation, puis comparez deux variantes budgétaires plausibles.",
+      "preuve": "Remettez un plan précisant livrables, critères, interfaces, estimations justifiées, responsables et conditions de révision.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-GJS108",
+      "diagnostic": "Une réforme qui réduit une formalité peut-elle déplacer une charge ou supprimer une vérification utile sans que son indicateur principal le révèle ?",
+      "decouverte": "Représentez la règle actuelle comme un mécanisme et identifiez précisément le besoin et la modification proposée.",
+      "approfondissement": "Examinez les contre-pouvoirs, effets indirects, alternatives, cas de contestation et différence entre expérimentation et décision habilitée.",
+      "application": "Soumettez les mêmes situations fictives à la règle actuelle et à sa version proposée, y compris un cas limite.",
+      "preuve": "Livrez une comparaison des mécanismes, des résultats et des risques, avec proposition réversible et procédure de recours.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-SP201",
+      "diagnostic": "Un média qui influence l'agenda public exerce-t-il le même pouvoir qu'une institution habilitée à décider ?",
+      "decouverte": "Distinguez mandat, cadrage de l'information, règles d'accès et dépendances infrastructurelles.",
+      "approfondissement": "Examinez les mécanismes de reconnaissance et de légitimation ainsi que les conditions de contestation, de substitution et de sortie.",
+      "application": "Cartographiez un service fictif selon les rôles d'autorisation, de conception, de diffusion et d'accès.",
+      "preuve": "Présentez une carte où chaque lien précise son mécanisme et une proposition proportionnée pour réduire une dépendance effectivement observée.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-SP202",
+      "diagnostic": "Comment interpréter une consultation dont la lecture brute favorise une option tandis que la pondération consultative en favorise une autre ?",
+      "decouverte": "Présentez les lectures séparément et distinguez calcul, délibération et compétence décisionnelle.",
+      "approfondissement": "Examinez les preuves contextualisées d'expertise, les règles de pondération et les conditions de correction et de reconnaissance.",
+      "application": "Construisez un tableau à choix fictifs permettant de refaire les deux calculs sous des hypothèses explicites.",
+      "preuve": "Remettez les résultats bruts et pondérés, les coefficients documentés et une note qui identifie l'autorité habilitée à décider.",
+      "lecons_decouverte": [
+        1,
+        3
+      ],
+      "lecons_approfondissement": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-SP203",
+      "diagnostic": "Deux spécialistes en désaccord doivent-ils être départagés par leur prestige plutôt que par leurs preuves et leurs domaines de compétence ?",
+      "decouverte": "Clarifiez la question commune et distinguez les faits, hypothèses, préférences et expertises mobilisées.",
+      "approfondissement": "Étudiez plusieurs formes de contribution, le maintien du désaccord, la dignité des participants et la possibilité de recours.",
+      "application": "Simulez une délibération sur un projet d'aménagement où les contraintes techniques et les usages diffèrent.",
+      "preuve": "Présentez le dossier commun, le texte discuté, les motifs de la décision et une objection préservée avec l'accord requis.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-SP204",
+      "diagnostic": "Un désaccord entre deux autorités indique-t-il nécessairement une opposition entre les personnes affectées par leurs décisions ?",
+      "decouverte": "Distinguez les populations concernées, les institutions et leurs mandats, puis étudiez les conditions d'un engagement compréhensible.",
+      "approfondissement": "Examinez les facteurs de différend sans causalité présumée, les préoccupations des parties et les mécanismes de vérification et de révision.",
+      "application": "Simulez une négociation pacifique entre deux conseils fictifs qui cherchent un usage commun d'une salle.",
+      "preuve": "Remettez une carte des responsabilités et un projet d'accord vérifiable, conditionnel et révisable.",
+      "lecons_decouverte": [
+        1,
+        3
+      ],
+      "lecons_approfondissement": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-SP205",
+      "diagnostic": "Une procédure appliquée conformément à son texte garantit-elle que son accès est suffisamment équitable et son résultat utile ?",
+      "decouverte": "Repérez les fonctions d'une institution, les conditions du parcours et les compétences qui autorisent chaque décision.",
+      "approfondissement": "Examinez les pratiques informelles, les obstacles d'accès et les voies de justification et de recours.",
+      "application": "Cartographiez une réservation fictive de salle depuis le point d'entrée jusqu'au suivi du résultat.",
+      "preuve": "Présentez les conditions, règles, responsabilités et barrières repérées, en distinguant conformité procédurale, résultat et appréciation des effets.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-SP206",
+      "diagnostic": "Une proposition obtient-elle une décision valide quand elle est unanimement soutenue mais que le quorum prévu n'est pas atteint ?",
+      "decouverte": "Préparez l'assemblée et un texte commun délimitant les options et la portée de la décision.",
+      "approfondissement": "Étudiez les distinctions entre quorum et majorité, les amendements, la prise de parole et le suivi institutionnel.",
+      "application": "Simulez une séance sous mandat fictif avec un amendement daté et une règle de décision annoncée.",
+      "preuve": "Remettez le texte final, les présences, le résultat selon la règle applicable et un procès-verbal qui précise les suites à vérifier.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-SP207",
+      "diagnostic": "La suppression d'une formalité réduit-elle vraiment un obstacle lorsqu'elle déplace la charge sur d'autres personnes ou affaiblit une protection ?",
+      "decouverte": "Identifiez le problème observé, la règle documentée et la distribution des coûts et des incitatifs.",
+      "approfondissement": "Comparez des mécanismes explicatifs et des variantes qui conservent les protections, puis définissez un essai réversible.",
+      "application": "Proposez une modification fictive d'une condition de preuve sans supprimer sa fonction légitime de vérification.",
+      "preuve": "Remettez une note de réforme avec version initiale, variante, autorité compétente, critères d'évaluation et conditions d'interruption.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-SP251",
+      "diagnostic": "La possibilité de critiquer le Roi suffit-elle à constituer un contre-pouvoir lorsque cette critique dépend entièrement de sa tolérance ?",
+      "decouverte": "Distinguez fiction symbolique et monde réel, puis qualifiez les conditions d'exercice de la liberté critique.",
+      "approfondissement": "Examinez plusieurs interprétations d'une allégorie et les règles d'un débat qui protège dignité et objection.",
+      "application": "Imaginez une scène fictive sur une règle d'attribution arbitraire et formulez le mécanisme qu'elle invite à examiner.",
+      "preuve": "Présentez une lecture argumentée de la scène et une question d'enquête vérifiable, sans transformer le symbole en accusation.",
+      "lecons_decouverte": [
+        1,
+        3
+      ],
+      "lecons_approfondissement": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-SP252",
+      "diagnostic": "Une personne qui consulte des informations sur un projet doit-elle être comptée automatiquement parmi les volontaires engagés ?",
+      "decouverte": "Identifiez les publics par rapport au besoin et les voies distinctes d'information, de consultation, d'action et de suivi.",
+      "approfondissement": "Étudiez la cohérence d'un dossier commun, les charges de participation, le retrait d'un engagement et les conditions de mandat.",
+      "application": "Concevez des corridors complémentaires pour réparer un espace fictif sans imposer un parcours unique.",
+      "preuve": "Remettez une carte des responsabilités et conditions d'accès, avec un indicateur de résultat et une possibilité de retrait compréhensible.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-SP253",
+      "diagnostic": "Le classement d'une proposition dans une plateforme et son retrait par modération constituent-ils le même mécanisme de pouvoir ?",
+      "decouverte": "Identifiez les effets de présentation, les règles de participation et les mandats susceptibles de limiter un contenu.",
+      "approfondissement": "Étudiez la conversion d'indices de crédibilité en accès, les dépendances infrastructurelles et les conditions d'un recours effectif.",
+      "application": "Comparez deux modes d'affichage de dix propositions fictives, puis simulez une contestation de modération.",
+      "preuve": "Présentez les différences de visibilité observées et une procédure de recours mentionnant règle, motif, rôle d'examen et correction.",
+      "lecons_decouverte": [
+        1,
+        3
+      ],
+      "lecons_approfondissement": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-SP254",
+      "diagnostic": "Comment rendre une attribution de places contrôlable sans publier les renseignements personnels utilisés pour examiner les demandes ?",
+      "decouverte": "Distinguez la transparence procédurale, la protection des personnes et la provenance des décisions.",
+      "approfondissement": "Examinez les conditions d'un recours effectif et les dépendances qui peuvent le rendre inaccessible malgré son existence formelle.",
+      "application": "Construisez une matrice de divulgation pour un ensemble fictif de demandes, puis simulez la correction d'une donnée contestée.",
+      "preuve": "Remettez les règles de visibilité, la justification des restrictions et une trace qui relie décision initiale, motif de correction et version révisée.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-SP399",
+      "diagnostic": "Votre réforme répond-elle à un mécanisme institutionnel documenté ou à un simple symptôme qui pourrait avoir plusieurs causes ?",
+      "decouverte": "Cartographiez les acteurs, mandats et dépendances, puis formulez une modification proportionnée et testable.",
+      "approfondissement": "Reliez les douze éléments du diagnostic et de la réforme aux preuves, objections, incertitudes et conditions de révision.",
+      "application": "Étudiez une institution documentée avec des sources autorisées et éprouvez la réforme par une simulation sans intervenir réellement.",
+      "preuve": "Présentez rapport, carte politique, modèle de processus réformé, présentation devant l'assemblée et réponse aux objections, tous reliés au diagnostic.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-EC201",
+      "diagnostic": "Une commission élevée suffit-elle à démontrer une captation, ou faut-il aussi examiner les services, risques et alternatives disponibles ?",
+      "decouverte": "Repérez les flux et conversions d'une chaîne économique en distinguant ressources, intermédiaires et conditions d'échange.",
+      "approfondissement": "Étudiez les registres financier, opérationnel et informationnel, la répartition, les coûts déplacés et les pouvoirs exercés sur les ressources collectives.",
+      "application": "Comparez deux modalités de distribution fictives à qualité constante en documentant le travail et l'accès transférés entre acteurs.",
+      "preuve": "Remettez un audit compact précisant les trois registres, les coûts complets, les bénéficiaires et les règles d'accès à la décision.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-EC202",
+      "diagnostic": "À quelles conditions un intermédiaire fournissant un service utile devient-il malgré tout un passage difficile à négocier ou contester ?",
+      "decouverte": "Identifiez les contributions et conditions d'accès d'une chaîne économique, puis examinez la possibilité réelle de changer de prestataire.",
+      "approfondissement": "Étudiez les preuves nécessaires à une hypothèse d'extraction, les règles des communs et les contrepoids vérifiables.",
+      "application": "Comparez un dispositif privé et une alternative mutualisée en examinant entretien, coût, règles d'accès et contestation.",
+      "preuve": "Présentez un dossier de réforme circonscrit qui sépare hypothèse et preuve, explicite les effets attendus et teste la viabilité de l'alternative.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-EC203",
+      "diagnostic": "Un outil d'IA qui produit rapidement des résultats fiables garantit-il aussi l'autonomie de ceux dont il transforme le travail ?",
+      "decouverte": "Identifiez les tâches concernées et distinguez qualité des sorties, conditions de contrôle du moyen de production et dépendances.",
+      "approfondissement": "Examinez les coûts complets, la distribution des gains, les responsabilités de vérification et la capacité effective de reprise.",
+      "application": "Comparez un procédé courant et une variante outillée à critères identiques, en testant aussi une interruption du prestataire.",
+      "preuve": "Remettez une estimation explicite du travail et des coûts, une carte des responsabilités et une procédure de reprise documentée.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-EC251",
+      "diagnostic": "Un parcours gratuit à consulter est-il réellement ouvert si la preuve de compétence reste coûteuse, non portable ou difficile à contester ?",
+      "decouverte": "Distinguez les conditions d'accès à l'apprentissage, les compétences acquises, les productions vérifiables et leur reconnaissance.",
+      "approfondissement": "Examinez les coûts du parcours, les standards indépendants du mode d'apprentissage, les droits de recours et la gouvernance de reconnaissance.",
+      "application": "Concevez une grille de qualité commune à deux apprenants de trajectoires différentes, à partir d'un résultat pratique observable.",
+      "preuve": "Présentez cette grille et une carte des coûts, permissions, voies de preuve et de recours permettant de limiter les verrous.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-IS201",
+      "diagnostic": "Quelles informations utiles manquent quand une équipe déclare une demande transmise mais que l'autre n'a pas confirmé sa prise en charge ?",
+      "decouverte": "Identifiez les étapes du parcours et la responsabilité attendue, en distinguant observation, décision et résultat.",
+      "approfondissement": "Examinez le registre minimal, les protections des données et les indicateurs d'apprentissage à l'échelle du service.",
+      "application": "Construisez une simulation administrative fictive comprenant attribution, réponse, contestation et réouverture.",
+      "preuve": "Remettez un registre où chaque transition est datée et un bilan séparant réponses envoyées, résultats confirmés et cas encore ouverts.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-IS202",
+      "diagnostic": "Une inscription à un cours suffit-elle quand une personne ne dispose ni d'un ordinateur adapté ni de créneaux réguliers ?",
+      "decouverte": "Repérez les barrières concrètes et examinez comment une première production peut rendre une capacité observable.",
+      "approfondissement": "Étudiez les modalités équivalentes d'apprentissage, la reconnaissance prudente d'acquis et les limites des indicateurs de progression.",
+      "application": "Concevez deux parcours pour produire un même guide, l'un accompagné et l'autre par consignes écrites, avec révision possible.",
+      "preuve": "Remettez les étapes, les livrables comparables et une grille d'évaluation qui ne confond pas les contraintes de participation avec les compétences.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-IS203",
+      "diagnostic": "Comment savoir si un service ferme davantage de dossiers sans pour autant mieux satisfaire les besoins des personnes concernées ?",
+      "decouverte": "Distinguez volume d'activité, résultats utiles et vérifications qui protègent les usagers.",
+      "approfondissement": "Cartographiez le parcours des demandes et examinez les attentes, les transferts de responsabilité et les garde-fous.",
+      "application": "Simulez une réorganisation limitée d'un service fictif et comparez les délais, la qualité des réponses et les erreurs.",
+      "preuve": "Présentez un tableau des activités, résultats, charges et protections, assorti de conditions précises de révision.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA101",
+      "diagnostic": "Quand une proposition est rendue visible, savez-vous distinguer l'établissement, l'espace public de contribution et le système qui organise son exécution ?",
+      "decouverte": "Repérez les responsabilités respectives d'UCKK, de Konnaxion, d'Orgo et des outils de connaissance en distinguant leurs objets propres.",
+      "approfondissement": "Suivez les cycles de vie sans les fusionner, de l'admission d'une demande à l'observation d'un résultat, et vérifiez les versions documentaires mobilisées.",
+      "application": "Dessinez le parcours d'une proposition fictive vers son résultat puis son apprentissage réutilisable.",
+      "preuve": "Remettez une carte légendée montrant les propriétaires d'état, les passages d'un système à l'autre et les événements simulés.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA102",
+      "diagnostic": "Un service numérique concentre-t-il plusieurs pouvoirs lorsque la même personne contrôle l'accès, la publication et l'évaluation ?",
+      "decouverte": "Cartographiez les ressources et les pouvoirs sociaux qui accompagnent une décision d'architecture, au-delà des composants techniques.",
+      "approfondissement": "Étudiez leurs conversions cumulatives en influence, puis comparez les séparations d'autorité réalisables et leurs conséquences mesurables.",
+      "application": "Auditez un service d'apprentissage fictif en cherchant comment un avantage technique pourrait devenir un privilège institutionnel durable.",
+      "preuve": "Présentez deux distributions de responsabilités et des indicateurs permettant de vérifier si le risque de capture diminue réellement.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA103",
+      "diagnostic": "Une identité reconnue sur plusieurs plateformes suffit-elle à autoriser la publication d'un document dans un espace local ?",
+      "decouverte": "Distinguez l'identité fédérée, le rôle accordé dans un contexte, l'objet visé et son propriétaire.",
+      "approfondissement": "Appliquez des conditions explicites à chaque publication, puis simulez les contrôles successifs, le changement de rôle et la révocation d'une permission.",
+      "application": "Concevez trois contextes d'une médiathèque fictive et testez les actions de lecture, de contribution et de publication selon leurs périmètres.",
+      "preuve": "Remettez une matrice rôle-objet-action-contexte accompagnée des décisions attendues pour les demandes autorisées et refusées.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA104",
+      "diagnostic": "Comment éviter que deux personnes parlant de « réseau » à propos d'entités différentes ne soient représentées par un seul nœud ?",
+      "decouverte": "Distinguez le libellé d'un concept, son identité et les vocabulaires situés qui en précisent le sens.",
+      "approfondissement": "Construisez des assertions reliées à leur source et à leur contexte, puis examinez les effets d'une définition contestée ou révisée.",
+      "application": "Tracez le mini-graphe d'un campus imaginaire avec des entités et relations distinctes, en annotant les rapprochements incertains.",
+      "preuve": "Livrez un graphe légendé, un glossaire et un tableau qui permettent à un lecteur de discuter chaque assertion sur ses propres preuves.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA105",
+      "diagnostic": "Une synthèse convaincante générée par une IA peut-elle remplacer le jugement de celui qui est responsable du choix ?",
+      "decouverte": "Repérez les moments où l'assistance devient une délégation effective de jugement et reformulez le rôle attribué à l'outil.",
+      "approfondissement": "Distinguez la qualification d'une tâche de son autorisation, délimitez le mandat, comparez deux synthèses et organisez la reprise manuelle.",
+      "application": "Évaluez des synthèses issues d'un même corpus fictif en vérifiant les sources, les omissions et les interventions nécessaires.",
+      "preuve": "Remettez les deux synthèses annotées, une grille de risques et un arbre de reprise où la décision humaine reste identifiable.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA201",
+      "diagnostic": "Une assertion Kristal dont l'intégrité est vérifiable doit-elle être considérée comme vraie ou reconnue ?",
+      "decouverte": "Examinez les éléments nécessaires à une assertion structurée et distinguez la vérification d'intégrité de l'examen de connaissance.",
+      "approfondissement": "Suivez les différences entre admission, reconnaissance et réutilisation, puis concevez une projection reproductible qui préserve leurs statuts et l'origine de chaque assertion.",
+      "application": "Préparez deux fiches de connaissance à partir d'une situation fictive de suivi de bibliothèque et comparez leurs différents états.",
+      "preuve": "Livrez les fiches et une correspondance explicitement située par rapport aux versions documentaires étudiées, sans assimiler construction et reconnaissance.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA202",
+      "diagnostic": "Si une catégorie pédagogique est redéfinie, quelles décisions et quels éléments du vocabulaire risquent d'être affectés ?",
+      "decouverte": "Définissez une petite ontologie à partir d'une tâche précise et repérez les effets concrets du choix des catégories.",
+      "approfondissement": "Analysez comment préserver le sujet, la modalité et le contexte lorsqu'une formulation change, puis préparez une procédure de révision contestable du vocabulaire.",
+      "application": "Modélisez un processus pédagogique fictif en comparant deux usages d'un même terme et leurs conséquences sur le classement.",
+      "preuve": "Livrez une carte d'ontologie et une fiche de contestation qui nomme la catégorie discutée et la décision qu'elle influence.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA203",
+      "diagnostic": "Face à une phrase équivoque, comment empêcher qu'une extraction linguistique candidate prenne silencieusement le statut de connaissance validée ?",
+      "decouverte": "Repérez les interprétations alternatives et distinguez les statuts de proposition, d'hypothèse et de validation.",
+      "approfondissement": "Examinez le parcours candidat en préservant négation, conditions et temporalité, puis mesurez séparément la couverture d'une extraction et sa justesse.",
+      "application": "Composez huit énoncés fictifs ambigus, relevez les lectures possibles et conservez les désaccords non résolus avec leur formulation d'origine.",
+      "preuve": "Présentez une notice d'extraction annotée et un registre justifiant le statut et les conditions de chaque hypothèse.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA204",
+      "diagnostic": "Un calcul reproductible suffit-il à prouver la validité de l'assertion qu'il accompagne ?",
+      "decouverte": "Distinguez le chemin d'acquisition des données du chemin de construction et d'examen de l'assertion.",
+      "approfondissement": "Rattachez une preuve à une proposition précisément formulée, documentez les versions et les corrections, et délimitez l'accès aux éléments sensibles.",
+      "application": "Élaborez une chaîne de six sources fictives puis refaites le calcul dont dépend une assertion après correction d'une donnée.",
+      "preuve": "Remettez trois assertions, leur lignée, leur état et leur changement, avec un test reproductible et un périmètre d'accès justifié.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA205",
+      "diagnostic": "Quand un collectif rend un projet découvrable, quelles actions restent à organiser avant qu'une contribution puisse devenir un travail réalisé ?",
+      "decouverte": "Étudiez comment une entrée publique Konnaxion rend ressources et compétences découvrables sans confondre présence et autorité.",
+      "approfondissement": "Décomposez la participation, l'intention de collaborer, l'activation du travail et ses résultats, puis définissez des observations d'accessibilité pertinentes.",
+      "application": "Imaginez l'entrée publique d'un atelier local et tracez le parcours d'une personne qui découvre une ressource puis propose sa contribution.",
+      "preuve": "Livrez un parcours commenté, sa carte d'états et trois observations permettant d'évaluer les obstacles à la contribution.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA206",
+      "diagnostic": "Une lecture favorable lors d'une délibération peut-elle, seule, déclencher un travail opérationnel ?",
+      "decouverte": "Constituez une matière civique examinable à partir des raisons, options, objections et différences entre lecture et choix final.",
+      "approfondissement": "Distinguez la finalisation civique et les recours de la transmission du travail à Orgo, sans confondre leurs autorités ni leurs états.",
+      "application": "Préparez le dossier d'un atelier fictif, confrontez les options et simulez le passage d'une décision finalisée vers une responsabilité opérationnelle.",
+      "preuve": "Présentez la décision motivée, ses objections conservées et une fiche de transmission indiquant le responsable et le critère du résultat.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA207",
+      "diagnostic": "Une personne apportant une preuve de compétence dans une activité devrait-elle obtenir la même crédibilité pour toutes les autres ?",
+      "decouverte": "Étudiez la façon de rendre des capacités mobilisables tout en distinguant expertise située et pouvoir de décision.",
+      "approfondissement": "Comparez les contextes d'évaluation, la disponibilité des preuves, leur portée et le consentement, en séparant résultat local et certification publique.",
+      "application": "Préparez deux portefeuilles fictifs pour des activités différentes et éprouvez les limites d'une grille de comparaison située.",
+      "preuve": "Livrez les preuves annotées, leurs portées d'usage et une procédure de contestation dépourvue de classement global des personnes.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA208",
+      "diagnostic": "Lorsque la lecture pondérée d'un vote diffère de sa lecture brute, laquelle a valeur de décision et à quelles conditions ?",
+      "decouverte": "Identifiez les questions distinctes auxquelles répondent les deux lectures et refaites les calculs en explicitant leurs dénominateurs.",
+      "approfondissement": "Définissez la population admissible, les règles de pondération et les variations de poids à tester avant toute interprétation de l'écart.",
+      "application": "Constituez un vote fictif de douze participants, calculez les deux lectures et examinez l'effet d'une variation des paramètres.",
+      "preuve": "Livrez un tableau comparable conservant le brut et le pondéré, les règles de calcul et une décision motivée distincte des lectures.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA209",
+      "diagnostic": "Un dossier auquel Orgo a admis une demande de travail peut-il être déclaré réalisé sans constat du résultat ?",
+      "decouverte": "Distinguez l'intention reçue, le dossier opérationnel, ses tâches et leurs états respectifs.",
+      "approfondissement": "Séparez le modèle de travail réutilisable de son instance, vérifiez la corrélation des interactions et examinez les preuves requises pour clore le dossier.",
+      "application": "Simulez sur papier la production d'une fiche d'atelier en affectant deux tâches, leurs responsables et leurs conditions de clôture.",
+      "preuve": "Présentez les fiches de dossier et de tâches, le journal des interactions et la justification de clôture ou de non-clôture.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA210",
+      "diagnostic": "Comment établir qu'une procédure interrompue puis relancée n'a ni dépassé une autorisation ni exécuté deux fois un effet ?",
+      "decouverte": "Décrivez les transitions permises, les conditions d'arrêt et les reprises possibles au lieu d'un déroulé linéaire supposé infaillible.",
+      "approfondissement": "Associez aux transitions les contrôles, escalades et responsables de qualification, et distinguez l'accusé de réception du succès terminal observable.",
+      "application": "Modélisez une procédure fictive de publication réversible de documents pédagogiques avec des situations de refus et de relance.",
+      "preuve": "Remettez un diagramme annoté et cinq essais au moins, dont refus, reprise sans duplication et preuve du succès terminal.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA211",
+      "diagnostic": "Un résultat produit par un agent délégué devient-il automatiquement une décision du propriétaire du dossier ?",
+      "decouverte": "Examinez le découpage de tâches et la préservation des statuts des propositions sans délégation implicite d'autorité.",
+      "approfondissement": "Définissez la suite autorisée pour un résultat, les limites des relais et les conditions d'arrêt et de reprise, puis mesurez leur qualité.",
+      "application": "Simulez une production à plusieurs humains, agents et outils en attribuant à chacun un mandat borné et un responsable de contrôle.",
+      "preuve": "Livrez un graphe de délégations, un registre de tâches et des essais d'arrêt et de reprise préservant les décisions validées.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA301",
+      "diagnostic": "Que faut-il conserver d'un résultat pour qu'une autre équipe puisse réellement apprendre de l'expérience sans copier une conclusion hors contexte ?",
+      "decouverte": "Distinguez observations, interprétations, recommandations et conditions d'utilisation dans la mémoire institutionnelle.",
+      "approfondissement": "Reliez chaque leçon à une preuve et à une révision éventuelle, puis examinez le passage d'un apprentissage individuel à un changement explicite de règle.",
+      "application": "Rédigez le bilan d'une action fictive et demandez à un autre lecteur de reconstruire et d'appliquer ses enseignements.",
+      "preuve": "Remettez le bilan et une matrice de trois leçons indiquant preuve, contexte d'application et révision possible.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA302",
+      "diagnostic": "Un lot de connaissance reçu hors connexion peut-il être utilisé dès lors que son transport s'est terminé ?",
+      "decouverte": "Distinguez l'artefact, son emballage de transport, sa matérialisation locale et les états dont il ne devient pas propriétaire.",
+      "approfondissement": "Examinez la chaîne de confiance, la compatibilité de la version reçue, l'intégrité des dérivés et les conditions d'activation locale ou de retour.",
+      "application": "Simulez la réception d'un lot d'échange avec un dérivé à régénérer et une version locale à préserver.",
+      "preuve": "Livrez le dossier d'échange, les résultats des vérifications et la procédure de réception et de retour, en signalant les hypothèses non vérifiées.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA303",
+      "diagnostic": "Une leçon issue d'un retour d'expérience doit-elle remplacer immédiatement la règle de référence dont elle questionne l'efficacité ?",
+      "decouverte": "Distinguez le récit de l'événement, ses sources, les recommandations et la version normative applicable.",
+      "approfondissement": "Organisez le registre des décisions de révision et les retours, tout en maintenant l'histoire accessible avec une protection proportionnée des personnes.",
+      "application": "Simulez l'évolution d'une règle à la suite d'un bilan qui contient une observation utile et une généralisation encore incertaine.",
+      "preuve": "Présentez les deux versions, le bilan, les statuts des objets, le journal de décision et une stratégie de retour documentée.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA304",
+      "diagnostic": "Un contrôle d'intégrité échoue hors connexion : quelles fonctions peuvent continuer sans permettre une activation douteuse ?",
+      "decouverte": "Délimitez le refus de sécurité et distinguez un résultat reproductible de sa disponibilité immédiate.",
+      "approfondissement": "Construisez une matrice de fonctions et de seuils d'autonomie, puis étudiez le rapprochement des observations locales avec les états partagés à la reprise.",
+      "application": "Testez sur papier l'altération d'un fichier, une coupure de connexion et une dépendance non exportable, puis examinez les possibilités de reprise.",
+      "preuve": "Livrez les résultats de trois scénarios, un bilan d'autonomie et une procédure de retour qui ne promet pas une disponibilité totale.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA305",
+      "diagnostic": "Un mécanisme automatisé qui bloque ou autorise les contributions demeure-t-il contestable lorsque ses critères sont inconnus ?",
+      "decouverte": "Distinguez la reconnaissance de l'identité, la permission effective et la journalisation utile d'une surveillance générale.",
+      "approfondissement": "Analysez les dépendances susceptibles de concentrer du pouvoir, puis examinez les décisions d'autorité, la révocation, la correction et la possibilité de quitter le système.",
+      "application": "Concevez un audit d'une dépendance automatisée fictive en testant autorisations locales, recours et export des informations nécessaires.",
+      "preuve": "Remettez une matrice d'autorité, les résultats des essais et une analyse des effets d'une révocation et d'une sortie.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA306",
+      "diagnostic": "Dans une infrastructure communautaire distribuée, comment décider quels calculs peuvent cesser lorsque les ressources essentielles sont sollicitées ?",
+      "decouverte": "Définissez les ressources disponibles, leurs usages prioritaires et la différence entre charge essentielle et tâche flexible.",
+      "approfondissement": "Étudiez le modèle conceptuel de Kristal Farms sans supposer sa réalisation, puis comparez énergie mobilisée, résultat accepté et délai à respecter.",
+      "application": "Construisez une préfiguration fictive avec marges de fonctionnement, priorités communautaires, contraintes et niveaux de mesure.",
+      "preuve": "Livrez un bilan simplifié, une matrice d'usages, les risques, les consultations et des seuils argumentés de poursuite ou d'arrêt.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA307",
+      "diagnostic": "Faut-il reconstruire une fonction externe ou intégrer son service pour répondre à un besoin sans perdre la maîtrise de son propre état ?",
+      "decouverte": "Définissez le besoin indépendamment du système complet et attribuez un propriétaire à chaque état en jeu.",
+      "approfondissement": "Classez les échanges selon leurs responsabilités, comparez les coûts complets de maintien et anticipez une rupture du service ou sa substitution.",
+      "application": "Étudiez sur papier deux intégrations possibles, l'une par reproduction limitée, l'autre par raccordement externe, sans présumer la compatibilité réelle.",
+      "preuve": "Présentez le choix motivé, les responsabilités et un contrat conceptuel comportant révocation et procédure de sortie.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA308",
+      "diagnostic": "Dans un écosystème, qui doit posséder l'état du travail si plusieurs composants peuvent en afficher une représentation ?",
+      "decouverte": "Attribuez des responsabilités avant de définir les messages et distinguez exécution, présentation et interactions.",
+      "approfondissement": "Modélisez les échanges et les cycles de vie indépendants, les preuves de leurs transitions et les décisions concernant la substitution future des composants.",
+      "application": "Concevez un écosystème fictif d'au moins quatre domaines et simulez une interaction normale puis l'indisponibilité d'une dépendance.",
+      "preuve": "Remettez les vues d'architecture, le modèle d'échanges, les scénarios de défaillance et une décision justifiée sur les dépendances retenues.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA309",
+      "diagnostic": "Quelles preuves permettraient de passer d'un pilote local réussi à une fédération sans imposer partout les mêmes décisions ?",
+      "decouverte": "Partez d'un besoin communautaire testable et distinguez les références découvrables de leurs lieux et de leurs états propres.",
+      "approfondissement": "Définissez des conventions minimales de fédération, la continuité en cas de rupture, la sortie et les preuves comparables de changement d'échelle.",
+      "application": "Élaborez le scénario de coopération de deux groupes fictifs conservant leur autonomie, puis simulez une incompatibilité ou une déconnexion.",
+      "preuve": "Livrez le plan de pilote, la gouvernance, les indicateurs et les seuils de poursuite ou de sortie justifiés.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-KOA399",
+      "diagnostic": "Comment démontrer qu'un mini-écosystème répond à son problème réel sans concentrer l'autorité ni confondre réception d'une demande et résultat ?",
+      "decouverte": "Formulez un problème concret et attribuez explicitement les responsabilités avant de décrire les interactions entre systèmes.",
+      "approfondissement": "Examinez les frontières, les preuves d'effet, les capacités de reprise et de contestation, puis reliez les résultats des essais à la mémoire.",
+      "application": "Construisez un démonstrateur sur papier qui traite une proposition dans plusieurs domaines et éprouvez-le par des essais positifs et négatifs.",
+      "preuve": "Remettez l'architecture, le démonstrateur, sept rapports d'essai, l'analyse de sécurité et de souveraineté, la stratégie de révision et un portefeuille individuel.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-AS201",
+      "diagnostic": "Si le réseau tombe pendant une consultation, quelle fonction doit rester disponible et quelle opération doit s'arrêter faute d'autorisation vérifiable ?",
+      "decouverte": "Repérez le besoin essentiel, puis délimitez ce qu'un fonctionnement dégradé peut réellement garantir.",
+      "approfondissement": "Construisez une matrice des perturbations en distinguant dépendances, règles de reprise et critères comparables d'efficacité.",
+      "application": "Simulez une interruption fictive et mesurez la détection, le service maintenu et les erreurs.",
+      "preuve": "Présentez la matrice renseignée, les observations de l'essai et une décision d'activation ou de retour explicitement justifiée.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-AS202",
+      "diagnostic": "Que démontre réellement la signature d'un document contenant une affirmation erronée ?",
+      "decouverte": "Identifiez le référent, le statut de l'affirmation et les différents rôles de la provenance, de l'intégrité et de la validité.",
+      "approfondissement": "Étudiez les représentations d'un même état logique sans confondre son emballage, ses projections et sa reconnaissance.",
+      "application": "Construisez une fiche d'une proposition révisable reliant une affirmation, une source et une objection éventuelle.",
+      "preuve": "Montrez deux représentations de la même fiche et établissez ce que chaque preuve atteste, sans déduire la vérité de la seule publication.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-AS203",
+      "diagnostic": "Dans quelles opérations deux résultats différents sont-ils acceptables et quand une divergence signale-t-elle un problème de reproductibilité ?",
+      "decouverte": "Distinguez les tâches qui bénéficient de propositions variées et celles qui exigent une transformation définie.",
+      "approfondissement": "Examinez le rôle des entrées figées, des paramètres, de l'outillage, de la validation et de la reconnaissance autorisée.",
+      "application": "Concevez une transformation reproductible d'un petit classement puis comparez-la à une proposition générée.",
+      "preuve": "Remettez la déclaration des conditions de construction, le résultat attendu et les vérifications nécessaires avant une éventuelle exécution.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-AS204",
+      "diagnostic": "Comment un collaborateur pourrait-il savoir que votre demande de rendre un catalogue pratique a réellement été satisfaite ?",
+      "decouverte": "Reformulez un besoin en exigence observable et donnez à chaque sous-travail les contrats pertinents.",
+      "approfondissement": "Reliez les exigences aux réalisations et aux essais, puis examinez comment une modification de version conserve la continuité du projet.",
+      "application": "Rédigez un contrat de consultation d'une fiche, avec résultats, interdictions et scénario d'erreur.",
+      "preuve": "Produisez une table de traçabilité et un essai capable de constater une mutation interdite de la fiche consultée.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-AS205",
+      "diagnostic": "Une décision transmise à un gestionnaire prouve-t-elle que le travail demandé est exécuté ?",
+      "decouverte": "Cartographiez les fonctions nécessaires au collectif et identifiez les propriétaires des états qu'elles manipulent.",
+      "approfondissement": "Suivez les passages entre acquisition, reconnaissance, décision, action et mémoire, en distinguant les responsabilités institutionnelles.",
+      "application": "Simulez une recommandation de réorganisation d'une collection, sa qualification en demande puis le retour d'expérience sur une tâche.",
+      "preuve": "Livrez une carte annotée des frontières avec une trace distincte de la demande, du résultat constaté et de l'apprentissage réutilisable.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-AS206",
+      "diagnostic": "Comment empêcher qu'une demande réémise après une réponse réseau incertaine déclenche deux actions involontaires ?",
+      "decouverte": "Identifiez les rôles et les mandats, puis décomposez une intention collective en travail attribuable.",
+      "approfondissement": "Examinez les échanges, les admissions, les reçus et les chemins de traitement lorsque les informations ou les permissions manquent.",
+      "application": "Simulez une tâche avec identifiant, critères de fin, répétition d'un message et refus d'une action hors mandat.",
+      "preuve": "Remettez un protocole de transmission et les traces distinctes d'admission, de répétition reconnue et de résultat.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-AS251",
+      "diagnostic": "Une demande transmise constitue-t-elle une preuve de sa réception ou de la résolution du besoin administratif ?",
+      "decouverte": "Distinguez les événements du suivi et les responsabilités, sans attribuer un état clinique à une trace administrative.",
+      "approfondissement": "Examinez les ruptures de continuité et les limites des données qui peuvent nourrir l'apprentissage institutionnel.",
+      "application": "Simulez des demandes fictives dont une transmission demeure sans confirmation, sans employer aucun dossier réel.",
+      "preuve": "Présentez un registre minimal, l'état de chaque responsabilité et un indicateur permettant d'étudier la rupture observée sans extrapoler.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "code": "UCKK-AS252",
+      "diagnostic": "Une réforme est-elle utile si elle supprime des réunions mais déplace la préparation vers une autre équipe ?",
+      "decouverte": "Identifiez les produits attendus d'une réunion et distinguez décision, action, clarification et apprentissage.",
+      "approfondissement": "Comparez les charges directes et déplacées en distinguant pertes évitables, fonctions utiles et protections nécessaires.",
+      "application": "Cartographiez deux scénarios de préparation fictive et calculez leur charge collective sans compter deux fois des tâches incluses.",
+      "preuve": "Remettez un tableau avant et après, les critères de qualité préservés et les limites de la réforme proposée.",
+      "lecons_decouverte": [
+        1,
+        2
+      ],
+      "lecons_approfondissement": [
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "chantiers": [
+    {
+      "numero": "01",
+      "titre": "Culture commune UCKK",
+      "intention": "Construire un langage commun pour cartographier les idées, situer les pouvoirs, argumenter et coopérer. Commencer par TC101, puis choisir les problèmes de décision, de récit et d’intégrité qui éclairent votre projet.",
+      "voies": [
+        {
+          "titre": "Tronc commun",
+          "intention": "Explorer les dix cours : cartographie, intelligence collective, utilité réelle, flux, récits, mobilisation, kOA, intégrité, théâtre et assemblée.",
+          "codes": [
+            "UCKK-TC101",
+            "UCKK-TC102",
+            "UCKK-TC103",
+            "UCKK-TC104",
+            "UCKK-TC105",
+            "UCKK-TC106",
+            "UCKK-TC107",
+            "UCKK-TC108",
+            "UCKK-TC109",
+            "UCKK-TC110"
+          ]
+        }
+      ],
+      "preuve": "Relier une carte d’idées, une décision argumentée et une trace de coopération : expliquer où le désaccord subsiste, quelles sources l’éclairent et quelle action reste justifiée."
+    },
+    {
+      "numero": "02",
+      "titre": "Comprendre et transformer la société",
+      "intention": "Partir d’une situation sociale et identifier ses règles, ses institutions, ses ressources et ses possibilités de transformation. L’exploration peut commencer par la cartographie du Grand Jeu, puis croiser les trois autres voies.",
+      "voies": [
+        {
+          "titre": "Grand Jeu social",
+          "intention": "Cartographier les règles explicites et implicites, les rôles et les opportunités ; soumettre les hypothèses à une enquête.",
+          "codes": [
+            "UCKK-GJS101",
+            "UCKK-GJS102",
+            "UCKK-GJS103",
+            "UCKK-GJS104",
+            "UCKK-GJS105",
+            "UCKK-GJS106",
+            "UCKK-GJS107",
+            "UCKK-GJS108"
+          ]
+        },
+        {
+          "titre": "Sciences politiques",
+          "intention": "Comparer légitimité, procédures, pouvoirs et protections ; documenter un changement de règle.",
+          "codes": [
+            "UCKK-SP201",
+            "UCKK-SP202",
+            "UCKK-SP203",
+            "UCKK-SP204",
+            "UCKK-SP205",
+            "UCKK-SP206",
+            "UCKK-SP207",
+            "UCKK-SP251",
+            "UCKK-SP252",
+            "UCKK-SP253",
+            "UCKK-SP254",
+            "UCKK-SP399"
+          ]
+        },
+        {
+          "titre": "Économie",
+          "intention": "Suivre les flux, examiner les contraintes matérielles et mesurer les effets de choix économiques.",
+          "codes": [
+            "UCKK-EC201",
+            "UCKK-EC202",
+            "UCKK-EC203",
+            "UCKK-EC251"
+          ]
+        },
+        {
+          "titre": "Intervention sociale",
+          "intention": "Relier les observations de terrain aux rétroactions institutionnelles, à la mobilité sociale et à l’utilité réelle.",
+          "codes": [
+            "UCKK-IS201",
+            "UCKK-IS202",
+            "UCKK-IS203"
+          ]
+        }
+      ],
+      "preuve": "À partir d’un cas fictif ou anonymisé, produire une carte des acteurs et des flux, une comparaison de deux interventions et un critère de révision explicite. Indiquer les effets et les limites sans prétendre parler au nom des personnes concernées."
+    },
+    {
+      "numero": "03",
+      "titre": "Architecture des systèmes",
+      "intention": "Relier connaissance, délibération, exécution et mémoire. Commencer par les repères kOA, explorer les composants puis leur articulation et leurs mécanismes de résilience ; les cours AS permettent de reprendre les choix sous un angle sociotechnique.",
+      "voies": [
+        {
+          "titre": "Écosystème numérique kOA",
+          "intention": "Découvrir les repères 101 à 105 ; explorer les outils et fonctions 201 à 211, puis la mémoire, l’intégrité et les systèmes distribués 301 à 309. Mettre en relation ces acquis dans le projet 399.",
+          "codes": [
+            "UCKK-KOA101",
+            "UCKK-KOA102",
+            "UCKK-KOA103",
+            "UCKK-KOA104",
+            "UCKK-KOA105",
+            "UCKK-KOA201",
+            "UCKK-KOA202",
+            "UCKK-KOA203",
+            "UCKK-KOA204",
+            "UCKK-KOA205",
+            "UCKK-KOA206",
+            "UCKK-KOA207",
+            "UCKK-KOA208",
+            "UCKK-KOA209",
+            "UCKK-KOA210",
+            "UCKK-KOA211",
+            "UCKK-KOA301",
+            "UCKK-KOA302",
+            "UCKK-KOA303",
+            "UCKK-KOA304",
+            "UCKK-KOA305",
+            "UCKK-KOA306",
+            "UCKK-KOA307",
+            "UCKK-KOA308",
+            "UCKK-KOA309",
+            "UCKK-KOA399"
+          ]
+        },
+        {
+          "titre": "Architecture sociotechnique",
+          "intention": "Approfondir les choix d’architecture, la distinction entre déterminisme et génération, la documentation, la résilience et la mesure de l’utilité réelle.",
+          "codes": [
+            "UCKK-AS201",
+            "UCKK-AS202",
+            "UCKK-AS203",
+            "UCKK-AS204",
+            "UCKK-AS205",
+            "UCKK-AS206",
+            "UCKK-AS251",
+            "UCKK-AS252"
+          ]
+        }
+      ],
+      "preuve": "Dessiner un flux de bout en bout reliant une connaissance à une action et à sa trace ; décrire une erreur plausible, la responsabilité de validation, la provenance et un mécanisme de reprise. Justifier les limites de l’écosystème proposé."
+    }
+  ],
+  "bilan": {
+    "guides_cours": 71,
+    "guides_chantiers": 3,
+    "itineraires_cours": 213,
+    "liens_activites_sources": 1491,
+    "liens_intercours": 71
+  }
+}

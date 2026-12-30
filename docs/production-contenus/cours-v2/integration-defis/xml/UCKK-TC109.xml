@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Fiction et faits</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un spectacle montre un personnage qui invente une procédure absurde. Après la scène, quelle clarification est importante ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC109-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Distinguer les procédés fictifs des règles réelles et des assertions à vérifier.</text>
+      <feedback format="markdown">
+        <text>La fiction éclaire une tension sans attester un fait.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Présenter toutes les scènes comme preuve de la procédure réelle.</text>
+      <feedback format="markdown">
+        <text>Une mise en scène n'établit pas une observation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Considérer que l'étiquette fiction exclut toute responsabilité.</text>
+      <feedback format="markdown">
+        <text>La fiction n’annule pas les responsabilités de ses usages.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Périmètre de diffusion</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un apprenant accepte de jouer devant le groupe, mais aucune captation n'a été convenue. Que faire avant de filmer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC109-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Filmer car la scène est déjà volontaire.</text>
+      <feedback format="markdown">
+        <text>La participation et la captation exigent des choix séparés.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Filmer et présumer l'accord si personne ne s'y oppose.</text>
+      <feedback format="markdown">
+        <text>Le silence n'établit pas une permission explicite.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Présenter le but et les conditions de captation, puis obtenir un accord distinct.</text>
+      <feedback format="markdown">
+        <text>L'autorisation de jouer ne couvre pas automatiquement la vidéo.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Participation alternative</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne ne souhaite pas interpréter un rôle devant un public. Comment lui permettre le même apprentissage ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC109-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Réduire son appréciation pour absence d'interprétation publique.</text>
+      <feedback format="markdown">
+        <text>Une pénalité liée au refus compromet le caractère volontaire.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Lui proposer d'annoter les contradictions du scénario et de justifier ses choix.</text>
+      <feedback format="markdown">
+        <text>Elle peut démontrer la compréhension autrement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Lui demander d'assister seulement sans possibilité de contribuer.</text>
+      <feedback format="markdown">
+        <text>Cette modalité ne lui offre pas nécessairement une preuve équivalente.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Apprentissage et réactions</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le public rit beaucoup lors d'une scène sur les permissions. Comment savoir si le mécanisme est compris ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC109-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Demander une courte reformulation et une comparaison de deux permissions avant et après la scène.</text>
+      <feedback format="markdown">
+        <text>La tâche porte directement sur le mécanisme.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Compter la durée du rire.</text>
+      <feedback format="markdown">
+        <text>La réaction est ambiguë.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Mesurer uniquement le nombre de partages.</text>
+      <feedback format="markdown">
+        <text>La circulation ne mesure pas l'apprentissage.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Transmission proportionnée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une scène appréciée suscite néanmoins une objection pertinente sur la règle représentée. Que conserver ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC109-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>La vidéo seule pour préserver l'ambiance.</text>
+      <feedback format="markdown">
+        <text>Elle ne sépare pas les statuts ni les raisons.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un résumé du succès sans objection.</text>
+      <feedback format="markdown">
+        <text>La suppression de l'objection appauvrit la mémoire.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Le scénario, l'observation, la synthèse et l'objection dans un dossier proportionné.</text>
+      <feedback format="markdown">
+        <text>Ces éléments permettent une révision critique.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

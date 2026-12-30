@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Promesse et preuve</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une équipe a les compétences pour livrer un atelier, mais n'a confirmé ni lieu ni temps disponible. Comment présenter son dossier ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS103-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Annoncer un calendrier ferme en raison de l'expérience technique.</text>
+      <feedback format="markdown">
+        <text>L'absence de moyens confirmés rend ce calendrier hypothétique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Déclarer l'équipe incompétente faute de salle.</text>
+      <feedback format="markdown">
+        <text>Une contrainte logistique ne réfute pas ses compétences.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Distinguer compétences démontrées, moyens conditionnels et confirmations manquantes.</text>
+      <feedback format="markdown">
+        <text>La capacité technique n'est pas la disponibilité effective.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Accord et négociation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux organismes souhaitent travailler ensemble ; l'un doit encore obtenir une autorisation financière. Que noter à la fin de la rencontre ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS103-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une annulation de la coopération faute de confirmation immédiate.</text>
+      <feedback format="markdown">
+        <text>Les points d'accord et les étapes nécessaires peuvent être conservés.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Accords de principe, conditions ouvertes et autorité qui doit confirmer les moyens.</text>
+      <feedback format="markdown">
+        <text>Une discussion et un engagement final ne sont pas interchangeables.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une convention définitive puisque personne n'a exprimé de refus.</text>
+      <feedback format="markdown">
+        <text>L'absence d'opposition n'est pas un consentement formel.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Adaptation fidèle</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un responsable des finances et une formatrice demandent un résumé différent du projet. Quelle adaptation reste rigoureuse ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS103-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Présenter les enjeux prioritaires de chacun en gardant les mêmes hypothèses, pièces et limites.</text>
+      <feedback format="markdown">
+        <text>L'ordre et la précision peuvent varier sans modifier la vérité du dossier.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Présenter des estimations plus optimistes au financeur.</text>
+      <feedback format="markdown">
+        <text>Modifier les hypothèses selon le destinataire compromet la fiabilité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Envoyer uniquement un document très long sans synthèse.</text>
+      <feedback format="markdown">
+        <text>La fidélité du fond n'empêche pas une présentation accessible.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Deux variantes</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un projet envisage un équipement coûteux dont l'utilité reste incertaine. Quelle comparaison évite le choix tout ou rien ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS103-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une seule version étendue pour montrer l'ambition.</text>
+      <feedback format="markdown">
+        <text>Elle laisse trop peu de place à l'épreuve initiale.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un essai présenté comme gratuit malgré le temps de préparation.</text>
+      <feedback format="markdown">
+        <text>Le travail donné et les ressources prêtées ont une valeur à documenter.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Un essai limité et une version étendue conditionnée par le résultat, avec coûts complets.</text>
+      <feedback format="markdown">
+        <text>Cette architecture teste l'incertitude avant l'engagement large.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Soutenance et correction</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un lecteur croit qu'une subvention évoquée dans le dossier est déjà acquise. Quelle réponse améliore la proposition ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS103-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Éviter d'évoquer les ressources dans la prochaine version.</text>
+      <feedback format="markdown">
+        <text>Le dossier perdrait une contrainte déterminante.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Clarifier son statut conditionnel et réviser les passages qui produisent l'ambiguïté.</text>
+      <feedback format="markdown">
+        <text>La soutenance teste la lisibilité autant que les arguments.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Convaincre le lecteur que le financement est probable.</text>
+      <feedback format="markdown">
+        <text>La probabilité ne corrige pas le statut réel.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Institutions et personnes</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux conseils fictifs ne s'accordent pas sur la gestion d'un service partagé. Quelle distinction constitue un bon point de départ ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP204-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Attribuer à toutes les personnes de chaque collectivité la position de son conseil.</text>
+      <feedback format="markdown">
+        <text>L'autorité ne représente pas forcément chaque conviction individuelle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Confondre les responsables et les bénéficiaires parce qu'ils vivent au même endroit.</text>
+      <feedback format="markdown">
+        <text>Leurs rôles, droits et responsabilités peuvent différer.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Séparer les populations affectées, les organisations et les responsables selon leurs mandats.</text>
+      <feedback format="markdown">
+        <text>Le différend institutionnel ne prouve pas une incompatibilité entre personnes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Facteurs d'un différend</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un projet partagé échoue après plusieurs échanges. Une équipe conclut que la méfiance suffit à l'expliquer. Que recommander ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP204-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Examiner aussi mandats, divergence des intérêts, circulation des informations et mécanismes de vérification.</text>
+      <feedback format="markdown">
+        <text>Les facteurs doivent rester des hypothèses examinables.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Adopter cette cause unique car la confiance est importante.</text>
+      <feedback format="markdown">
+        <text>Une explication plausible n'établit pas une causalité exclusive.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Écarter la méfiance de l'étude parce qu'elle n'est pas une règle formelle.</text>
+      <feedback format="markdown">
+        <text>La circulation de la confiance peut influencer une relation institutionnelle.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Engagement compréhensible</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un accord civil fictif énonce « améliorer le service ensemble ». Que devrait-il préciser ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP204-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Un vote de satisfaction après signature comme seul mécanisme de suivi.</text>
+      <feedback format="markdown">
+        <text>Le vote ne suffit pas à vérifier les engagements et leurs limites.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Responsabilités des parties habilitées, engagements observables et conditions de révision.</text>
+      <feedback format="markdown">
+        <text>Cela rend le suivi compréhensible et contestable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une formule générale simplement répétée dans chaque document.</text>
+      <feedback format="markdown">
+        <text>Elle n'établit pas ce que chacun a accepté ni comment vérifier.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mandats civils</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux conseils gèrent chacun un budget et confient à une instance commune l'étude d'une proposition. Qui peut garantir une dépense définitive ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP204-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>L'instance commune du seul fait qu'elle examine la proposition.</text>
+      <feedback format="markdown">
+        <text>L'examen ne lui attribue pas le pouvoir de dépenser.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le service qui diffusera le compte rendu.</text>
+      <feedback format="markdown">
+        <text>La diffusion ne crée pas d'autorité de décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>L'autorité budgétaire reconnue dans son périmètre, selon le mandat applicable.</text>
+      <feedback format="markdown">
+        <text>Étude et autorisation sont des fonctions distinctes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Positions et préoccupations</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe veut réserver des créneaux fixes ; l'autre demande une réservation flexible. Quelle reformulation est diplomatiquement utile ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP204-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Explorer prévisibilité et souplesse comme préoccupations possibles, à confirmer par les groupes.</text>
+      <feedback format="markdown">
+        <text>Les positions sont distinguées de leurs motifs supposés.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Déclarer que le premier groupe est opposé à toute coopération souple.</text>
+      <feedback format="markdown">
+        <text>Une position n'autorise pas cette attribution générale.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Fixer immédiatement un compromis horaire sans examiner les besoins.</text>
+      <feedback format="markdown">
+        <text>Le compromis risque de manquer la fonction visée par chaque position.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

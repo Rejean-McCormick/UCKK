@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Preuve de capacité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux personnes savent réparer le même équipement ; l'une possède un titre prestigieux sans preuve dans ce domaine. Quel critère établir pour une intervention ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS102-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Un résultat de réparation vérifié selon un standard commun.</text>
+      <feedback format="markdown">
+        <text>Le titre et la capacité située sont distincts.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le prestige du titre général.</text>
+      <feedback format="markdown">
+        <text>Il ne confirme pas la compétence recherchée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La première personne à répondre.</text>
+      <feedback format="markdown">
+        <text>La rapidité de réponse ne vérifie pas la capacité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Conversion d'attention</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un classement rend un sujet visible, puis certains organismes décident de le financer. Que documenter ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS102-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre de vues comme preuve de la vérité du sujet.</text>
+      <feedback format="markdown">
+        <text>La visibilité n'établit pas la vérité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le budget final comme seule explication de la diffusion.</text>
+      <feedback format="markdown">
+        <text>La chaîne comprend des mécanismes antérieurs à l'allocation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La chaîne publication, classement, attention, allocation et contrôle de chaque passage.</text>
+      <feedback format="markdown">
+        <text>L'analyse expose les conversions et le pouvoir d'agenda.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Routine et exception</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une règle annonce deux jours de traitement, mais certains cas complexes en demandent cinq. Quelle hypothèse examiner avant d'accuser l'équipe ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS102-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une règle parfaite qui garantit chaque délai.</text>
+      <feedback format="markdown">
+        <text>Le texte ne démontre pas son application.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La définition des cas, les extensions autorisées et les traces de traitement.</text>
+      <feedback format="markdown">
+        <text>La routine observée peut différer de la règle pour plusieurs raisons.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une fraude systématique d'après les trois jours supplémentaires.</text>
+      <feedback format="markdown">
+        <text>L'écart ne suffit pas à attribuer une intention.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Effort transféré</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Uniformiser les pièces administratives fait gagner quatre minutes au classement, mais impose six minutes de conversion aux déposants. Que montre ce cas ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS102-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Un déplacement de charge qui augmente le coût agrégé de deux minutes.</text>
+      <feedback format="markdown">
+        <text>Le gain local ne constitue pas le gain collectif.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une économie certaine de quatre minutes pour le parcours.</text>
+      <feedback format="markdown">
+        <text>Elle omet le travail demandé aux déposants.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un coût supplémentaire de six minutes seulement.</text>
+      <feedback format="markdown">
+        <text>Il faut aussi prendre en compte le gain de classement.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Réputation et accès</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Les projets recommandent systématiquement des personnes déjà connues ; des novices compétents restent invisibles. Quelle contre-rétroaction tester ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS102-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Supprimer toute preuve de compétence pour uniformiser l'accès.</text>
+      <feedback format="markdown">
+        <text>La coopération perdrait des repères de qualité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Maintenir la règle parce que les participants connus ont déjà réussi.</text>
+      <feedback format="markdown">
+        <text>La répétition du mécanisme ne teste pas d'autres capacités.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Offrir une voie de preuve située aux nouveaux participants et comparer la qualité des travaux obtenus.</text>
+      <feedback format="markdown">
+        <text>Elle maintient l'information utile sans rendre la réputation indispensable.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

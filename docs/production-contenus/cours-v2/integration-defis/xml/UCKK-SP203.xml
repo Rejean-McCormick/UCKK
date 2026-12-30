@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Nature du désaccord</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux groupes divergent : l'un estime le coût faible, l'autre juge le projet peu équitable. Quel dossier commun clarifie l'échange ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP203-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Décider que l'estimation technique annule l'objection d'équité.</text>
+      <feedback format="markdown">
+        <text>Faisabilité et choix collectif ne sont pas identiques.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Distinguer l'estimation à vérifier et le critère d'équité à discuter, avec options et incertitudes.</text>
+      <feedback format="markdown">
+        <text>Les deux arguments portent sur des objets différents.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Calculer une moyenne entre coût et équité sans définir d'unité.</text>
+      <feedback format="markdown">
+        <text>Cette opération efface leur sens.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Qualification de l'expertise</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux spécialistes proposent des résultats contradictoires à une assemblée. Quelle démarche enrichit l'intelligence collective ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP203-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Accorder automatiquement la décision au spécialiste ayant le plus haut statut général.</text>
+      <feedback format="markdown">
+        <text>Le prestige ne répond pas aux limites des preuves.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Retirer les deux contributions puisqu'elles sont incompatibles.</text>
+      <feedback format="markdown">
+        <text>Le désaccord peut précisément révéler ce qui doit être clarifié.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Comparer preuves, domaines, hypothèses et limites, avec possibilité de clarification par les participants.</text>
+      <feedback format="markdown">
+        <text>La contradiction expertisée reste examinable.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Objection minoritaire</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une décision est adoptée malgré une objection sérieuse. Comment en rendre compte ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP203-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Conserver la décision, ses motifs et l'objection, avec accord pour attribuer une opinion.</text>
+      <feedback format="markdown">
+        <text>Le suivi reste contestable sans imputer une opinion à tous.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Écrire « consensus » puisque la majorité a décidé.</text>
+      <feedback format="markdown">
+        <text>La majorité n'efface pas un désaccord.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Remplacer le texte adopté par l'objection minoritaire.</text>
+      <feedback format="markdown">
+        <text>Il faut préserver les deux statuts distincts.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Diversité utile</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un local doit être adapté. Quelle répartition maximise l'information disponible sans confondre les rôles ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP203-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Faire voter les personnes avant de rendre les besoins et options intelligibles.</text>
+      <feedback format="markdown">
+        <text>Le nombre de choix ne remplace pas l'information manquante.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Faire documenter contraintes d'équipement, accueil, usages et accès, puis confier l'arbitrage au groupe mandaté.</text>
+      <feedback format="markdown">
+        <text>Les connaissances complémentaires éclairent la décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Réserver toutes les contributions à la personne la plus expérimentée en équipement.</text>
+      <feedback format="markdown">
+        <text>Elle peut ignorer des contraintes d'usage ou d'accès.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Protection du désaccord</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Durant un débat fictif, un participant conteste le caractère réalisable d'une proposition. Un autre affirme que cela démontre sa mauvaise volonté. Comment animer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP203-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Écarter la proposition parce qu'elle provoque une tension.</text>
+      <feedback format="markdown">
+        <text>Le désaccord ne justifie pas à lui seul l'abandon.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Interdire toute critique pour que l'assemblée progresse rapidement.</text>
+      <feedback format="markdown">
+        <text>Cela supprimerait une fonction d'examen essentielle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Ramener l'échange à la faisabilité et aux raisons, dans le cadre des règles de parole.</text>
+      <feedback format="markdown">
+        <text>On préserve la critique sans viser la valeur de la personne.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

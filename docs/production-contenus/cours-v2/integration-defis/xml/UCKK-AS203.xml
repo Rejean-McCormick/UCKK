@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Résultat déterministe</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un classement doit être reproduit par deux installations. Leur résultat varie avec la langue choisie. Quelle correction technique est pertinente ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS203-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Figer uniquement le nombre de lignes de la liste.</text>
+      <feedback format="markdown">
+        <text>Cette mesure ne résout pas l'ordre de classement variable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Utiliser le premier résultat obtenu comme résultat nécessaire.</text>
+      <feedback format="markdown">
+        <text>La priorité chronologique n'établit pas la reproductibilité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Déclarer la convention de classement comme paramètre de la transformation.</text>
+      <feedback format="markdown">
+        <text>Une dépendance auparavant implicite devient identifiable et reproductible.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Place de la génération</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe prépare des noms alternatifs pour des catégories et doit ensuite fixer une version officielle. Où l'IA est-elle la plus utile ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS203-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Produire plusieurs propositions à examiner, puis retenir une version par validation distincte.</text>
+      <feedback format="markdown">
+        <text>La variété aide l'exploration sans devenir une décision officielle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Demander à l'IA de déterminer automatiquement l'intitulé officiel.</text>
+      <feedback format="markdown">
+        <text>Une proposition générée n'est pas une adoption autorisée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Exiger que chaque proposition exploratoire soit identique lors de chaque génération.</text>
+      <feedback format="markdown">
+        <text>L'exploration peut bénéficier de la variété.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Contexte d'outillage</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une transformation relit un document dont l'adresse est stable mais dont le contenu peut changer. Comment garantir une dérivation vérifiable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS203-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Enregistrer le résultat sans les entrées.</text>
+      <feedback format="markdown">
+        <text>Cela permet de relire le résultat, pas de refaire la dérivation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Identifier la version exacte du contenu, les paramètres, la transformation et son outillage.</text>
+      <feedback format="markdown">
+        <text>Ces éléments expliquent les résultats et les conditions de reproduction.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Enregistrer seulement l'adresse et l'heure de la demande.</text>
+      <feedback format="markdown">
+        <text>L'adresse peut renvoyer à un document modifié.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Construction ou reconnaissance</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une compilation reproductible crée un dossier conforme à son contrat. Peut-il être publié sous une autorité institutionnelle sans autre démarche ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS203-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Oui, car un calcul déterministe ne demande aucune reconnaissance.</text>
+      <feedback format="markdown">
+        <text>La reproductibilité ne transfère pas le mandat.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Oui, si le dossier a été produit plus vite que la version précédente.</text>
+      <feedback format="markdown">
+        <text>La durée de production n'établit pas l'autorité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Non, sa construction attestée et sa validation ne remplacent pas la reconnaissance autorisée.</text>
+      <feedback format="markdown">
+        <text>Le statut d'adoption relève d'une étape distincte.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Passage à l'action</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une IA propose une correction qui modifie une ressource gérée par une équipe. Les droits et les règles d'admission ne sont pas connus. Quel état retenir ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS203-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Information insuffisante : demander la qualification et l'autorisation avant exécution.</text>
+      <feedback format="markdown">
+        <text>Une suggestion ne suffit pas à déclencher un effet réel.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Opération automatique parce que la modification est simple.</text>
+      <feedback format="markdown">
+        <text>La simplicité ne rend pas l'action autorisée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Décision humaine déjà acquise parce que la proposition provient d'une demande humaine.</text>
+      <feedback format="markdown">
+        <text>Une demande de proposition ne valide pas l'exécution.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

@@ -529,7 +529,7 @@ class core_renderer extends \theme_boost\output\core_renderer {
             return true;
         }
 
-        if ($pagelayout !== 'local_uckk_public' || empty($this->page->url)) {
+        if ($pagelayout !== 'local_uckk_public' || !$this->page->has_set_url()) {
             return false;
         }
 
@@ -545,28 +545,10 @@ class core_renderer extends \theme_boost\output\core_renderer {
      * @return array<string, mixed>
      */
     protected function get_login_background_config(string $context = 'login'): array {
-        $loginfallback = $this->get_theme_setting_file_url('loginbackground');
-        $frontpagefallback = $this->get_theme_setting_file_url('frontpagebackground');
-
-        $day = $this->get_theme_setting_file_url('loginbackgroundday');
-        $between = $this->get_theme_setting_file_url('loginbackgroundbetween');
-        $night = $this->get_theme_setting_file_url('loginbackgroundnight');
-
-        $fallback = $context === 'home'
-            ? ($frontpagefallback !== '' ? $frontpagefallback : $loginfallback)
-            : $loginfallback;
-
-        if ($day === '') {
-            $day = $fallback;
-        }
-
-        if ($between === '') {
-            $between = $fallback;
-        }
-
-        if ($night === '') {
-            $night = $fallback;
-        }
+        $frontpagefallback = $context === 'home'
+            ? $this->get_theme_setting_file_url('frontpagebackground')
+            : '';
+        $backgrounds = \theme_uckk_get_login_background_urls($frontpagefallback);
 
         return [
             'context' => $context,
@@ -574,11 +556,11 @@ class core_renderer extends \theme_boost\output\core_renderer {
                 ? '.local-uckk-public-page--home .local-uckk-public-hero'
                 : '.login-layout-left',
             'images' => [
-                'day' => $day,
-                'between' => $between,
-                'night' => $night,
+                'day' => $backgrounds['day'],
+                'between' => $backgrounds['between'],
+                'night' => $backgrounds['night'],
             ],
-            'fallback' => $fallback,
+            'fallback' => $backgrounds['fallback'],
             'refreshminutes' => 5,
             'solar' => [
                 'usegeolocation' => true,

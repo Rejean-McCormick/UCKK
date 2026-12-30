@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Portée d’une source</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un tableau archivé indique cinquante inscriptions. Une fiche le cite pour prouver cinquante réussites. Que corriger ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA204-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Ajouter le nom de l’auteur sans modifier l’affirmation.</text>
+      <feedback format="markdown">
+        <text>Identifier l’auteur ne comble pas l’écart entre mesures.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conserver la conclusion puisque le tableau est archivé.</text>
+      <feedback format="markdown">
+        <text>L’archivage ne démontre pas le contenu de chaque conclusion.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Limiter la citation aux inscriptions et rechercher une mesure des réussites.</text>
+      <feedback format="markdown">
+        <text>Une source peut soutenir une proposition précise sans en soutenir une autre.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Deux provenances</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un indicateur publié a été recalculé à partir de données sources. Quel dossier rend le résultat examinable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA204-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le document source sans trace de la méthode.</text>
+      <feedback format="markdown">
+        <text>Le soutien de la source ne suffit pas à reproduire la construction.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le nom de l’outil de calcul et son écran final.</text>
+      <feedback format="markdown">
+        <text>Cela ne montre pas les supports ni les choix de transformation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Le soutien de la mesure et les versions des entrées, de la méthode et de ses transformations.</text>
+      <feedback format="markdown">
+        <text>Provenance épistémique et provenance de construction répondent à des questions complémentaires.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Correction versionnée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une mesure erronée a déjà servi à une décision. Quelle trace conserver lors de sa correction ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA204-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Remplacer la mesure partout et effacer l’ancienne.</text>
+      <feedback format="markdown">
+        <text>Une telle suppression gêne l’examen des usages précédents.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Les versions initiale et corrigée, la raison, la date et le responsable.</text>
+      <feedback format="markdown">
+        <text>Il devient possible de comprendre les décisions passées et la révision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conserver uniquement les deux valeurs sans explication.</text>
+      <feedback format="markdown">
+        <text>Les valeurs seules ne documentent pas le motif ni la responsabilité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Preuve proportionnée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une phrase citée affirme « les visites ont augmenté ». Le chiffre attribué au passage est absent. Comment compléter la fiche ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA204-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Retenir le chiffre sous prétexte que la tendance est confirmée.</text>
+      <feedback format="markdown">
+        <text>L’ampleur de la hausse reste à établir.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Joindre le document entier pour compenser l’absence du chiffre.</text>
+      <feedback format="markdown">
+        <text>La longueur du document n’ajoute pas la preuve manquante.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Conserver la citation dans ses limites et identifier une mesure précise pour établir le chiffre.</text>
+      <feedback format="markdown">
+        <text>Une preuve doit soutenir la formulation exacte de la proposition.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Calcul traçable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux relevés décrivent des visites et un troisième des personnes distinctes. Le groupe veut les additionner. Quel contrôle précède le calcul ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA204-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Additionner les nombres parce qu’ils concernent le même lieu.</text>
+      <feedback format="markdown">
+        <text>Le lieu commun ne rend pas les propriétés compatibles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier la compatibilité de l’objet, des unités et du périmètre, puis documenter la méthode.</text>
+      <feedback format="markdown">
+        <text>Des grandeurs différentes ne peuvent pas être additionnées sans transformation justifiée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Retenir le nombre moyen sans préciser le dénominateur.</text>
+      <feedback format="markdown">
+        <text>Le calcul serait impossible à interpréter et reproduire correctement.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

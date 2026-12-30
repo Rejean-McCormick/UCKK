@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Volume et résultat</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un centre fictif annonce 60 réunions, mais les usagers ignorent toujours où en sont leurs demandes. Quel élément manque à ce bilan ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS203-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>L'estimation du temps maximal passé dans une réunion.</text>
+      <feedback format="markdown">
+        <text>Elle ne renseigne pas directement sur la satisfaction du besoin.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Un résultat défini avec les personnes concernées et observé au regard de leur besoin.</text>
+      <feedback format="markdown">
+        <text>Le volume d'activité ne définit pas la qualité de réponse.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre de comptes rendus supplémentaires produits par les réunions.</text>
+      <feedback format="markdown">
+        <text>Un document de plus ne suffit pas à établir son effet.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Protection coûteuse</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une vérification de consentement allonge un service. Une équipe propose de la supprimer pour gagner du temps. Que faire d'abord ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS203-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Supprimer la vérification car chaque minute économisée est productive.</text>
+      <feedback format="markdown">
+        <text>L'indicateur de temps ignore le préjudice potentiel.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Refuser toute modification de la vérification sans examiner son organisation.</text>
+      <feedback format="markdown">
+        <text>Une protection nécessaire peut être mise en œuvre de façon moins coûteuse.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Identifier le risque couvert et comparer une méthode équivalente qui préserve le consentement.</text>
+      <feedback format="markdown">
+        <text>Le temps protecteur est distinct d'une perte évitable.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Audit participatif</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un suivi veut accélérer la réponse des dossiers. Quelle méthode évite d'encourager des clôtures précipitées ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS203-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Associer travailleurs et usagers au diagnostic du processus et mesurer qualité et obstacles avec des garde-fous.</text>
+      <feedback format="markdown">
+        <text>L'amélioration tient compte des contraintes et du résultat.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Classer individuellement les travailleurs par dossiers fermés.</text>
+      <feedback format="markdown">
+        <text>Ce classement peut encourager un résultat de façade.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Publier les situations détaillées pour motiver chacun.</text>
+      <feedback format="markdown">
+        <text>L'exposition des personnes n'est pas un garde-fou approprié.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Flux et responsabilités</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un service compte assez de travailleurs, mais des demandes restent entre deux étapes sans rôle assigné. Où chercher l'amélioration ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS203-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Ajouter une durée moyenne de traitement sans distinguer attente et action.</text>
+      <feedback format="markdown">
+        <text>Une moyenne masque le mécanisme de rupture.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Cartographier l'attente, les informations nécessaires et le transfert explicite de responsabilité.</text>
+      <feedback format="markdown">
+        <text>Le blocage peut provenir de l'attribution et non du volume de travail.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Ajouter une réunion à chaque demande sans identifier les fonctions manquantes.</text>
+      <feedback format="markdown">
+        <text>La coordination supplémentaire n'assure pas l'attribution.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mesure équilibrée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un projet mesure les dossiers clos. Quels compléments rendent l'indicateur d'utilité plus crédible ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-IS203-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Dossiers clos par heure et rang des travailleurs uniquement.</text>
+      <feedback format="markdown">
+        <text>Ce tableau peut favoriser la rapidité au détriment de la qualité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Nombre de réunions et nombre de notes de suivi uniquement.</text>
+      <feedback format="markdown">
+        <text>Ces éléments restent des activités.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Résultats utilisables, charge totale, erreurs et possibilité de contestation ou consentement.</text>
+      <feedback format="markdown">
+        <text>Le tableau combine activité, résultat et protections.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

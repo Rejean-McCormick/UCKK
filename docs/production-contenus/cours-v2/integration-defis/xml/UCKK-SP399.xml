@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Diagnostic avant réforme</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un projet veut réorganiser l'attribution de places dans un centre. Quel premier relevé produit un diagnostic politique exploitable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP399-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une nouvelle règle rédigée avant d'examiner le parcours existant.</text>
+      <feedback format="markdown">
+        <text>La réforme n'est pas reliée à un mécanisme documenté.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Acteurs qui peuvent inscrire, instruire, décider, exécuter et contester, ainsi que les conséquences et ressources.</text>
+      <feedback format="markdown">
+        <text>La carte saisit à la fois les mandats et les dépendances.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une liste des personnes favorables à la réforme uniquement.</text>
+      <feedback format="markdown">
+        <text>Le soutien ne décrit pas l'institution ni ses contraintes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Hypothèse de réforme</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un délai obligatoire est soupçonné d'empêcher certaines inscriptions. Quelle hypothèse est testable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP399-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>« Cette règle est mauvaise, il faut la supprimer. »</text>
+      <feedback format="markdown">
+        <text>Cela formule une opinion sans mécanisme ni critère de vérification.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>« Toute suppression de délai augmente la légitimité. »</text>
+      <feedback format="markdown">
+        <text>L'affirmation générale ignore les motifs et effets possibles du délai.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Si la condition change dans un périmètre défini, telle transition du parcours peut devenir accessible, à vérifier avec des garde-fous.</text>
+      <feedback format="markdown">
+        <text>L'hypothèse relie règle, comportement et effet possible.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Délibération sur la réforme</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne affectée ne peut assister à la présentation publique de la proposition. Quelle disposition améliore l'épreuve de sa légitimité ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP399-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Une voie accessible de réponse aux hypothèses, options et effets, avec traitement documenté de l'objection.</text>
+      <feedback format="markdown">
+        <text>La participation ne dépend pas d'une unique modalité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Lui permettre seulement de consulter le résultat après adoption.</text>
+      <feedback format="markdown">
+        <text>Le désaccord potentiel ne peut alors éclairer l'examen préalable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Présumer l'accord puisqu'aucune objection orale n'a été formulée.</text>
+      <feedback format="markdown">
+        <text>L'absence à la séance ne vaut pas consentement.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Cohérence du dossier</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le dossier de passage contient des fiches sur les acteurs et les règles, puis une réforme sans lien avec ces observations. Qu'est-ce qui manque ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP399-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une conclusion plus affirmative qui évite les limites.</text>
+      <feedback format="markdown">
+        <text>La certitude affichée n'établit pas le raisonnement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une chaîne explicite reliant mécanismes de pouvoir, diagnostic, modification proposée et preuve recherchée.</text>
+      <feedback format="markdown">
+        <text>Les fiches doivent soutenir une même démonstration.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Davantage de fiches sans changement de leurs liens.</text>
+      <feedback format="markdown">
+        <text>L'accumulation ne constitue pas la cohérence argumentative.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Expérience révisable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une réforme de procédure atteint son résultat attendu, mais les personnes rencontrent de nouveaux obstacles. Comment décider de sa suite ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP399-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Généraliser automatiquement parce que l'indicateur principal s'est amélioré.</text>
+      <feedback format="markdown">
+        <text>Cela ignore les nouveaux coûts et les conditions de transfert.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Annuler définitivement toute réforme au premier obstacle signalé.</text>
+      <feedback format="markdown">
+        <text>L'obstacle mérite un examen et peut appeler une adaptation proportionnée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Comparer bénéfices, obstacles, garde-fous et critères de révision dans le périmètre autorisé.</text>
+      <feedback format="markdown">
+        <text>Le résultat doit être rapporté aux protections et effets distribués.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

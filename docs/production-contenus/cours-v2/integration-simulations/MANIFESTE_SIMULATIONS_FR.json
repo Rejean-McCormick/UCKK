@@ -1,0 +1,35 @@
+{
+  "schema": "uckk.manifeste.simulations.fr.v1",
+  "date": "2026-12-29",
+  "langue": "fr",
+  "simulations": 3,
+  "pages": 12,
+  "devoirs": 4,
+  "fichiers": [
+    {
+      "fichier": "INTEGRER_SIMULATIONS_FR.ps1",
+      "sha256": "f183fdcc18124f189f7253bf7830f33153394af8202b506d6ac783593b4c416d",
+      "octets": 15591
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "sha256": "814f046450b134c0710261069e79b975d9ff3e3dfe4a5206b5a4f2483cfa8b50",
+      "octets": 2550
+    },
+    {
+      "fichier": "SIMULATIONS_FR.json",
+      "sha256": "2db363f62f97e0ab3b314b0a380ec0ab0f65f895f838cb6a3679fbe3f3085ddc",
+      "octets": 48764
+    },
+    {
+      "fichier": "integrer_simulations_fr.php",
+      "sha256": "b17e258f53625a0749729add812dffc446cceb1826a950281f2d1ec2750b43e0",
+      "octets": 18429
+    },
+    {
+      "fichier": "modules_simulations.php",
+      "sha256": "28e41e3a65628e492386a4f49bc0017a1003225309a10793286a789a5e8c0128",
+      "octets": 9387
+    }
+  ]
+}

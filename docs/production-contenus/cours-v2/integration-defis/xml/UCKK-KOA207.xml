@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Compétence située</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne produit plusieurs comptes rendus précis de séances. Quelle capacité peut raisonnablement être retenue après vérification de ces preuves ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA207-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une autorité sur tous les sujets traités dans les séances.</text>
+      <feedback format="markdown">
+        <text>Restituer des sujets ne démontre pas une maîtrise de tous ces domaines.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une capacité de synthèse dans le contexte examiné.</text>
+      <feedback format="markdown">
+        <text>Les preuves montrent une capacité située, non une expertise générale.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un accès privilégié à toute activité de la communauté.</text>
+      <feedback format="markdown">
+        <text>Le signal de compétence ne constitue pas une permission générale.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Expertise sans souveraineté</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un comité souhaite donner un poids consultatif à l’expérience technique. À quelle condition la lecture reste-t-elle examinable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA207-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Employer un indice universel de crédibilité quelle que soit la question.</text>
+      <feedback format="markdown">
+        <text>Une réputation globale se substituerait à une justification située.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Attribuer la décision finale à l’intervenant ayant le poids maximal.</text>
+      <feedback format="markdown">
+        <text>Une pondération consultative ne finalise pas une décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Documenter la pertinence, l’origine, la date et la contestabilité de chaque poids.</text>
+      <feedback format="markdown">
+        <text>Une expertise située peut éclairer une question sans instituer une autorité politique.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Résultat de simulation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un profil EkoH local a été vérifié dans un espace de simulation. Quelle conclusion respecte le périmètre étudié ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA207-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Les contrôles locaux documentent une instance simulée ; une certification publique exige un processus distinct.</text>
+      <feedback format="markdown">
+        <text>Le lot local ne constitue ni un CV public ni un droit d’accès.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le fonctionnement du mode v11 est établi par le test du profil v9.</text>
+      <feedback format="markdown">
+        <text>Le document délimite précisément les modes et la portée examinés.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Les participants ont automatiquement acquis une reconnaissance publique de leurs compétences.</text>
+      <feedback format="markdown">
+        <text>Cette reconnaissance ne découle pas d’un résultat de test.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Preuve de compétence</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un participant sans historique connu vérifie la cohérence de quinze notices fictives. Quelle fiche soutient une comparaison équitable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA207-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Lui attribuer une note globale de compétence documentaire.</text>
+      <feedback format="markdown">
+        <text>Une tâche unique ne démontre pas une maîtrise universelle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Ignorer l’exercice faute de contributions antérieures.</text>
+      <feedback format="markdown">
+        <text>Cela écarterait une preuve nouvelle potentiellement pertinente.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Décrire tâche, contexte, méthode, observations, accord de diffusion et limites du résultat.</text>
+      <feedback format="markdown">
+        <text>Une démonstration située peut être évaluée même sans réputation préalable.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Comparer des capacités</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une équipe cherche une personne pour animer un atelier dans une langue donnée. Comment examiner les profils ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA207-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Choisir la personne ayant le plus de contributions tous domaines confondus.</text>
+      <feedback format="markdown">
+        <text>Le nombre de contributions ne démontre pas l’adéquation au besoin.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Calculer une note unique de valeur personnelle en moyennant tous les domaines.</text>
+      <feedback format="markdown">
+        <text>Cette agrégation efface les différences de contexte et de disponibilité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Comparer les preuves pertinentes pour l’animation, la langue, la disponibilité et les restrictions.</text>
+      <feedback format="markdown">
+        <text>Plusieurs dimensions doivent être appréciées au regard d’une tâche précise.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

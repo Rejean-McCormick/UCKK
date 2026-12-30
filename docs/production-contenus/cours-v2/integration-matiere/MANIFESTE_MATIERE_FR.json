@@ -1,0 +1,45 @@
+{
+  "lot": "UCKK — Matière francophone V2, 71 cours",
+  "date": "2026-12-29",
+  "cours": 71,
+  "pages": 1136,
+  "pages_reserve_pedagogique": 71,
+  "mode": "Intégration native additive sans publication",
+  "fichiers": [
+    {
+      "fichier": "AUDIT_MATIERE_FR.md",
+      "sha256": "815a6e758a0f85b0e568b3c430a5a3aa068da1f79db19354c0b92f9293ccfcf9",
+      "octets": 5903
+    },
+    {
+      "fichier": "INTEGRER_MATIERE_FR.ps1",
+      "sha256": "a7d8f73c727e1d5a9db6ced5f31f069cdb31011910c21b661ef732e7c719ec53",
+      "octets": 14765
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "sha256": "beeeca9a48704e557b97cbfd6d63003dfe41629ea84d685b72fb2fd261a85e1e",
+      "octets": 3124
+    },
+    {
+      "fichier": "MATIERE_COURS_FR.json",
+      "sha256": "edff1c9defc445e4848218abd22cb9c10ec0af216a1087830f7e965b95ced799",
+      "octets": 2941531
+    },
+    {
+      "fichier": "RECU_RACCORDEMENT.json",
+      "sha256": "069311455d5e1f16146e2340e2e06a92c129e18c9ae861962c22990471f1b4cd",
+      "octets": 20801
+    },
+    {
+      "fichier": "integrer_matiere_fr.php",
+      "sha256": "c4d2cef7b9f13d5653b43b78cc10cfb624079ebc409145bbdaac56c5807a32ab",
+      "octets": 20361
+    },
+    {
+      "fichier": "pages_matiere.php",
+      "sha256": "4216637b605a85461949a7cba52313f04a20247ed2b59a1f10d947d9ff049e0a",
+      "octets": 20099
+    }
+  ]
+}

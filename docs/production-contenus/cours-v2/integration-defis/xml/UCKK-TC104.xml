@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Flux et stock</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une coopérative ouvre la période avec 500 unités, reçoit 900 et verse 650, sans autre mouvement. Quel est son stock de fin ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC104-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>250 unités.</text>
+      <feedback format="markdown">
+        <text>C'est le solde des flux de la période, pas le stock final.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>900 unités.</text>
+      <feedback format="markdown">
+        <text>Cela correspond uniquement aux entrées.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>750 unités.</text>
+      <feedback format="markdown">
+        <text>500 + 900 - 650 donne 750 unités.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Crédibilité et décision</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un dossier de compétence devient crédible après vérification. L'équipe qui l'a vérifié obtient-elle automatiquement le droit d'attribuer les tâches ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC104-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Oui, tant que le dossier respecte les critères de preuve.</text>
+      <feedback format="markdown">
+        <text>Le respect d'un critère ne confère pas de compétence institutionnelle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Non, il faut identifier la règle d'affectation et le mandat de décision.</text>
+      <feedback format="markdown">
+        <text>La validation d'une information et le pouvoir d'allocation sont distincts.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Oui, puisque le contrôle du dossier implique l'autorisation d'agir.</text>
+      <feedback format="markdown">
+        <text>La chaîne de conversion comprend plusieurs passages et responsabilités.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Passage critique</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un service accepte les demandes par téléphone ou formulaire, mais chaque demande requiert un visa unique. Où se trouve la dépendance de décision ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC104-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Au passage de visa, qui conditionne le traitement malgré les canaux alternatifs.</text>
+      <feedback format="markdown">
+        <text>Le visa constitue le passage obligatoire pour la fonction principale.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Dans le formulaire, puisqu'il matérialise l'entrée.</text>
+      <feedback format="markdown">
+        <text>Un autre canal existe, il ne conditionne pas seul le traitement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Dans la pluralité des canaux, qui rend l'accès impossible.</text>
+      <feedback format="markdown">
+        <text>La pluralité n'est pas en elle-même une dépendance.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Capture ou service</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un intermédiaire retient 20 % des recettes et assure la maintenance. Quel examen évite de conclure par le seul pourcentage ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC104-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Déduire que toute retenue constitue une captation abusive.</text>
+      <feedback format="markdown">
+        <text>Le montant seul ne prouve pas un abus.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conclure qu'il n'existe aucun pouvoir puisque la maintenance est fournie.</text>
+      <feedback format="markdown">
+        <text>Une fonction utile n'exclut pas un pouvoir d'allocation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Étudier les coûts, risques, service fourni, décisions d'usage et possibilités de substitution.</text>
+      <feedback format="markdown">
+        <text>La rétention peut financer un service ou renforcer une dépendance ; il faut mesurer.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Audit borné</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Du matériel reste dans un entrepôt alors que des bénéficiaires le demandent. Quel plan d'enquête est proportionné ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC104-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Étudier tous les flux économiques de la région avant de décrire ce passage.</text>
+      <feedback format="markdown">
+        <text>Le périmètre beaucoup plus large retarde la vérification pertinente.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Suivre cette chaîne, vérifier les autorisations et capacités, et comparer plusieurs explications.</text>
+      <feedback format="markdown">
+        <text>La question et les éléments manquants définissent le périmètre de l'audit.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Attribuer le blocage à une préférence du responsable.</text>
+      <feedback format="markdown">
+        <text>L'intention avancée reste une hypothèse.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

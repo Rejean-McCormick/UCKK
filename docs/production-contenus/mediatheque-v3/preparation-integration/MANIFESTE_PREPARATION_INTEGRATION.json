@@ -1,0 +1,63 @@
+{
+  "schema": "uckk.preparation-editoriale-integration-mediatheque-v3.1",
+  "date": "2026-12-29",
+  "destination": "docs/production-contenus/mediatheque-v3/preparation-integration",
+  "statut": "Qualification éditoriale et diagnostic local ; pas de manifeste actif ni import",
+  "bilan": {
+    "references_historiques": 129,
+    "fiches_rc": 102,
+    "candidats": 231,
+    "cours": 71,
+    "liens_cours_rc": 347,
+    "ancrages": 418,
+    "medias_existants_constates_localement": 64,
+    "fonds_uckk_local_constate": 1
+  },
+  "manifeste_mediatheque_v3_sha256": "21d93749ed8d95c99ac6d5b1f72a38b5977abb79acb8de0c3afb67327bc1d79c",
+  "manifeste_rapprochement_sha256": "4729c4034e2355edd93f0f1d6cf06e460c67c9b3890bb87d6eb4699b6fe3c747",
+  "modifie_moodle": false,
+  "modifie_ops_console": false,
+  "manifeste_actif_modifie": false,
+  "fichiers": [
+    {
+      "fichier": "CATALOGUE_HISTORIQUE.md",
+      "octets": 5599,
+      "sha256": "03b847bd7fde7f7d18e05bf29f4ebe67980d806033aeb22d9c2f44b8bc4e7674"
+    },
+    {
+      "fichier": "CONTRATS_NATIFS.md",
+      "octets": 25581,
+      "sha256": "589789b36422c6852445f7edea86872745221811be864745660480350e70857f"
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "octets": 6561,
+      "sha256": "d4ad029d574eb094f0d15d67de8618cff765054bfef2c1bf140bc1ab06f46131"
+    },
+    {
+      "fichier": "PREPARATION_FICHES_RC.md",
+      "octets": 9668,
+      "sha256": "4e55944bc70e2ebfa0f1d8adb699e31ff9f436de58f87d015f14ef95f0b8cd4c"
+    },
+    {
+      "fichier": "QUALIFIER_MEDIAS_EXISTANTS.ps1",
+      "octets": 4383,
+      "sha256": "256e064dfb82ec32b2aeed73b9ea7af246d57d69ae1da4fff52a51ca329dc3c4"
+    },
+    {
+      "fichier": "inventaire_externe_candidat.json",
+      "octets": 444787,
+      "sha256": "22a2e984f7afbcddbf55c501bc4a5bb911ef5fb3bfa6f8c8d243e8a87708b834"
+    },
+    {
+      "fichier": "qualifier_medias_existants.php",
+      "octets": 13860,
+      "sha256": "1a2b23b35ac8566fb2a7461b7054960e1e7a2cfee4e2b4dd4863d5f30a081ece"
+    },
+    {
+      "fichier": "staging_fiches_rc.json",
+      "octets": 393769,
+      "sha256": "047db85128c2d3c237d2739dcd7bce49a4b327f21e190e8ce05e04074b2b7dcd"
+    }
+  ]
+}

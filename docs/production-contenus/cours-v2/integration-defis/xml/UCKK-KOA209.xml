@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Intention opérationnelle</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une instance civique choisit de préparer une exposition. Dans la carte Orgo, quel objet de travail créer conceptuellement ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA209-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Un dossier marqué achevé parce que l’exposition a été approuvée.</text>
+      <feedback format="markdown">
+        <text>Une approbation n’établit pas la réalisation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Un dossier lié à la décision, avec responsabilités, conditions et critères de succès.</text>
+      <feedback format="markdown">
+        <text>Le domaine opérationnel organise le travail sans réécrire la décision civique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une seconde version souveraine de la décision civique.</text>
+      <feedback format="markdown">
+        <text>Orgo ne prend pas propriété de l’état civique.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Relance d’une requête</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le même message de création de dossier est envoyé de nouveau après perte de sa réponse. Quel résultat rechercher ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA209-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Reconnaître l’intention identique et éviter de créer une seconde conséquence durable.</text>
+      <feedback format="markdown">
+        <text>L’idempotence prévient une duplication d’effet lors d’une reprise.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Créer un dossier additionnel pour assurer que les deux messages soient traités.</text>
+      <feedback format="markdown">
+        <text>Cela dupliquerait le travail logique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Ignorer la demande comme une erreur sans réconcilier le premier résultat.</text>
+      <feedback format="markdown">
+        <text>La reprise doit permettre de retrouver ou déterminer le résultat pertinent.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Critère de clôture</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne a réalisé la tâche de préparer un livrable. Le propriétaire n’a pas pu vérifier le résultat. Quelle suite convient ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA209-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Marquer le travail comme définitivement échoué faute de validation immédiate.</text>
+      <feedback format="markdown">
+        <text>Une preuve en attente ne constitue pas nécessairement un échec terminal.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Garder la validation finale en attente de la preuve et examiner les incidents restants.</text>
+      <feedback format="markdown">
+        <text>La déclaration de l’exécutant ne remplace pas le constat contrôlé.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Marquer l’opération comme réussie sur la foi de l’exécutant.</text>
+      <feedback format="markdown">
+        <text>La clôture doit satisfaire les critères du propriétaire.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Modèle et dossier</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux dossiers suivent la même version de procédure. L’un reçoit sa preuve et l’autre reste bloqué. Comment les représenter ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA209-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Transformer chaque événement en une nouvelle version de procédure.</text>
+      <feedback format="markdown">
+        <text>Une occurrence et une règle de transition ne sont pas le même objet.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Fusionner les deux états parce que la procédure est identique.</text>
+      <feedback format="markdown">
+        <text>Les événements propres aux instances sont différents.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Comme deux occurrences distinctes d’un modèle commun, chacune avec son état.</text>
+      <feedback format="markdown">
+        <text>L’identité du modèle ne fusionne pas l’avancement des instances.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Échange entre propriétaires</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une référence à une décision civique figure dans un dossier Orgo. Quels droits accorde-t-elle ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA209-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Elle autorise Konnaxion à réécrire le dossier opérationnel.</text>
+      <feedback format="markdown">
+        <text>La référence n’enlève pas à Orgo sa responsabilité du travail.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Elle autorise Orgo à modifier l’état civique source.</text>
+      <feedback format="markdown">
+        <text>Le droit de référencer n’est pas un droit de mutation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Elle permet la corrélation sans attribuer de droit d’écriture directe dans l’autre domaine.</text>
+      <feedback format="markdown">
+        <text>Les propriétaires conservent leurs responsabilités et les échanges passent par des contrats.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

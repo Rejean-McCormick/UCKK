@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Réforme circonscrite</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une procédure exige plusieurs formulaires redondants, dont un contient une vérification utile. Quelle réforme tester ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS108-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Supprimer les doublons en conservant la vérification nécessaire et comparer les effets.</text>
+      <feedback format="markdown">
+        <text>La proposition définit précisément ce qui change et ce qui subsiste.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Supprimer tous les formulaires immédiatement.</text>
+      <feedback format="markdown">
+        <text>Une condition de protection pourrait disparaître sans examen.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Renommer tous les formulaires sans changer leurs passages.</text>
+      <feedback format="markdown">
+        <text>Le changement formel ne réduit pas la redondance.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Recours réellement possible</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une règle prévoit une contestation, mais l'usager doit payer plus que la prestation pour y accéder. Quel contre-pouvoir examiner ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS108-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Un second recours aux conditions identiques.</text>
+      <feedback format="markdown">
+        <text>La multiplication des voies ne résout pas l'obstacle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une mention plus visible du même coût.</text>
+      <feedback format="markdown">
+        <text>La transparence du tarif ne réduit pas l'empêchement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Un recours accessible, documenté et doté d'une instance de réponse.</text>
+      <feedback format="markdown">
+        <text>La faculté affichée peut être impraticable en raison du coût.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Incitation indirecte</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un service est récompensé uniquement par le nombre de demandes clôturées. Quel effet indirect surveiller ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS108-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Uniquement la dépense en communication interne.</text>
+      <feedback format="markdown">
+        <text>Elle ne teste pas l'effet sur la tâche et les usagers.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La qualité des vérifications et la proportion de dossiers complexes évités.</text>
+      <feedback format="markdown">
+        <text>La règle peut déplacer les efforts ou favoriser les cas simples.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>L'objectif de nombre ne peut produire aucun effet involontaire.</text>
+      <feedback format="markdown">
+        <text>Les incitations peuvent modifier l'activité au-delà de l'intention.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Versions en simulation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une nouvelle règle d'attribution privilégie un critère supplémentaire. Comment comparer les deux versions fictives ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS108-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Soumettre les mêmes cas ordinaires, limites, erronés et contestés aux deux règles.</text>
+      <feedback format="markdown">
+        <text>Le protocole permet de relier les écarts au mécanisme étudié.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Comparer des cas simples avant et complexes après.</text>
+      <feedback format="markdown">
+        <text>Les différences de cas brouillent l'effet de la règle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Tester seulement la situation qui réussit avec la nouvelle règle.</text>
+      <feedback format="markdown">
+        <text>Le résultat ne renseigne pas sur ses conditions limites.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Proposition et mandat</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe de formation a produit une proposition et une simulation prometteuse. Peut-il l'appliquer à l'institution réelle ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS108-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Oui, si les résultats simulés sont meilleurs.</text>
+      <feedback format="markdown">
+        <text>La simulation ne remplace ni le mandat ni la décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Oui, si tous les membres du groupe y consentent.</text>
+      <feedback format="markdown">
+        <text>Le consensus du groupe ne crée pas une compétence institutionnelle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Seulement si une instance compétente l'autorise selon les règles applicables.</text>
+      <feedback format="markdown">
+        <text>La capacité de proposer et de simuler ne constitue pas une habilitation.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

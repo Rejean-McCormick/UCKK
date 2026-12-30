@@ -1,0 +1,570 @@
+{
+  "schema": "uckk.recu-raccordement-cours.2026-12-29",
+  "source_sha256": "86f87c28239b1015728eab7c9c10af096c3e10af6310b80beb9d147030cedd4b",
+  "recu": {
+    "mode": "appliquer",
+    "succes": true,
+    "action": "cree",
+    "phase": "Transaction validée",
+    "decision": "Aucune publication ni ouverture des accès.",
+    "cours_prevus": 71,
+    "liaisons_prevues": 347,
+    "archiveid": 1,
+    "operateur_id": 2,
+    "fonds_id": 1,
+    "hote": {
+      "archiveid": 1,
+      "courseid": 2,
+      "cmid": 3,
+      "contextid": 35
+    },
+    "lignes_import_verifiees": 408,
+    "cours_reconnus": 71,
+    "comptes_avant": {
+      "uckkarchive_media": 234,
+      "uckkarchive_media_source": 234,
+      "uckkarchive_external_work": 68,
+      "uckkarchive_media_version": 64,
+      "uckkarchive_media_tag": 381,
+      "uckkarchive_media_collection": 0,
+      "uckkarchive_media_collection_item": 0,
+      "uckkarchive_library": 3,
+      "uckkarchive_library_site": 3,
+      "uckkarchive_library_bridge": 0,
+      "course_modules": 332,
+      "page": 0,
+      "course_format_options": 4675
+    },
+    "fichiers_archive_avant": 128,
+    "format_html": {
+      "type": "string",
+      "valeur": "1"
+    },
+    "etat_avant_reprise": "Comptes initiaux retrouvés, aucune collection ou page résiduelle.",
+    "plan": {
+      "collections": 71,
+      "liaisons": 347,
+      "pages": 71,
+      "section": 8
+    },
+    "signature": "5a395080484f3e49ad8fabe575e71cc7fdc81ffdc5a03dee177aebb87cb933f7",
+    "comptes_apres": {
+      "uckkarchive_media": 234,
+      "uckkarchive_media_source": 234,
+      "uckkarchive_external_work": 68,
+      "uckkarchive_media_version": 64,
+      "uckkarchive_media_tag": 381,
+      "uckkarchive_media_collection": 71,
+      "uckkarchive_media_collection_item": 347,
+      "uckkarchive_library": 3,
+      "uckkarchive_library_site": 3,
+      "uckkarchive_library_bridge": 0,
+      "course_modules": 403,
+      "page": 71,
+      "course_format_options": 4675
+    },
+    "fichiers_archive_apres": 128,
+    "collections_creees": 71,
+    "liaisons_creees": 347,
+    "pages_creees": 71,
+    "cours": {
+      "UCKK-AS201": {
+        "collectionid": 72,
+        "uuid_collection": "146027a9-e03d-4118-86c0-69dae3039879",
+        "cmid": 334,
+        "pageid": 2,
+        "empreinte_page": "b2df1d5e08d0d520ae76eede382e069ac4437e9a914f305ddca06f51b0e4a7c8"
+      },
+      "UCKK-AS202": {
+        "collectionid": 73,
+        "uuid_collection": "aed09d2f-d6cd-4329-80d3-124160b808d8",
+        "cmid": 335,
+        "pageid": 3,
+        "empreinte_page": "a30a7360b6b1c9cf0d04ac3c292ad693378a0c856e45a46d7c397135338198bf"
+      },
+      "UCKK-AS203": {
+        "collectionid": 74,
+        "uuid_collection": "03f5e572-9969-4b78-8c95-6010ec244d1f",
+        "cmid": 336,
+        "pageid": 4,
+        "empreinte_page": "412e186d27a17b13c09dcdc0ad35fc64e961c57056215dc9efd497b652c007de"
+      },
+      "UCKK-AS204": {
+        "collectionid": 75,
+        "uuid_collection": "3410c776-788b-405f-9736-210d4bb60fe3",
+        "cmid": 337,
+        "pageid": 5,
+        "empreinte_page": "6bfd7a7b8571c0ae8cfa9c3803b41fe68d9b16ae406b531ad9697aaf33de6a1a"
+      },
+      "UCKK-AS205": {
+        "collectionid": 76,
+        "uuid_collection": "cccfe246-60df-4498-ae96-51561ffb9e71",
+        "cmid": 338,
+        "pageid": 6,
+        "empreinte_page": "cf686eae872098ad59fbc2a64885cc34879e042267f1f3707a9c75e4a7c56048"
+      },
+      "UCKK-AS206": {
+        "collectionid": 77,
+        "uuid_collection": "c6ff8b10-6b21-40d1-b0be-64f721bbaadd",
+        "cmid": 339,
+        "pageid": 7,
+        "empreinte_page": "99c3a66bc5fbb16b95b19afb75bc01516bc22a4a01f3eb8f0c390baf3004118a"
+      },
+      "UCKK-AS251": {
+        "collectionid": 78,
+        "uuid_collection": "487e411f-f7f6-481e-94d0-d86545fd3ac5",
+        "cmid": 340,
+        "pageid": 8,
+        "empreinte_page": "5d4cb47f7d152b03c2330422fc141d4b94ce1607ab63491d7d33f1808b406a9d"
+      },
+      "UCKK-AS252": {
+        "collectionid": 79,
+        "uuid_collection": "8dfc4fc4-807b-4538-a2d5-18a24019cff2",
+        "cmid": 341,
+        "pageid": 9,
+        "empreinte_page": "38dabf46ec2bcbf4cc84d6e96afc7e5d4a96b53fae1f7224d80ff19e315c9ac8"
+      },
+      "UCKK-EC201": {
+        "collectionid": 80,
+        "uuid_collection": "1a149e35-d203-4d3c-9963-32b21e1e4a71",
+        "cmid": 342,
+        "pageid": 10,
+        "empreinte_page": "0a98dd181f0df15bdacdc913f0f71c9742855ac89908cfdbe02a949f7bc65e00"
+      },
+      "UCKK-EC202": {
+        "collectionid": 81,
+        "uuid_collection": "0152057a-2673-480a-a4e8-6608a130b239",
+        "cmid": 343,
+        "pageid": 11,
+        "empreinte_page": "7b589463adff8ab37baf5e9352318cda39e762ec6717a7c0dd9487a42ae506f8"
+      },
+      "UCKK-EC203": {
+        "collectionid": 82,
+        "uuid_collection": "ca107a4a-ba7a-4a78-84a9-9851a49b6f06",
+        "cmid": 344,
+        "pageid": 12,
+        "empreinte_page": "8f894c9439017ffd070a71a64591259cac0a3abda364444dac6607724a11fa90"
+      },
+      "UCKK-EC251": {
+        "collectionid": 83,
+        "uuid_collection": "e96a5650-da44-4b69-ac0c-10ae997b0c42",
+        "cmid": 345,
+        "pageid": 13,
+        "empreinte_page": "bc9fd41529230657c93bc5940a2c23126033798f69b68c05e12fd6e947a91210"
+      },
+      "UCKK-GJS101": {
+        "collectionid": 84,
+        "uuid_collection": "86c1b723-c437-4600-99c5-c3ec17048264",
+        "cmid": 346,
+        "pageid": 14,
+        "empreinte_page": "7bacead3360881bcd0888abcf7688972fb1a3735c41d7e6f10540a8516c7d457"
+      },
+      "UCKK-GJS102": {
+        "collectionid": 85,
+        "uuid_collection": "9f2edb14-2534-44f9-aa31-7e3b2445f3c1",
+        "cmid": 347,
+        "pageid": 15,
+        "empreinte_page": "a800a4556f2e87a9062d790f6b72d76b887dee261f05c80217504c4a4cdb3f99"
+      },
+      "UCKK-GJS103": {
+        "collectionid": 86,
+        "uuid_collection": "93deb4ad-f3b5-4777-8401-3817a75ac571",
+        "cmid": 348,
+        "pageid": 16,
+        "empreinte_page": "52ac719520556664db7436d9422498d12b36a0b35a6d0b3b4caa182b34016983"
+      },
+      "UCKK-GJS104": {
+        "collectionid": 87,
+        "uuid_collection": "691a9809-7d96-468b-9ac1-5f94ea51150e",
+        "cmid": 349,
+        "pageid": 17,
+        "empreinte_page": "5367286d55c7bb2bbef62c57b3de416093e3a0964d1e65ebc83a9a4f01b4fe08"
+      },
+      "UCKK-GJS105": {
+        "collectionid": 88,
+        "uuid_collection": "d3d8c57c-c6a8-4139-9e60-0d46b6a25693",
+        "cmid": 350,
+        "pageid": 18,
+        "empreinte_page": "813c1699dc74b4b2214946fe28aa4aa1e08d6eff0b2c30ef7f31b13e5e6d2c0b"
+      },
+      "UCKK-GJS106": {
+        "collectionid": 89,
+        "uuid_collection": "80ca4d2e-87e0-4df3-9983-3c8bb31001e6",
+        "cmid": 351,
+        "pageid": 19,
+        "empreinte_page": "726454370dd9cbb4d0fe30182ee9fb3244d081f150c4c103ae3e980f64864090"
+      },
+      "UCKK-GJS107": {
+        "collectionid": 90,
+        "uuid_collection": "4226b9c0-b781-43f8-a470-686d26b9a110",
+        "cmid": 352,
+        "pageid": 20,
+        "empreinte_page": "6df640e7ff5b5bb70737aba57c2d86894ab54c8143eb27cfc2277ddbea428ac3"
+      },
+      "UCKK-GJS108": {
+        "collectionid": 91,
+        "uuid_collection": "4cfb1b0a-02b8-48fe-bff4-f672116d8bb4",
+        "cmid": 353,
+        "pageid": 21,
+        "empreinte_page": "bc46495cb375f96393ca692f1d4a99f6d811edee84a4fbd4393f02e56b1fd3af"
+      },
+      "UCKK-IS201": {
+        "collectionid": 92,
+        "uuid_collection": "df77763d-3c58-4ecb-869b-e4ace7731d53",
+        "cmid": 354,
+        "pageid": 22,
+        "empreinte_page": "c7050a45b09592793ff0379c5d4b74f1bbbe5fc8ada053823efb50f67cd1ae8c"
+      },
+      "UCKK-IS202": {
+        "collectionid": 93,
+        "uuid_collection": "78e785eb-4236-41f7-9516-0bb7ae105ad1",
+        "cmid": 355,
+        "pageid": 23,
+        "empreinte_page": "2f61e0df6a3d79e24b7bc504860640da78138b02a16a43f51c35ceef9d680e64"
+      },
+      "UCKK-IS203": {
+        "collectionid": 94,
+        "uuid_collection": "837fc21f-d43b-40be-88e0-b2323fc242c0",
+        "cmid": 356,
+        "pageid": 24,
+        "empreinte_page": "5a8f4942f9f1c032cd8e02146706fdcdd8a2883f92e547d203de44d0ae3bb252"
+      },
+      "UCKK-KOA101": {
+        "collectionid": 95,
+        "uuid_collection": "615476f2-a3d8-4af6-8d74-38360531758e",
+        "cmid": 357,
+        "pageid": 25,
+        "empreinte_page": "011afb389ae975ec3740a2a725927f1974326020dce614578a1164b0f5cd5960"
+      },
+      "UCKK-KOA102": {
+        "collectionid": 96,
+        "uuid_collection": "91e515db-5f2c-4c74-b660-f76f2e367779",
+        "cmid": 358,
+        "pageid": 26,
+        "empreinte_page": "53e8554a604f7fb4d3b72c28c7704e9f260a4b4ea8b84c5b665c1c6847660bcd"
+      },
+      "UCKK-KOA103": {
+        "collectionid": 97,
+        "uuid_collection": "2964c793-46c9-484c-8d94-4d457341f497",
+        "cmid": 359,
+        "pageid": 27,
+        "empreinte_page": "0af4f371efeae84837cdab0de3ed9388eb6efda1f078fe247ed95ce265fdb6f6"
+      },
+      "UCKK-KOA104": {
+        "collectionid": 98,
+        "uuid_collection": "5692bd22-70e4-4039-ac26-12a2bd9eccc6",
+        "cmid": 360,
+        "pageid": 28,
+        "empreinte_page": "62a246bc00fd1ef8f80251a9cbd79ab434f0c0e702f3dc78953b337f77a17034"
+      },
+      "UCKK-KOA105": {
+        "collectionid": 99,
+        "uuid_collection": "e00c9abc-7d74-428a-9629-76589b571360",
+        "cmid": 361,
+        "pageid": 29,
+        "empreinte_page": "6b4300703c619dcf78fa1a136e673333ed46528004ab271de62b3e670bbf2884"
+      },
+      "UCKK-KOA201": {
+        "collectionid": 100,
+        "uuid_collection": "9ffff7c6-3209-416c-b65c-f4e18dd68cec",
+        "cmid": 362,
+        "pageid": 30,
+        "empreinte_page": "ad018c415f619436df02d02f59fff627a19a386ed3cc8eaa50e8f2b6b915bf0d"
+      },
+      "UCKK-KOA202": {
+        "collectionid": 101,
+        "uuid_collection": "73ab298a-1757-4f92-9e46-2bb9336bbd74",
+        "cmid": 363,
+        "pageid": 31,
+        "empreinte_page": "4f0b8d2d9ea8f092267cf727df1963da772d064fbca3df8870493ae4741a0f5f"
+      },
+      "UCKK-KOA203": {
+        "collectionid": 102,
+        "uuid_collection": "0f383838-6ca6-4340-8813-3a587a6bea08",
+        "cmid": 364,
+        "pageid": 32,
+        "empreinte_page": "ae06c2b5bf28b98554f922d368c58432b729e7e7876614a5db95b9a2481835e0"
+      },
+      "UCKK-KOA204": {
+        "collectionid": 103,
+        "uuid_collection": "863addbf-ae9b-4fb2-b8d1-abc3eb410b83",
+        "cmid": 365,
+        "pageid": 33,
+        "empreinte_page": "01df739588b804df1944c6dd68684797dddf14b5845e694097575e654d4a0a59"
+      },
+      "UCKK-KOA205": {
+        "collectionid": 104,
+        "uuid_collection": "ef06f131-39de-4c67-b8a9-648c23d84ffe",
+        "cmid": 366,
+        "pageid": 34,
+        "empreinte_page": "f8f7a8f5fdbef22a48f4f129364e582acd660b3cea1222db2daf07a35d6cec62"
+      },
+      "UCKK-KOA206": {
+        "collectionid": 105,
+        "uuid_collection": "42d188d6-0693-4639-91d1-6d5fa7a22936",
+        "cmid": 367,
+        "pageid": 35,
+        "empreinte_page": "8c358dbd732d02da60fcac042f44d5bf66d8041ec06eeb73d729dc1ed247b8b6"
+      },
+      "UCKK-KOA207": {
+        "collectionid": 106,
+        "uuid_collection": "a788ef3e-9c55-495b-9152-ae5efd0d57ab",
+        "cmid": 368,
+        "pageid": 36,
+        "empreinte_page": "5c425cba056761b220b178d5202573ff08e32e2528b00402f29934211ec989f6"
+      },
+      "UCKK-KOA208": {
+        "collectionid": 107,
+        "uuid_collection": "a2301706-467d-4b24-b4b7-dcc194fd27fc",
+        "cmid": 369,
+        "pageid": 37,
+        "empreinte_page": "0e5f9dc1d8b4520e217d42656e7181924a2ecd7c3798ab337c6582437892d2c1"
+      },
+      "UCKK-KOA209": {
+        "collectionid": 108,
+        "uuid_collection": "678f7818-82ad-4e56-bbe1-8bdd732e6287",
+        "cmid": 370,
+        "pageid": 38,
+        "empreinte_page": "a9f054b5a7c6874b8e9614442842825024fe0ee3c39e8549a9c064fc4800f0d7"
+      },
+      "UCKK-KOA210": {
+        "collectionid": 109,
+        "uuid_collection": "5be5cd03-c27a-4653-9989-9e27302921d0",
+        "cmid": 371,
+        "pageid": 39,
+        "empreinte_page": "596bc4fa8cac90ce3cc22797c9a44b0fc32eba40ac70adeb9e7112d7fe384a94"
+      },
+      "UCKK-KOA211": {
+        "collectionid": 110,
+        "uuid_collection": "c3ecc8e9-87db-417f-8191-3d3e228957b6",
+        "cmid": 372,
+        "pageid": 40,
+        "empreinte_page": "2f510fa54b4b0973ff5f4f606deff66c778161981df2bca939ea9bddb60b9a3e"
+      },
+      "UCKK-KOA301": {
+        "collectionid": 111,
+        "uuid_collection": "29eb2980-3fa4-4f7a-b0ea-00693ec467f4",
+        "cmid": 373,
+        "pageid": 41,
+        "empreinte_page": "f9f68230aea77ff6d859daf423374921f5430ea2cc276b5edc6c62a8cf557c53"
+      },
+      "UCKK-KOA302": {
+        "collectionid": 112,
+        "uuid_collection": "ab36150d-ca73-4faf-b4f2-123ec4f018d2",
+        "cmid": 374,
+        "pageid": 42,
+        "empreinte_page": "e97a8a265596af2b6e9ef16fb3cf8bf8ccdd993ca9fc7f027ed85ec2f10d46d3"
+      },
+      "UCKK-KOA303": {
+        "collectionid": 113,
+        "uuid_collection": "b2fccecc-79f4-4ece-b42a-1ef6de3a2b87",
+        "cmid": 375,
+        "pageid": 43,
+        "empreinte_page": "2300f4952271b309dcaaa5b69b4700c9591d2647ac1674af00eed2c9d7f658f6"
+      },
+      "UCKK-KOA304": {
+        "collectionid": 114,
+        "uuid_collection": "f857ecf9-b8df-4e21-8d6a-c36b05945a92",
+        "cmid": 376,
+        "pageid": 44,
+        "empreinte_page": "6cf85113e509f84221eda51e2eb144182685bc5b996e6def73adeb04f855b58c"
+      },
+      "UCKK-KOA305": {
+        "collectionid": 115,
+        "uuid_collection": "3c0597ae-c282-4cdc-8904-abe861a7225a",
+        "cmid": 377,
+        "pageid": 45,
+        "empreinte_page": "2f880415a97467e824564e7de29930702a9e6fd85c8e1f3a19eaae4030d2b7bf"
+      },
+      "UCKK-KOA306": {
+        "collectionid": 116,
+        "uuid_collection": "0a3b1099-a26e-4fed-88ff-286bb06f5a2a",
+        "cmid": 378,
+        "pageid": 46,
+        "empreinte_page": "c6f19776edafc8ff3cd1dd7c331b0c145507f7a6f491474badb973055a39d8ae"
+      },
+      "UCKK-KOA307": {
+        "collectionid": 117,
+        "uuid_collection": "418aa78b-97ee-42e5-b29e-08e444a0ab3a",
+        "cmid": 379,
+        "pageid": 47,
+        "empreinte_page": "4c93b611cc7022c868e39b96d371572bfaae9fcc0bde229d52e258864fb2683f"
+      },
+      "UCKK-KOA308": {
+        "collectionid": 118,
+        "uuid_collection": "b816f7f5-c804-4c9e-b0f6-388b6bbf7768",
+        "cmid": 380,
+        "pageid": 48,
+        "empreinte_page": "bdf3037d07a389705cbac40100de0d6bb47fb048a413d488313156518b2cac2c"
+      },
+      "UCKK-KOA309": {
+        "collectionid": 119,
+        "uuid_collection": "1e21e829-8f11-45d2-af1a-4c82175060eb",
+        "cmid": 381,
+        "pageid": 49,
+        "empreinte_page": "c08e2810fff09a1b9eb23ce68e858f9c0fd23e964af94e2f356d11c8286bf8ab"
+      },
+      "UCKK-KOA399": {
+        "collectionid": 120,
+        "uuid_collection": "9709798e-c143-49ac-b562-488d8a46439b",
+        "cmid": 382,
+        "pageid": 50,
+        "empreinte_page": "2fb1455c9f3f830ee040532f1dc4dd51fda325e002275b278c77f81e952e35f4"
+      },
+      "UCKK-SP201": {
+        "collectionid": 121,
+        "uuid_collection": "da03c1ef-92ef-4ef3-a4dd-c1994770d6c9",
+        "cmid": 383,
+        "pageid": 51,
+        "empreinte_page": "545202033ebb95cf7513c6c7559e2c2f374802fc135cceec5481fdaaa61e2058"
+      },
+      "UCKK-SP202": {
+        "collectionid": 122,
+        "uuid_collection": "51d5cd33-a52c-44d7-87f2-f791178c7e34",
+        "cmid": 384,
+        "pageid": 52,
+        "empreinte_page": "29ac52638897d223091a21a24c3759c3b9fdb84fcc0b91a0e57b5a15345582c8"
+      },
+      "UCKK-SP203": {
+        "collectionid": 123,
+        "uuid_collection": "69287b7d-75c6-4c19-a3fb-8c8e37f2d913",
+        "cmid": 385,
+        "pageid": 53,
+        "empreinte_page": "16fb3824a1f1546d7708966df30a601dc89494815b04654b33d124f0e316d393"
+      },
+      "UCKK-SP204": {
+        "collectionid": 124,
+        "uuid_collection": "1afc2f0c-6f5a-467b-b7e3-4ae39826a69f",
+        "cmid": 386,
+        "pageid": 54,
+        "empreinte_page": "48f6de6e908da7337ffdd2574a15d89bee56686633c392b981a160bee9717a8e"
+      },
+      "UCKK-SP205": {
+        "collectionid": 125,
+        "uuid_collection": "e0ea7348-59a2-4c18-a80c-a1c31615efdb",
+        "cmid": 387,
+        "pageid": 55,
+        "empreinte_page": "a7ce6112b0facd10169aff8a2c5d98737bcf43961d9deb8bd151ccf944622753"
+      },
+      "UCKK-SP206": {
+        "collectionid": 126,
+        "uuid_collection": "cb6329d4-1a9d-45a5-aa9b-161ea31654ac",
+        "cmid": 388,
+        "pageid": 56,
+        "empreinte_page": "6cc2a72ffae3213591e3c62540aacdbe31eead58ebf805247e40839148b30ec5"
+      },
+      "UCKK-SP207": {
+        "collectionid": 127,
+        "uuid_collection": "87f3e8c0-7244-4e62-934c-6a3d8ebed41e",
+        "cmid": 389,
+        "pageid": 57,
+        "empreinte_page": "31267bd1cd687ddb6159c9ea7e1d9fa95c1486d005315c317f578702a6c18deb"
+      },
+      "UCKK-SP251": {
+        "collectionid": 128,
+        "uuid_collection": "7fb63483-2433-4bff-ba07-2bc451bb16f5",
+        "cmid": 390,
+        "pageid": 58,
+        "empreinte_page": "d4ef112908b73a47c9f1b2a93ba4b449d59b1a1c60095d0652c9a10252f1e631"
+      },
+      "UCKK-SP252": {
+        "collectionid": 129,
+        "uuid_collection": "7002f308-518d-4d8e-90ef-17391c72fdb2",
+        "cmid": 391,
+        "pageid": 59,
+        "empreinte_page": "bc471984366672a27c1e3e3f8a1e13366f1f25c3f446cb3a97a8478bb8d6a066"
+      },
+      "UCKK-SP253": {
+        "collectionid": 130,
+        "uuid_collection": "df4e2566-6326-4858-aad2-c2f5a3325d3a",
+        "cmid": 392,
+        "pageid": 60,
+        "empreinte_page": "60683508f301fa4b6356cde23fdf4bfcb68df0bee822a651bee32787c80a089f"
+      },
+      "UCKK-SP254": {
+        "collectionid": 131,
+        "uuid_collection": "17d052d4-817f-47fe-a8d0-a32c9e6a3230",
+        "cmid": 393,
+        "pageid": 61,
+        "empreinte_page": "4b6a83447cb405b84167f1087f139d8919655b5c898b310ae185208345feec89"
+      },
+      "UCKK-SP399": {
+        "collectionid": 132,
+        "uuid_collection": "4f822de5-c4ab-40b4-bd38-440318267efa",
+        "cmid": 394,
+        "pageid": 62,
+        "empreinte_page": "31da809feb6c6414bfd9ef1ecc02b8475361131818181163936bc87258b8007b"
+      },
+      "UCKK-TC101": {
+        "collectionid": 133,
+        "uuid_collection": "20eb87f9-cc3e-441c-9eba-362159bbf08d",
+        "cmid": 395,
+        "pageid": 63,
+        "empreinte_page": "f87a695f5d2436d66685322b3a5742ec33dabe15b32fc54d0a24f4413d679d8f"
+      },
+      "UCKK-TC102": {
+        "collectionid": 134,
+        "uuid_collection": "1269606b-8646-4da0-8271-adacc545f690",
+        "cmid": 396,
+        "pageid": 64,
+        "empreinte_page": "573f1fe80843ae8be8c53b91269f73bc2201ba2b7b80e398b0dcfb88106d3400"
+      },
+      "UCKK-TC103": {
+        "collectionid": 135,
+        "uuid_collection": "b5874ade-6bea-4b8d-b35a-d5e658cafd3e",
+        "cmid": 397,
+        "pageid": 65,
+        "empreinte_page": "a0de0cfe9313fb96bc7aa552a86397d4e519ae78e95836183d0c43b6950b3685"
+      },
+      "UCKK-TC104": {
+        "collectionid": 136,
+        "uuid_collection": "118322c2-20b6-4ec8-b887-03a361a0fd25",
+        "cmid": 398,
+        "pageid": 66,
+        "empreinte_page": "272c52a5dfb2c490f430fde7b40daf4897141edb0c3543a8f8ca3baa566a838b"
+      },
+      "UCKK-TC105": {
+        "collectionid": 137,
+        "uuid_collection": "6af9dd54-9885-4d1e-ba91-5899388a0d44",
+        "cmid": 399,
+        "pageid": 67,
+        "empreinte_page": "c8246d8bf6a5488b423bdc73cf20bb067ed7989e1df95d63e884d9e23e99c42b"
+      },
+      "UCKK-TC106": {
+        "collectionid": 138,
+        "uuid_collection": "ad2ae421-215a-4e87-b304-dfc325b0554b",
+        "cmid": 400,
+        "pageid": 68,
+        "empreinte_page": "dba75cb3b48bd073440627a8e996b824020ed647b86f6f85531c82d7049aef54"
+      },
+      "UCKK-TC107": {
+        "collectionid": 139,
+        "uuid_collection": "4c8bb3f2-570f-4e95-9f20-85e23b890cab",
+        "cmid": 401,
+        "pageid": 69,
+        "empreinte_page": "9069c13916b996a4e8582980178b6fb4b35d84241dd91f5e0efb1b58a21c99ed"
+      },
+      "UCKK-TC108": {
+        "collectionid": 140,
+        "uuid_collection": "75c8238e-f7a3-466e-853c-e2f9f611b7e2",
+        "cmid": 402,
+        "pageid": 70,
+        "empreinte_page": "2d20ef0db4d32210dd9f9fad267b29080c7f71a4567be4c93cec8d452ad52ef8"
+      },
+      "UCKK-TC109": {
+        "collectionid": 141,
+        "uuid_collection": "eba0931f-b0e4-4180-8fef-023781402fce",
+        "cmid": 403,
+        "pageid": 71,
+        "empreinte_page": "d77c546f7e7bb3129fbba063a1b0190208cacb18d6ba91cd82c647760c25002f"
+      },
+      "UCKK-TC110": {
+        "collectionid": 142,
+        "uuid_collection": "216bd41d-73cb-4737-b14a-d1cc40b92a74",
+        "cmid": 404,
+        "pageid": 72,
+        "empreinte_page": "1a79b05b938ae332d630128a753d6022b38c22909c6fca1725ad2bee3e968a3e"
+      }
+    }
+  }
+}

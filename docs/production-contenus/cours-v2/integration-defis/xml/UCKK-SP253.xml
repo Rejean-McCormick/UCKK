@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Réputation convertible</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une plateforme emploie la réputation acquise en un domaine pour déterminer l'accès à des activités sans lien. Quel risque apparaît ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP253-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Aucun risque puisque la réputation a été mesurée dans un domaine.</text>
+      <feedback format="markdown">
+        <text>Elle peut devenir disproportionnée une fois transférée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La réputation perd nécessairement toute utilité dans son domaine initial.</text>
+      <feedback format="markdown">
+        <text>Le problème porte sur son extension, non son usage local par principe.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une reconnaissance contextualisée devient une condition générale d'accès et un pouvoir de gouvernement.</text>
+      <feedback format="markdown">
+        <text>La conversion d'un indice en droit change sa portée.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Pouvoir de modération</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une contribution est retirée et la personne ne connaît ni la règle ni le motif. Quel dispositif rend la modération plus contestable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP253-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Mandat de modération, règle applicable, motif et procédure de recours compréhensible.</text>
+      <feedback format="markdown">
+        <text>La restriction devient contrôlable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une publication globale du nombre de retraits seulement.</text>
+      <feedback format="markdown">
+        <text>Le chiffre ne rend pas la mesure individuelle explicable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une possibilité de déposer une plainte sans destinataire identifié.</text>
+      <feedback format="markdown">
+        <text>Le recours demeure difficilement effectif.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Cartographie d'une plateforme</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une même entreprise exploite l'infrastructure et définit les règles. Quelle carte permet d'examiner sa concentration de pouvoir ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP253-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Classer les personnes selon leur temps de connexion.</text>
+      <feedback format="markdown">
+        <text>L'activité des usagers ne révèle pas les pouvoirs infrastructurels.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Distinguer exploitation, définition des règles, classement, modération et recours, même si le propriétaire est commun.</text>
+      <feedback format="markdown">
+        <text>Les fonctions et les contrôles possibles deviennent visibles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Attribuer une seule étiquette « propriétaire » sans décrire les fonctions.</text>
+      <feedback format="markdown">
+        <text>Cette étiquette masque les responsabilités concrètes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Effet du classement</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une équipe compare dix propositions dans une vue chronologique et une vue thématique. Quelle précaution rend l'analyse pertinente ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP253-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Ajouter des propositions différentes dans la seconde vue.</text>
+      <feedback format="markdown">
+        <text>Le changement ne distinguerait plus effet du contenu et effet de présentation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Déduire de la seule position d'une proposition sa valeur générale.</text>
+      <feedback format="markdown">
+        <text>Le rang traduit des critères de présentation, non toutes ses qualités.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Conserver mêmes identifiants, contenus et données de référence en faisant varier la présentation définie.</text>
+      <feedback format="markdown">
+        <text>Les différences observées peuvent alors être reliées prudemment au mode de classement.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Éprouver un recours</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une plateforme annonce un formulaire de recours. Les personnes concernées ne savent pas si leur demande est examinée. Quel test est approprié ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP253-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier accès, notification, traitement par un rôle habilité et possibilité d'obtenir une correction motivée.</text>
+      <feedback format="markdown">
+        <text>L'existence affichée du mécanisme ne suffit pas à sa contestabilité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Compter le nombre de formulaires disponibles.</text>
+      <feedback format="markdown">
+        <text>Ce nombre ne décrit pas leur fonctionnement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Considérer tout retrait corrigé dès le dépôt d'un formulaire.</text>
+      <feedback format="markdown">
+        <text>Le dépôt ne démontre ni examen ni correction.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Deux lectures</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe veut expliquer pourquoi une consultation brute et une consultation pondérée divergent. Quelle présentation est la plus claire ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA208-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Uniquement le résultat de la lecture qui confirme la préférence du groupe.</text>
+      <feedback format="markdown">
+        <text>Elle masquerait l’écart au lieu de l’expliquer.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une moyenne des deux pourcentages sans formule publiée.</text>
+      <feedback format="markdown">
+        <text>Cette moyenne crée une troisième lecture opaque.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Les deux résultats côte à côte, avec leurs dénominateurs, critères et la règle de décision distincte.</text>
+      <feedback format="markdown">
+        <text>Chaque lecture répond à une question différente.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Calcul consultatif</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Six bulletins fictifs soutiennent deux options : quatre pour A de poids 1, deux pour B de poids 3. Quel pourcentage pondéré obtient B ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA208-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>60 % : six points sur dix.</text>
+      <feedback format="markdown">
+        <text>Le total est quatre points pour A et six pour B.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>50 % : six points sur douze.</text>
+      <feedback format="markdown">
+        <text>Le dénominateur est la somme des poids, soit dix.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>33,3 % : deux bulletins sur six.</text>
+      <feedback format="markdown">
+        <text>Ce pourcentage correspond à la lecture brute.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Décision légitime</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une lecture pondérée favorise B alors qu’une lecture brute favorise A. Quelle décision peut être annoncée à ce stade ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA208-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>B est élu parce que la pondération prévaut sur tout scrutin brut.</text>
+      <feedback format="markdown">
+        <text>La règle de décision doit être établie indépendamment.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Aucune décision finale sans connaître la procédure et l’autorité de finalisation.</text>
+      <feedback format="markdown">
+        <text>Les lectures constituent des informations comparables, non des décisions en elles-mêmes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>A est élu parce que le vote brut prévaut dans tous les contextes.</text>
+      <feedback format="markdown">
+        <text>La règle applicable ne se déduit pas du seul mode de comptage.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Population et dénominateur</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Douze personnes sont admissibles ; neuf déposent un bulletin, dont une abstention. Cinq votent A et trois B. Selon une lecture sur suffrages exprimés, combien représentent les voix A ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA208-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>41,7 % : cinq personnes sur douze.</text>
+      <feedback format="markdown">
+        <text>C’est une proportion des personnes admissibles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>55,6 % : cinq bulletins sur neuf.</text>
+      <feedback format="markdown">
+        <text>Cette proportion utilise les bulletins déposés, un dénominateur différent.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>62,5 % : cinq suffrages sur huit, avec mention de l’abstention.</text>
+      <feedback format="markdown">
+        <text>Le périmètre exclut ici explicitement l’abstention.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Sensibilité des résultats</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Dans un exemple, A a quatre voix de poids 1 ; B a trois voix de poids 2. Un seul poids de B passe à 1. Quel effet observe-t-on ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA208-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>B conserve six points, car le nombre de bulletins est inchangé.</text>
+      <feedback format="markdown">
+        <text>Le total pondéré change même lorsque le nombre de bulletins reste stable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>B est à égalité avec A et le résultat brut devient quatre contre deux.</text>
+      <feedback format="markdown">
+        <text>Le total pondéré de B vaut cinq et aucun bulletin n’a disparu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>B conserve cinq points contre quatre ; le résultat brut reste quatre contre trois.</text>
+      <feedback format="markdown">
+        <text>La modification d’un poids change la lecture pondérée sans modifier les bulletins.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

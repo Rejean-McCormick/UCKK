@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Définir le problème</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux groupes veulent « créer une plateforme commune ». Reformulez cette intention en besoin et en hypothèse examinables.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA309-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** les groupes consacrent du temps à rechercher la version d'une consigne. Hypothèse : une convention commune de références réduit les recherches infructueuses sans accroître excessivement le travail de tenue du registre. Une plateforme n'est pas la mesure du succès ; on peut commencer sur papier.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Identifier le statut d'une source</text>
+    </name>
+    <questiontext format="markdown">
+      <text>R-112 décrit le projet d'une cohorte hybride. Quelle affirmation peut-on formuler sans inventer un résultat ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA309-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** le document propose d'étudier cette forme de cohorte dans un contexte local. On ne peut pas affirmer que les cours, les partenariats ou les transferts ont déjà été réalisés. Le plan de pilote et le rapport d'activités sont deux objets différents.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Cartographier deux lieux et un état</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une fiche S1 est offerte aux lieux A1 et A2. A1 cesse d'être accessible. Quelle référence conserve-t-on ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA309-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** la référence à l'état précis S1 demeure. L'information sur les lieux change. Il faut vérifier que la représentation retrouvée en A2 correspond à S1 ; on ne déduit pas cette correspondance de la seule adresse.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Distinguer état et nouveauté</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une copie locale de S1 reste utilisable. S2 a été préparé ailleurs. Peut-on présenter S1 comme actuel ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA309-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non, sauf connaissance vérifiée de ce que signifie « actuel » dans le périmètre déclaré. On peut présenter S1 comme l'état identifié utilisé pour cette activité, et documenter la découverte de S2 au moment où elle se produit.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Délimiter l'accord</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Classez la référence à une fiche, le calendrier propre à A et le retrait de B dans un accord minimal.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA309-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** la convention de référence est commune ; le calendrier de A relève de A ; le retrait est décidé par B selon une procédure convenue qui indique les conséquences sur les engagements partagés. Aucun groupe ne peut être réputé déléguer toutes ses décisions parce qu'il adopte une convention technique.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Filtrer la découverte</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un annuaire maître contient une entrée privée identifiée comme P. Le groupe souhaite montrer la liste à un public extérieur. Quelle vérification prépare-t-il ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA309-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** il vérifie que P et les métadonnées qui lui sont propres sont absents de la vue publique, sauf autorisation explicite applicable. La vue de découverte doit être conçue pour le public autorisé et non obtenue par simple duplication du répertoire.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Adapter la présentation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Expliquez la même fiche partagée à une personne apprenante et à une responsable du pilote.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA309-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** pour la première, l'explication montre comment retrouver puis annoter la consigne utilisée. Pour la seconde, elle montre qui répond de sa version, de son accès et de son éventuel retrait. Dans les deux cas, on parle d'un exercice simulé, sans annoncer une capacité en production.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Choisir un seuil d'arrêt simulé</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Proposez un seuil d'arrêt relatif à l'autonomie, plutôt qu'au nombre de connexions.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA309-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** si un groupe ne peut pas poursuivre une activité locale sans obtenir l'autorisation d'un autre groupe pour une décision qui lui appartient, l'essai est suspendu et l'accord révisé. Le seuil est une proposition pour l'exercice, non une exigence officielle de kOA.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Préparer un retrait</text>
+    </name>
+    <questiontext format="markdown">
+      <text>B quitte la coopération. Quels éléments faut-il distinguer pour que A poursuive son activité ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA309-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** les références des activités passées dont A peut légitimement conserver des traces, les accès qui ne sont plus accordés, et l'activité future de A. Le retrait ne donne pas le droit à A de republier les contenus ou de maintenir une autorisation désormais retirée.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Interpréter des résultats contradictoires</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Les recherches diminuent dans le jeu de rôle mais la charge de coordination double. Quelle décision justifier ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA309-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** recueillir les mesures de départ et les raisons de l'augmentation ; suspendre l'expansion rapide, simplifier l'accord et refaire l'observation. Poursuivre pourrait être justifié si les personnes concernées acceptent ce compromis et si les bénéfices le compensent selon des critères explicites.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

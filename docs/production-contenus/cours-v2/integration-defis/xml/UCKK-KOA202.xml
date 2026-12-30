@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Événements d’apprentissage</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une ontologie de formation classe tous les devoirs rendus comme des compétences démontrées. Quelle révision convient ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA202-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Fusionner dépôt et compétence tant que le devoir porte une note.</text>
+      <feedback format="markdown">
+        <text>Une note ne justifie pas la fusion des concepts.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Renommer les deux événements « activité ».</text>
+      <feedback format="markdown">
+        <text>Ce libellé commun cacherait la différence de sens.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Distinguer le dépôt de devoir et la démonstration de compétence.</text>
+      <feedback format="markdown">
+        <text>Les catégories décrivent des événements distincts dans une tâche pédagogique.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Effet d’un classement</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une règle locale identifie « demande urgente » à « demande obligatoire ». Quel examen manque ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA202-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier la définition, les contre-exemples et l’autorité qui peut établir cette relation.</text>
+      <feedback format="markdown">
+        <text>Une catégorie peut influer sur une décision sans accord explicite.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Appliquer cette équivalence parce que les mots sont proches.</text>
+      <feedback format="markdown">
+        <text>La ressemblance ne permet pas d’établir une obligation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conserver l’équivalence tant qu’aucun message d’erreur n’apparaît.</text>
+      <feedback format="markdown">
+        <text>Une conséquence injustifiée peut ne générer aucune erreur technique.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Linguistique et décisions</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une représentation de sens est produite par SemantiK Architect dans le scénario étudié. Peut-elle établir à elle seule une décision civique ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA202-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Oui, si les identifiants sémantiques sont cohérents.</text>
+      <feedback format="markdown">
+        <text>La cohérence des identifiants n’établit pas une décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Oui, si le rendu linguistique comporte toutes les informations.</text>
+      <feedback format="markdown">
+        <text>La complétude du rendu n’attribue pas le pouvoir de décider.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Non : représenter un sens et admettre une décision sont des responsabilités distinctes.</text>
+      <feedback format="markdown">
+        <text>La responsabilité linguistique ne confère pas l’autorité civique.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Polysémie en contexte</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une fiche porte la mention « accès autorisé ». Avant de classer cette mention, que faut-il retrouver ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA202-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Un terme plus courant pouvant remplacer « autorisé ».</text>
+      <feedback format="markdown">
+        <text>Le choix lexical ne précise pas le droit concerné.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La ressource, le type d’usage, le domaine et le contexte de l’autorisation.</text>
+      <feedback format="markdown">
+        <text>Le même syntagme peut viser des permissions différentes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une catégorie unique regroupant toutes les autorisations.</text>
+      <feedback format="markdown">
+        <text>Une catégorie générale risque de masquer le périmètre d’application.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Fidélité du rendu</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une proposition dit « le dossier peut être soumis si les pièces sont reçues ». Quel rendu en préserve le sens ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA202-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>La soumission est permise à condition d’avoir reçu les pièces.</text>
+      <feedback format="markdown">
+        <text>La modalité de permission et la condition restent intactes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le dossier doit être soumis, même en l’absence des pièces.</text>
+      <feedback format="markdown">
+        <text>La permission est transformée en obligation et la condition est perdue.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le dossier a été soumis puisqu’il comporte des pièces.</text>
+      <feedback format="markdown">
+        <text>Une possibilité conditionnelle devient à tort un événement constaté.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

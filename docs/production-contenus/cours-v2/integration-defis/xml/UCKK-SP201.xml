@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Nature des leviers</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une autorité dispose d'un mandat administratif, tandis qu'un média définit les sujets visibles du débat. Quelle comparaison est précise ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP201-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Considérer le média comme une autorité administrative chaque fois qu'il influence le débat.</text>
+      <feedback format="markdown">
+        <text>L'influence n'attribue pas le mandat légal.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Exclure l'influence médiatique de l'étude du pouvoir, puisqu'elle n'est pas un mandat.</text>
+      <feedback format="markdown">
+        <text>Elle peut néanmoins structurer les possibilités d'action.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Distinguer la compétence de décision et l'influence de cadrage et de visibilité.</text>
+      <feedback format="markdown">
+        <text>Ces pouvoirs ne se réduisent pas à une même autorité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Pouvoir d'accès</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un fournisseur contrôle seul la compatibilité d'un système indispensable à un service. Quelle mesure examiner pour atténuer cette dépendance ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP201-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Plusieurs fournisseurs compatibles et des conditions de remplacement vérifiables.</text>
+      <feedback format="markdown">
+        <text>La substituabilité peut réduire le pouvoir infrastructurel.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une hausse du nombre de messages d'information du fournisseur.</text>
+      <feedback format="markdown">
+        <text>La communication ne crée pas une possibilité de sortie.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un titre de compétence juridique attribué à l'exploitant.</text>
+      <feedback format="markdown">
+        <text>Le risque étudié concerne l'accès et la dépendance, pas seulement le statut.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Influence et croyance</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une association culturelle attire l'attention sur une question publique, sans mandat pour prendre une décision contraignante. Quel constat retenir ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP201-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Aucune influence possible puisque l'association n'est pas une autorité publique.</text>
+      <feedback format="markdown">
+        <text>L'influence publique n'exige pas toujours un pouvoir contraignant.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une influence de reconnaissance ou d'agenda, distincte d'un pouvoir coercitif reconnu.</text>
+      <feedback format="markdown">
+        <text>L'analyse sépare croyances, organisations et mandats.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une compétence publique contraignante née de l'adhésion au récit.</text>
+      <feedback format="markdown">
+        <text>La reconnaissance sociale n'attribue pas ce mandat.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Carte des dépendances</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un service est autorisé par un conseil, conçu par une équipe et annoncé par une association. Quelle carte révèle les dépendances ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP201-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Relier les trois organisations avec des flèches identiques sans fonction indiquée.</text>
+      <feedback format="markdown">
+        <text>Cette carte ne permet pas de qualifier les dépendances.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Classer les acteurs par popularité publique sans décrire les transmissions.</text>
+      <feedback format="markdown">
+        <text>La popularité ne précise pas le rôle de chacun.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Annoter les liens par autorisation, conception et diffusion, puis tester l'absence de chaque fonction.</text>
+      <feedback format="markdown">
+        <text>La nature de chaque relation explique ses effets possibles.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Légitimité et mandat</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une initiative bénévole rassemble de nombreux soutiens pour aménager un espace. Peut-elle engager une dépense publique par ce seul soutien ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP201-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Non, la popularité renseigne sur la mobilisation mais l'autorité de dépense doit être identifiée.</text>
+      <feedback format="markdown">
+        <text>Les fondements de la légitimité et du mandat se distinguent.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Oui, parce qu'une mobilisation suffit à transférer le mandat.</text>
+      <feedback format="markdown">
+        <text>Le soutien n'établit pas cette compétence.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Non, et il faut ignorer le besoin exprimé.</text>
+      <feedback format="markdown">
+        <text>L'absence de mandat de dépense n'annule pas l'utilité de la contribution.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

@@ -1,0 +1,2568 @@
+{
+  "schema": "uckk.associations.competences.differees.fr.v1",
+  "cadre": "UCKK-COMP-FR-V1",
+  "decision": "Aucune association native tant que le cadre est masqué. Ne pas appliquer ce plan par SQL.",
+  "bilan": {
+    "cours": 213,
+    "devoirs": 213,
+    "total": 426
+  },
+  "associations": [
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC101-C01",
+      "code_cours": "UCKK-TC101",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC101-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC101-C02",
+      "code_cours": "UCKK-TC101",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC101-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC101-C03",
+      "code_cours": "UCKK-TC101",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC101-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC102-C01",
+      "code_cours": "UCKK-TC102",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC102-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC102-C02",
+      "code_cours": "UCKK-TC102",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC102-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC102-C03",
+      "code_cours": "UCKK-TC102",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC102-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC103-C01",
+      "code_cours": "UCKK-TC103",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC103-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC103-C02",
+      "code_cours": "UCKK-TC103",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC103-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC103-C03",
+      "code_cours": "UCKK-TC103",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC103-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC104-C01",
+      "code_cours": "UCKK-TC104",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC104-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC104-C02",
+      "code_cours": "UCKK-TC104",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC104-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC104-C03",
+      "code_cours": "UCKK-TC104",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC104-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC105-C01",
+      "code_cours": "UCKK-TC105",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC105-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC105-C02",
+      "code_cours": "UCKK-TC105",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC105-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC105-C03",
+      "code_cours": "UCKK-TC105",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC105-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC106-C01",
+      "code_cours": "UCKK-TC106",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC106-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC106-C02",
+      "code_cours": "UCKK-TC106",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC106-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC106-C03",
+      "code_cours": "UCKK-TC106",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC106-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC107-C01",
+      "code_cours": "UCKK-TC107",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC107-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC107-C02",
+      "code_cours": "UCKK-TC107",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC107-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC107-C03",
+      "code_cours": "UCKK-TC107",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC107-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC108-C01",
+      "code_cours": "UCKK-TC108",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC108-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC108-C02",
+      "code_cours": "UCKK-TC108",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC108-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC108-C03",
+      "code_cours": "UCKK-TC108",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC108-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC109-C01",
+      "code_cours": "UCKK-TC109",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC109-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC109-C02",
+      "code_cours": "UCKK-TC109",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC109-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC109-C03",
+      "code_cours": "UCKK-TC109",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC109-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC110-C01",
+      "code_cours": "UCKK-TC110",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC110-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC110-C02",
+      "code_cours": "UCKK-TC110",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC110-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-TC110-C03",
+      "code_cours": "UCKK-TC110",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-TC110-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS101-C01",
+      "code_cours": "UCKK-GJS101",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS101-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS101-C02",
+      "code_cours": "UCKK-GJS101",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS101-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS101-C03",
+      "code_cours": "UCKK-GJS101",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS101-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS102-C01",
+      "code_cours": "UCKK-GJS102",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS102-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS102-C02",
+      "code_cours": "UCKK-GJS102",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS102-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS102-C03",
+      "code_cours": "UCKK-GJS102",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS102-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS103-C01",
+      "code_cours": "UCKK-GJS103",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS103-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS103-C02",
+      "code_cours": "UCKK-GJS103",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS103-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS103-C03",
+      "code_cours": "UCKK-GJS103",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS103-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS104-C01",
+      "code_cours": "UCKK-GJS104",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS104-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS104-C02",
+      "code_cours": "UCKK-GJS104",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS104-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS104-C03",
+      "code_cours": "UCKK-GJS104",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS104-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS105-C01",
+      "code_cours": "UCKK-GJS105",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS105-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS105-C02",
+      "code_cours": "UCKK-GJS105",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS105-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS105-C03",
+      "code_cours": "UCKK-GJS105",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS105-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS106-C01",
+      "code_cours": "UCKK-GJS106",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS106-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS106-C02",
+      "code_cours": "UCKK-GJS106",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS106-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS106-C03",
+      "code_cours": "UCKK-GJS106",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS106-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS107-C01",
+      "code_cours": "UCKK-GJS107",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS107-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS107-C02",
+      "code_cours": "UCKK-GJS107",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS107-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS107-C03",
+      "code_cours": "UCKK-GJS107",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS107-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS108-C01",
+      "code_cours": "UCKK-GJS108",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS108-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS108-C02",
+      "code_cours": "UCKK-GJS108",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS108-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-GJS108-C03",
+      "code_cours": "UCKK-GJS108",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-GJS108-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP201-C01",
+      "code_cours": "UCKK-SP201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP201-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP201-C02",
+      "code_cours": "UCKK-SP201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP201-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP201-C03",
+      "code_cours": "UCKK-SP201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP201-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP202-C01",
+      "code_cours": "UCKK-SP202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP202-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP202-C02",
+      "code_cours": "UCKK-SP202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP202-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP202-C03",
+      "code_cours": "UCKK-SP202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP202-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP203-C01",
+      "code_cours": "UCKK-SP203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP203-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP203-C02",
+      "code_cours": "UCKK-SP203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP203-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP203-C03",
+      "code_cours": "UCKK-SP203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP203-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP204-C01",
+      "code_cours": "UCKK-SP204",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP204-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP204-C02",
+      "code_cours": "UCKK-SP204",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP204-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP204-C03",
+      "code_cours": "UCKK-SP204",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP204-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP205-C01",
+      "code_cours": "UCKK-SP205",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP205-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP205-C02",
+      "code_cours": "UCKK-SP205",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP205-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP205-C03",
+      "code_cours": "UCKK-SP205",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP205-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP206-C01",
+      "code_cours": "UCKK-SP206",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP206-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP206-C02",
+      "code_cours": "UCKK-SP206",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP206-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP206-C03",
+      "code_cours": "UCKK-SP206",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP206-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP207-C01",
+      "code_cours": "UCKK-SP207",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP207-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP207-C02",
+      "code_cours": "UCKK-SP207",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP207-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP207-C03",
+      "code_cours": "UCKK-SP207",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP207-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP251-C01",
+      "code_cours": "UCKK-SP251",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP251-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP251-C02",
+      "code_cours": "UCKK-SP251",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP251-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP251-C03",
+      "code_cours": "UCKK-SP251",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP251-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP252-C01",
+      "code_cours": "UCKK-SP252",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP252-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP252-C02",
+      "code_cours": "UCKK-SP252",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP252-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP252-C03",
+      "code_cours": "UCKK-SP252",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP252-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP253-C01",
+      "code_cours": "UCKK-SP253",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP253-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP253-C02",
+      "code_cours": "UCKK-SP253",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP253-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP253-C03",
+      "code_cours": "UCKK-SP253",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP253-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP254-C01",
+      "code_cours": "UCKK-SP254",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP254-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP254-C02",
+      "code_cours": "UCKK-SP254",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP254-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP254-C03",
+      "code_cours": "UCKK-SP254",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP254-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP399-C01",
+      "code_cours": "UCKK-SP399",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP399-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP399-C02",
+      "code_cours": "UCKK-SP399",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP399-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-SP399-C03",
+      "code_cours": "UCKK-SP399",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-SP399-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-EC201-C01",
+      "code_cours": "UCKK-EC201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-EC201-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-EC201-C02",
+      "code_cours": "UCKK-EC201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-EC201-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-EC201-C03",
+      "code_cours": "UCKK-EC201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-EC201-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-EC202-C01",
+      "code_cours": "UCKK-EC202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-EC202-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-EC202-C02",
+      "code_cours": "UCKK-EC202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-EC202-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-EC202-C03",
+      "code_cours": "UCKK-EC202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-EC202-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-EC203-C01",
+      "code_cours": "UCKK-EC203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-EC203-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-EC203-C02",
+      "code_cours": "UCKK-EC203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-EC203-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-EC203-C03",
+      "code_cours": "UCKK-EC203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-EC203-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-EC251-C01",
+      "code_cours": "UCKK-EC251",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-EC251-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-EC251-C02",
+      "code_cours": "UCKK-EC251",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-EC251-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-EC251-C03",
+      "code_cours": "UCKK-EC251",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-EC251-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-IS201-C01",
+      "code_cours": "UCKK-IS201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-IS201-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-IS201-C02",
+      "code_cours": "UCKK-IS201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-IS201-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-IS201-C03",
+      "code_cours": "UCKK-IS201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-IS201-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-IS202-C01",
+      "code_cours": "UCKK-IS202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-IS202-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-IS202-C02",
+      "code_cours": "UCKK-IS202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-IS202-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-IS202-C03",
+      "code_cours": "UCKK-IS202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-IS202-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-IS203-C01",
+      "code_cours": "UCKK-IS203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-IS203-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-IS203-C02",
+      "code_cours": "UCKK-IS203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-IS203-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-IS203-C03",
+      "code_cours": "UCKK-IS203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-IS203-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA101-C01",
+      "code_cours": "UCKK-KOA101",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA101-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA101-C02",
+      "code_cours": "UCKK-KOA101",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA101-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA101-C03",
+      "code_cours": "UCKK-KOA101",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA101-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA102-C01",
+      "code_cours": "UCKK-KOA102",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA102-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA102-C02",
+      "code_cours": "UCKK-KOA102",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA102-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA102-C03",
+      "code_cours": "UCKK-KOA102",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA102-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA103-C01",
+      "code_cours": "UCKK-KOA103",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA103-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA103-C02",
+      "code_cours": "UCKK-KOA103",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA103-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA103-C03",
+      "code_cours": "UCKK-KOA103",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA103-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA104-C01",
+      "code_cours": "UCKK-KOA104",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA104-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA104-C02",
+      "code_cours": "UCKK-KOA104",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA104-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA104-C03",
+      "code_cours": "UCKK-KOA104",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA104-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA105-C01",
+      "code_cours": "UCKK-KOA105",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA105-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA105-C02",
+      "code_cours": "UCKK-KOA105",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA105-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA105-C03",
+      "code_cours": "UCKK-KOA105",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA105-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA201-C01",
+      "code_cours": "UCKK-KOA201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA201-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA201-C02",
+      "code_cours": "UCKK-KOA201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA201-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA201-C03",
+      "code_cours": "UCKK-KOA201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA201-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA202-C01",
+      "code_cours": "UCKK-KOA202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA202-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA202-C02",
+      "code_cours": "UCKK-KOA202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA202-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA202-C03",
+      "code_cours": "UCKK-KOA202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA202-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA203-C01",
+      "code_cours": "UCKK-KOA203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA203-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA203-C02",
+      "code_cours": "UCKK-KOA203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA203-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA203-C03",
+      "code_cours": "UCKK-KOA203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA203-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA204-C01",
+      "code_cours": "UCKK-KOA204",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA204-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA204-C02",
+      "code_cours": "UCKK-KOA204",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA204-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA204-C03",
+      "code_cours": "UCKK-KOA204",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA204-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA205-C01",
+      "code_cours": "UCKK-KOA205",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA205-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA205-C02",
+      "code_cours": "UCKK-KOA205",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA205-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA205-C03",
+      "code_cours": "UCKK-KOA205",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA205-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA206-C01",
+      "code_cours": "UCKK-KOA206",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA206-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA206-C02",
+      "code_cours": "UCKK-KOA206",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA206-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA206-C03",
+      "code_cours": "UCKK-KOA206",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA206-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA207-C01",
+      "code_cours": "UCKK-KOA207",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA207-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA207-C02",
+      "code_cours": "UCKK-KOA207",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA207-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA207-C03",
+      "code_cours": "UCKK-KOA207",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA207-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA208-C01",
+      "code_cours": "UCKK-KOA208",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA208-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA208-C02",
+      "code_cours": "UCKK-KOA208",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA208-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA208-C03",
+      "code_cours": "UCKK-KOA208",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA208-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA209-C01",
+      "code_cours": "UCKK-KOA209",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA209-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA209-C02",
+      "code_cours": "UCKK-KOA209",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA209-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA209-C03",
+      "code_cours": "UCKK-KOA209",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA209-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA210-C01",
+      "code_cours": "UCKK-KOA210",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA210-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA210-C02",
+      "code_cours": "UCKK-KOA210",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA210-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA210-C03",
+      "code_cours": "UCKK-KOA210",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA210-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA211-C01",
+      "code_cours": "UCKK-KOA211",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA211-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA211-C02",
+      "code_cours": "UCKK-KOA211",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA211-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA211-C03",
+      "code_cours": "UCKK-KOA211",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA211-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA301-C01",
+      "code_cours": "UCKK-KOA301",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA301-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA301-C02",
+      "code_cours": "UCKK-KOA301",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA301-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA301-C03",
+      "code_cours": "UCKK-KOA301",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA301-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA302-C01",
+      "code_cours": "UCKK-KOA302",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA302-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA302-C02",
+      "code_cours": "UCKK-KOA302",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA302-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA302-C03",
+      "code_cours": "UCKK-KOA302",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA302-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA303-C01",
+      "code_cours": "UCKK-KOA303",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA303-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA303-C02",
+      "code_cours": "UCKK-KOA303",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA303-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA303-C03",
+      "code_cours": "UCKK-KOA303",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA303-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA304-C01",
+      "code_cours": "UCKK-KOA304",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA304-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA304-C02",
+      "code_cours": "UCKK-KOA304",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA304-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA304-C03",
+      "code_cours": "UCKK-KOA304",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA304-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA305-C01",
+      "code_cours": "UCKK-KOA305",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA305-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA305-C02",
+      "code_cours": "UCKK-KOA305",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA305-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA305-C03",
+      "code_cours": "UCKK-KOA305",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA305-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA306-C01",
+      "code_cours": "UCKK-KOA306",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA306-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA306-C02",
+      "code_cours": "UCKK-KOA306",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA306-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA306-C03",
+      "code_cours": "UCKK-KOA306",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA306-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA307-C01",
+      "code_cours": "UCKK-KOA307",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA307-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA307-C02",
+      "code_cours": "UCKK-KOA307",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA307-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA307-C03",
+      "code_cours": "UCKK-KOA307",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA307-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA308-C01",
+      "code_cours": "UCKK-KOA308",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA308-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA308-C02",
+      "code_cours": "UCKK-KOA308",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA308-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA308-C03",
+      "code_cours": "UCKK-KOA308",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA308-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA309-C01",
+      "code_cours": "UCKK-KOA309",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA309-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA309-C02",
+      "code_cours": "UCKK-KOA309",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA309-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA309-C03",
+      "code_cours": "UCKK-KOA309",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA309-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA399-C01",
+      "code_cours": "UCKK-KOA399",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA399-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA399-C02",
+      "code_cours": "UCKK-KOA399",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA399-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-KOA399-C03",
+      "code_cours": "UCKK-KOA399",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-KOA399-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS201-C01",
+      "code_cours": "UCKK-AS201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS201-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS201-C02",
+      "code_cours": "UCKK-AS201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS201-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS201-C03",
+      "code_cours": "UCKK-AS201",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS201-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS202-C01",
+      "code_cours": "UCKK-AS202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS202-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS202-C02",
+      "code_cours": "UCKK-AS202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS202-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS202-C03",
+      "code_cours": "UCKK-AS202",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS202-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS203-C01",
+      "code_cours": "UCKK-AS203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS203-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS203-C02",
+      "code_cours": "UCKK-AS203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS203-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS203-C03",
+      "code_cours": "UCKK-AS203",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS203-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS204-C01",
+      "code_cours": "UCKK-AS204",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS204-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS204-C02",
+      "code_cours": "UCKK-AS204",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS204-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS204-C03",
+      "code_cours": "UCKK-AS204",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS204-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS205-C01",
+      "code_cours": "UCKK-AS205",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS205-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS205-C02",
+      "code_cours": "UCKK-AS205",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS205-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS205-C03",
+      "code_cours": "UCKK-AS205",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS205-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS206-C01",
+      "code_cours": "UCKK-AS206",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS206-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS206-C02",
+      "code_cours": "UCKK-AS206",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS206-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS206-C03",
+      "code_cours": "UCKK-AS206",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS206-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS251-C01",
+      "code_cours": "UCKK-AS251",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS251-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS251-C02",
+      "code_cours": "UCKK-AS251",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS251-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS251-C03",
+      "code_cours": "UCKK-AS251",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS251-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS252-C01",
+      "code_cours": "UCKK-AS252",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS252-FORMATIF",
+      "type_devoir": "FORMATIF",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS252-C02",
+      "code_cours": "UCKK-AS252",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS252-INTEGRATEUR",
+      "type_devoir": "INTEGRATEUR",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    },
+    {
+      "competence": "UCKK-COMP-FR-V1-UCKK-AS252-C03",
+      "code_cours": "UCKK-AS252",
+      "idnumber_devoir": "UCKK-V2-ACT-UCKK-AS252-FINAL",
+      "type_devoir": "FINAL",
+      "associations": [
+        "cours",
+        "activité"
+      ],
+      "regle_automatique": 0,
+      "etat": "differee_cadre_masque"
+    }
+  ]
+}

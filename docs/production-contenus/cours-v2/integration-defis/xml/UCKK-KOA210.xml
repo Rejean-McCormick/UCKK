@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Condition de passage</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une procédure documentaire reçoit un artefact rédigé mais sans qualification de diffusion. Quelle transition modéliser ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA210-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Interdire toute préparation avant une autorisation générale de publication.</text>
+      <feedback format="markdown">
+        <text>Cette approche confond les conditions propres aux différentes transitions.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Publier puisque le document a franchi l’étape de rédaction.</text>
+      <feedback format="markdown">
+        <text>Rédaction et admission publique obéissent à des conditions différentes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Autoriser la préparation ou la revue locale ; bloquer la diffusion non qualifiée.</text>
+      <feedback format="markdown">
+        <text>Les étapes ont des preuves et autorisations distinctes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Reprise ou nouvelle intention</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un traitement est relancé sous la même clé, mais sa nouvelle entrée change substantiellement le contenu. Quelle suite prévoir ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA210-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Appliquer le nouveau contenu comme une répétition idempotente.</text>
+      <feedback format="markdown">
+        <text>Le changement d’intention ne peut pas être assimilé au même effet.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Détecter un conflit et demander sa résolution, plutôt que traiter la relance comme identique.</text>
+      <feedback format="markdown">
+        <text>La reprise préserve l’identité de l’intention ; une entrée divergente exige examen.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Créer automatiquement une seconde conséquence pour la même clé.</text>
+      <feedback format="markdown">
+        <text>Cela peut dupliquer les effets et perdre la trace du conflit.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Succès terminal</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une requête de publication a reçu une notification de réception. Que vérifier avant clôture réussie ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA210-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>La présence d’un message de notification, quel que soit son statut.</text>
+      <feedback format="markdown">
+        <text>Une notification peut ne décrire qu’un état intermédiaire.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>L’effet observé chez le propriétaire, son reçu terminal et les incidents non réconciliés.</text>
+      <feedback format="markdown">
+        <text>Réception et réalisation sont des états distincts.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La rapidité avec laquelle le message est arrivé.</text>
+      <feedback format="markdown">
+        <text>Le délai d’arrivée ne confirme pas la publication.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Droit par transition</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un auteur a le droit de soumettre une rédaction à une revue locale. La prochaine étape du diagramme est la diffusion. Quelle règle appliquer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA210-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Accorder le droit de diffuser dès que le flux a franchi la première transition.</text>
+      <feedback format="markdown">
+        <text>Le passage d’une étape ne vaut pas habilitation pour la suivante.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Examiner l’autorisation et les preuves spécifiques à la diffusion.</text>
+      <feedback format="markdown">
+        <text>La proximité des étapes ne confère pas automatiquement les droits requis.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Déduire le droit de diffuser du droit de soumettre.</text>
+      <feedback format="markdown">
+        <text>Les deux actions visent des effets différents.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Lien causal</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux événements portent le même identifiant de dossier et apparaissent successivement. Quelle conclusion peut-on poser ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA210-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Ils sont corrélés au dossier ; une causalité exige des éléments supplémentaires.</text>
+      <feedback format="markdown">
+        <text>La corrélation et la chronologie ne démontrent pas à elles seules un déclenchement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le premier événement a nécessairement causé le second.</text>
+      <feedback format="markdown">
+        <text>Une succession temporelle n’établit pas ce lien.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le second est nécessairement un reçu terminal du premier.</text>
+      <feedback format="markdown">
+        <text>Le type de réponse ne se déduit pas de l’identifiant partagé.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

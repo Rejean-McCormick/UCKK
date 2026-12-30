@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Décrire une demande publique</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Transformer « aide requise » en demande exploitable pour une bibliothèque fictive.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA205-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** préciser l'objet, le résultat attendu, la portée, le délai proposé et les conditions de participation. Une demande compréhensible doit aussi indiquer comment poser une question et renoncer sans laisser croire à un engagement automatique. Ne pas rendre publics des renseignements étrangers au besoin.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Identifier le propriétaire de l'état</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Associer état civique, tâches opérationnelles, reconnaissance de connaissance et état actif du runtime à leurs propriétaires respectifs.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA205-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** état civique, Konnaxion ; tâches opérationnelles, Orgo ; reconnaissance de connaissance, système épistémique Kristal selon ses règles ; état actif du Runtime Pack dans les contrats décrits, kristal_runtime. Cette carte n'atteste aucune installation. Une lecture d'état doit rester reliée à sa source.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Comparer deux lectures</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une contribution récente possède un résultat utile mais deux consultations ; une ancienne, cinquante. Quel classement répond à une recherche ciblée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA205-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** comparer d'abord la pertinence pour le besoin exprimé, puis présenter éventuellement une lecture indépendante de popularité. Les compteurs ne mesurent ni vérité ni mandat. Indiquer la date et les critères retenus pour que l'utilisateur puisse reproduire et contester la comparaison.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Écrire trois états distincts</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un participant souhaite utiliser une ressource pédagogique locale. Proposer trois messages successifs.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA205-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** « sélection souhaitée enregistrée », « état local vérifié selon le propriétaire », « ressource disponible : effet confirmé ». Un message d'échec ou d'inconnu doit remplacer le dernier si la preuve fait défaut. Aucun de ces libellés n'est présenté comme texte réel de l'application.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Créer une projection</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Comment exploiter une décision fictive pour faire apprendre à un groupe sans transférer l'autorité ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA205-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** produire un extrait pédagogique avec question, options, raisons, limites et référence à la version. Les participants peuvent discuter l'exemple et exercer leur raisonnement ; ils ne peuvent pas modifier la décision source. Préserver la distinction entre retour d'apprentissage et contestation soumise à l'instance compétente.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Gérer une absence de réponse</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une contribution est déposée, mais sa réception n'est pas confirmée. Quel statut montrer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA205-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** afficher l'incertitude de réception et préciser la prochaine action raisonnable de vérification. Ne pas annoncer acceptation ou refus. Une nouvelle tentative doit être évaluée selon les règles de l'environnement concerné ; l'atelier ne fixe pas un mécanisme technique non documenté.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Contrôler la visibilité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le critère unique « nombre de consultations » défavorise une contribution de niche. Proposer un contrôle.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA205-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** tester une recherche par contexte sur le même corpus fictif, conserver la lecture de visibilité séparée et expliquer les résultats. Prévoir un moyen de signaler une omission ou de corriger une description, sans garantir une place privilégiée à un auteur.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Rendre le rôle explicite</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un participant propose une méthode retenue par un collectif. Devient-il automatiquement responsable de son exécution ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA205-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non. Il faut une attribution, un périmètre, des conditions d'exécution et un suivi par les rôles compétents. L'auteur peut accepter, refuser ou contribuer autrement. La sélection d'une méthode ne transfère pas ses responsabilités opérationnelles.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Qualifier une source</text>
+    </name>
+    <questiontext format="markdown">
+      <text>R-085 est-elle un contrat technique qui permet d'inventer une route entre les composants ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA205-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non, elle décrit une couche conceptuelle et pédagogique. Elle fournit des fonctions et distinctions utiles pour la maquette. Toute intégration technique exige un contrat adopté et une qualification précise. Signaler les hypothèses au lieu de les appeler fonctionnalités disponibles.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Concevoir une mesure d'utilité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Quatre lecteurs fictifs comprennent une demande ; deux ne distinguent pas recommandation et décision. Que changer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA205-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** observer le passage où se crée la confusion, ajouter une étiquette d'autorité et un renvoi vers le dossier de décision, puis refaire la même tâche. La question n'est pas seulement d'augmenter le clic sur le bouton, mais de vérifier la compréhension des conséquences.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

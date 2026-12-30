@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Transition et état clinique</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un service fictif transmet administrativement une demande d'information. Quelle formulation évite une inférence clinique ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS251-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>« Demande transmise ; confirmation de réception en attente. »</text>
+      <feedback format="markdown">
+        <text>Elle décrit un événement et son incertitude sans conclure sur la santé.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>« Transmission réussie ; état clinique amélioré. »</text>
+      <feedback format="markdown">
+        <text>Le passage administratif ne démontre aucun résultat clinique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>« Responsable destinataire informé ; problème clinique résolu. »</text>
+      <feedback format="markdown">
+        <text>La réception éventuelle ne signifie pas résolution.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Responsabilité et continuité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Dans un parcours synthétique, la première équipe indique « transmis » mais la seconde n'a pas confirmé. Que consigner ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS251-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Clôture du parcours, puisque l'équipe initiale a réalisé son action.</text>
+      <feedback format="markdown">
+        <text>La clôture locale ne prouve pas la continuité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Envoi daté, rôle attendu, confirmation manquante et suivi à attribuer.</text>
+      <feedback format="markdown">
+        <text>Le registre distingue transmission et réception effective.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Réception validée à la date d'envoi.</text>
+      <feedback format="markdown">
+        <text>Ces deux événements ne sont pas interchangeables.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Retour d'expérience</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Plusieurs transmissions n'ont pas de confirmation. Quelle première analyse est légitime ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS251-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Désigner le dernier intervenant comme responsable des complications.</text>
+      <feedback format="markdown">
+        <text>L'absence de confirmation ne prouve pas cette causalité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conclure que les confirmations ne servent plus puisqu'elles manquent souvent.</text>
+      <feedback format="markdown">
+        <text>La fréquence d'une rupture n'abolit pas sa fonction.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Décrire les faits et rechercher les causes organisationnelles possibles sans imputer automatiquement une faute ou un dommage.</text>
+      <feedback format="markdown">
+        <text>Le retour part des traces et maintient les hypothèses ouvertes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Événement ou résultat</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un service de prêt fictif envoie une réponse à une demande de matériel. Quel état distingue correctement le parcours ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS251-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Réponse envoyée ; satisfaction du besoin à vérifier.</text>
+      <feedback format="markdown">
+        <text>Le résultat pour la personne n'est pas identique à l'acte administratif.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Besoin satisfait à l'envoi de la réponse.</text>
+      <feedback format="markdown">
+        <text>La réponse ne garantit ni compréhension ni adéquation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Dossier jamais traité avant une confirmation du demandeur.</text>
+      <feedback format="markdown">
+        <text>Le traitement réalisé reste un événement observable.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Indicateur institutionnel</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une équipe veut vérifier si les responsabilités sont lisibles sur dix demandes synthétiques. Quel indicateur répond le mieux à la question ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS251-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Nombre total de messages produits par les équipes.</text>
+      <feedback format="markdown">
+        <text>Le volume de messages ne définit pas la lisibilité du mandat.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Part des demandes attribuées à un rôle identifiable, avec traitement des cas sans responsable.</text>
+      <feedback format="markdown">
+        <text>Cela mesure le mécanisme organisationnel étudié.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Nombre de demandes arrivées sur une période.</text>
+      <feedback format="markdown">
+        <text>L'arrivée ne dit rien de l'attribution.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

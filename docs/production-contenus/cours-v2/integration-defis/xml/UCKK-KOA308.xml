@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Carte des responsabilités</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un parcours transforme une affirmation à examiner en décision civique puis déclenche un travail. Quel partage reflète l’architecture étudiée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA308-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le domaine responsable de la présentation devient propriétaire des trois objets.</text>
+      <feedback format="markdown">
+        <text>L’affichage ne confère pas la responsabilité des états.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un même domaine possède toutes les assertions, décisions et tâches dès qu’elles sont liées.</text>
+      <feedback format="markdown">
+        <text>Un lien ne fusionne pas les propriétaires logiques.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Kristal porte les assertions, Konnaxion l’état civique et Orgo le dossier opérationnel.</text>
+      <feedback format="markdown">
+        <text>Les trois objets ont des responsabilités distinctes malgré leurs références communes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Présentation et transition</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une interface composée présente l’état d’activation d’un paquet. Quel contrôle reste nécessaire avant une action privilégiée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA308-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Utiliser directement le droit d’accès à la page pour activer le paquet.</text>
+      <feedback format="markdown">
+        <text>Consulter une représentation ne signifie pas pouvoir modifier l’état.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Confier l’activation au composant de présentation puisqu’il connaît le statut.</text>
+      <feedback format="markdown">
+        <text>La connaissance d’un statut ne donne pas le droit de le changer.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Identifier le domaine habilité et vérifier ses conditions pour la transition précise.</text>
+      <feedback format="markdown">
+        <text>Présentation, activation et opérations privilégiées ont des responsabilités distinctes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Cycles coopérants</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une décision civique est bien finalisée, mais un dossier de travail associé n’a pas encore été validé par son responsable. Quel état afficher ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA308-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>La décision civique devient non valide tant que le travail manque.</text>
+      <feedback format="markdown">
+        <text>L’état opérationnel n’annule pas automatiquement la décision civique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Les deux objets sont clôturés puisque la décision initiale est finalisée.</text>
+      <feedback format="markdown">
+        <text>Une décision en amont ne clôt pas les activités opérationnelles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Décision finalisée ; travail à traiter et à vérifier selon son propre cycle.</text>
+      <feedback format="markdown">
+        <text>Les états des domaines ne sont pas synchrones par définition.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Vue d’architecture</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un schéma de composants montre des connexions mais pas qui peut modifier une donnée. Quel complément est indispensable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA308-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Des vues des responsabilités, dépendances et transitions des objets.</text>
+      <feedback format="markdown">
+        <text>Ces vues rendent explicites les autorités, consommateurs et changements possibles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le seul inventaire des noms des composants.</text>
+      <feedback format="markdown">
+        <text>Un inventaire ne montre ni admission ni propriété des transitions.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un dessin plus détaillé de la forme des interfaces.</text>
+      <feedback format="markdown">
+        <text>L’apparence ne révèle pas la responsabilité des états.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Remplacement d’un composant</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un espace de présentation doit être remplacé. Qu’est-ce qui distingue cette substitution de celle du propriétaire d’état ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA308-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le changement de propriétaire se résume à modifier la mise en page.</text>
+      <feedback format="markdown">
+        <text>Il implique de préserver et transférer les états dans des conditions explicites.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Toute substitution entraîne automatiquement un nouveau propriétaire logique.</text>
+      <feedback format="markdown">
+        <text>La responsabilité ne se déduit pas de l’emplacement d’affichage.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La présentation peut reconstruire des vues sous les politiques existantes ; remplacer un propriétaire exige une migration et une décision autorisées.</text>
+      <feedback format="markdown">
+        <text>Le remplacement d’un rendu ne doit pas transférer les mutations d’état.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

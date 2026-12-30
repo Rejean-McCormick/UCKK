@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Vérification nécessaire</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un parcours de demande comprend une vérification de trente minutes. Quelle démarche faut-il adopter avant de proposer de la supprimer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC103-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Identifier son résultat, sa fonction, les risques qu'elle réduit et les conséquences d'une autre procédure.</text>
+      <feedback format="markdown">
+        <text>Une étape longue n'est une perte qu'après examen de sa fonction.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Supprimer la vérification parce que c'est la plus longue.</text>
+      <feedback format="markdown">
+        <text>La durée ne suffit pas à juger son utilité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La conserver parce que la procédure existe déjà.</text>
+      <feedback format="markdown">
+        <text>L'existence d'une règle ne démontre pas son efficacité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Coût complet</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un suivi fictif passe de 8 minutes usager et 7 agent à 3 minutes usager et 9 agent. Quel gain total par dossier ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC103-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>5 personnes-minutes.</text>
+      <feedback format="markdown">
+        <text>C'est le seul gain de l'usager, sans charge supplémentaire de l'agent.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>2 personnes-minutes.</text>
+      <feedback format="markdown">
+        <text>C'est l'augmentation chez l'agent, non le gain global.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>3 personnes-minutes.</text>
+      <feedback format="markdown">
+        <text>Le coût passe de 15 à 12 personnes-minutes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Dossiers invisibles</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Après une réforme, le délai moyen des seuls dossiers clôturés baisse, mais les dossiers ouverts augmentent. Quel complément est nécessaire ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC103-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Comparer le nombre d'agents sans renseigner les dossiers.</text>
+      <feedback format="markdown">
+        <text>L'effectif ne décrit pas la durée réelle des parcours.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Mesurer aussi l'âge et le nombre des dossiers encore ouverts selon les mêmes définitions.</text>
+      <feedback format="markdown">
+        <text>Cela limite le biais qui exclut les dossiers difficiles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Publier uniquement le nouveau délai moyen.</text>
+      <feedback format="markdown">
+        <text>La proportion de dossiers non clôturés reste occultée.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Essai réversible</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une équipe propose de supprimer une ressaisie. Quel protocole teste l'effet sans l'attribuer d'avance à la réforme ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC103-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Comparer un essai limité et la situation précédente avec critères stables, puis vérifier les écarts.</text>
+      <feedback format="markdown">
+        <text>Les définitions communes rendent les observations comparables.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Compter seulement les personnes favorables à la mesure.</text>
+      <feedback format="markdown">
+        <text>L'adhésion ne mesure pas son effet opérationnel.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Généraliser immédiatement et mesurer plus tard.</text>
+      <feedback format="markdown">
+        <text>Cette démarche limite la réversibilité et le contrôle initial.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Rapport probant</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un audit a mesuré 40 heures de traitement et estimé 16 heures d'économies possibles. Comment rédiger la synthèse ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC103-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Présenter 16 heures comme économie déjà réalisée.</text>
+      <feedback format="markdown">
+        <text>L'estimation n'est pas un résultat observé.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Soustraire 16 heures du registre officiel.</text>
+      <feedback format="markdown">
+        <text>Le registre ne doit pas être corrigé par une hypothèse.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Distinguer mesure de 40 heures, estimation de 16 heures et hypothèses de calcul.</text>
+      <feedback format="markdown">
+        <text>Les deux nombres ont des statuts de preuve différents.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

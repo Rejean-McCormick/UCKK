@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Refus ciblé</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un paquet incomplet échoue au contrôle obligatoire d’activation. Un guide local vérifié reste utilisable. Quelle réponse convient ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA304-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Activer le paquet afin de préserver la continuité.</text>
+      <feedback format="markdown">
+        <text>Poursuivre une activation non vérifiée menace l’intégrité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Bloquer l’activation du paquet tout en maintenant les lectures sûres de l’état antérieur.</text>
+      <feedback format="markdown">
+        <text>Le refus cible l’opération non admissible, plutôt que tous les usages locaux.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Désactiver toutes les activités locales, y compris la consultation sûre.</text>
+      <feedback format="markdown">
+        <text>Un refus global supprimerait une autonomie qui reste qualifiée.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Transformation reproductible</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un total a été calculé hors ligne à partir d’un tableau modifié dont la version reste inconnue. Peut-on comparer solidement ce résultat à un autre ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA304-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Oui, dès lors que les résultats numériques se ressemblent.</text>
+      <feedback format="markdown">
+        <text>La ressemblance des sorties n’identifie pas les entrées.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Oui, pourvu qu’un même nom de fichier soit utilisé.</text>
+      <feedback format="markdown">
+        <text>Le nom de fichier ne garantit pas un état logique identique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Pas avant d’identifier les entrées exactes, la transformation, ses paramètres et ses conditions.</text>
+      <feedback format="markdown">
+        <text>La provenance de la dérivation rend la comparaison reproductible.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Capacité de sortie</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un contrat permet de quitter un service, mais aucun essai d’export et de reprise n’a été mené. Quel audit complète ce droit ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA304-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Mesurer uniquement la date depuis laquelle le fournisseur est utilisé.</text>
+      <feedback format="markdown">
+        <text>L’ancienneté ne garantit pas une possibilité de remplacement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Tester formats récupérables, dépendances, maintien d’identité, compétences et coûts de reprise.</text>
+      <feedback format="markdown">
+        <text>La souveraineté numérique se mesure par une capacité effective, non seulement contractuelle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Comparer le nombre de pages du contrat de service.</text>
+      <feedback format="markdown">
+        <text>La taille du contrat ne renseigne pas sur la faisabilité matérielle.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Fonctions hors ligne</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une liaison est interrompue : l’utilisateur veut consulter un guide vérifié, formuler une observation locale et activer une nouvelle version non contrôlée. Quel traitement est cohérent ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA304-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Interdire les trois actions parce que la liaison est interrompue.</text>
+      <feedback format="markdown">
+        <text>Des activités locales sûres peuvent demeurer possibles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Consulter le guide avec son âge, conserver l’observation en attente et bloquer l’activation non qualifiée.</text>
+      <feedback format="markdown">
+        <text>Les preuves et conséquences diffèrent selon la fonction.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Autoriser les trois actions sans distinction parce que l’utilisateur travaille localement.</text>
+      <feedback format="markdown">
+        <text>Le fonctionnement local ne dispense pas de contrôler une activation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Réconciliation après coupure</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux nœuds produisent des observations différentes pendant une interruption. Comment préparer leur réconciliation ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA304-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Conserver contextes, versions, provenances et statuts, puis soumettre les écarts au propriétaire.</text>
+      <feedback format="markdown">
+        <text>Ces éléments permettent de discerner faits distincts, alternatives ou doublons.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Retenir uniquement l’observation horodatée la plus récente.</text>
+      <feedback format="markdown">
+        <text>Les calendriers et contextes peuvent rendre cet ordre trompeur.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Fusionner immédiatement les observations avec un statut reconnu.</text>
+      <feedback format="markdown">
+        <text>La réunification technique ne constitue pas une décision du propriétaire.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

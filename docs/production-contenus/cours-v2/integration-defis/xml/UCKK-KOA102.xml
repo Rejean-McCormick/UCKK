@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Audit de pouvoir</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une plateforme permet à un administrateur de déclasser certaines contributions. Quel objet ajouter à un audit sociotechnique ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA102-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Les personnes habilitées à changer les règles, leurs motifs et leurs contrôles.</text>
+      <feedback format="markdown">
+        <text>Le classement donne une capacité d’influence dont l’attribution doit être examinée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Seulement les paramètres graphiques du classement.</text>
+      <feedback format="markdown">
+        <text>Le rendu ne suffit pas à caractériser les décisions effectuées.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Seulement le délai de traitement des classements.</text>
+      <feedback format="markdown">
+        <text>Le délai ne révèle pas qui peut exercer la capacité ni la contester.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Cumul de leviers</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Trois services distincts dépendent de la même personne pour l’accès, le classement et la distribution. Que rechercher en priorité ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA102-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Le cumul des leviers, leurs dépendances et les possibilités de révocation.</text>
+      <feedback format="markdown">
+        <text>Une séparation visible des services ne garantit pas une séparation effective du pouvoir.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre total de services, comme mesure d’indépendance.</text>
+      <feedback format="markdown">
+        <text>Le nombre ne montre pas les dépendances communes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre de participants, comme mesure de décentralisation.</text>
+      <feedback format="markdown">
+        <text>Une participation élevée peut coexister avec une concentration d’autorité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Recours réel</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une plateforme possède un bouton de réclamation. Quel essai renseigne sur la contestabilité réelle ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA102-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Suivre une réclamation jusqu’à une réponse motivée d’un responsable indépendant.</text>
+      <feedback format="markdown">
+        <text>L’indépendance et la capacité de recours doivent être vérifiables.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Compter les clics sur le bouton chaque semaine.</text>
+      <feedback format="markdown">
+        <text>Le volume ne démontre ni l’indépendance ni la résolution.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Vérifier que le bouton apparaît dans chaque page.</text>
+      <feedback format="markdown">
+        <text>La visibilité n’établit pas l’efficacité du recours.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Conversions de pouvoir</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe est peu visible malgré des contributions nombreuses. Comment approfondir le problème ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA102-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Cartographier les passages de la contribution au classement puis à la visibilité, avec les responsables.</text>
+      <feedback format="markdown">
+        <text>Les conversions entre ressources et influence doivent pouvoir être examinées.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Comparer uniquement le volume total des contributions.</text>
+      <feedback format="markdown">
+        <text>Ce volume ne rend pas compte de la conversion en visibilité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Augmenter la visibilité moyenne sans identifier les critères de classement.</text>
+      <feedback format="markdown">
+        <text>Une amélioration agrégée peut masquer une exclusion persistante.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Indicateur de gouvernance</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une règle de recours change. Quel indicateur mesure mieux ses effets avant et après ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA102-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Le délai de résolution et la disponibilité d’une réponse motivée, au même périmètre.</text>
+      <feedback format="markdown">
+        <text>La comparaison porte sur un service observable avec des unités stables.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre d’écrans expliquant la nouvelle règle.</text>
+      <feedback format="markdown">
+        <text>Ce nombre décrit les moyens plutôt que les résultats.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La popularité globale de la plateforme, sans contrôler le périmètre.</text>
+      <feedback format="markdown">
+        <text>Elle ne renseigne pas directement sur l’efficacité du recours.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

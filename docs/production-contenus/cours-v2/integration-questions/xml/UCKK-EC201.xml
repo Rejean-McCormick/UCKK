@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Classer les grandeurs</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un atelier possède quatre outils, livre douze objets lundi et mobilise huit heures de travail. Classer chaque élément et donner l'unité.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-EC201-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** quatre outils forment un stock ; douze objets par lundi constituent un flux observé ; huit heures mesurent du temps mobilisé. La capacité reste à estimer avec l'état des outils et les conditions de travail. On ne somme pas outils, objets et heures.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Reconstituer le solde</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Ventes fictives de 1 500 $, matières de 450 $, transport de 200 $, travail de 600 $, frais de 100 $. Calculer le solde partiel.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-EC201-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** 1 500 - 450 - 200 - 600 - 100 = 150 $. Ne pas appeler ce solde bénéfice net sans examiner entretien, impôts, autres engagements et période. Inscrire ces éléments comme inconnus.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Repérer un passage obligé</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un marché exige l'accès à un seul catalogue. Quelles questions permettent d'évaluer la dépendance ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-EC201-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** qui modifie les conditions, quelles alternatives existent, à quel coût, quel recours est possible, quel service est rendu ? La dépendance observée doit être distinguée d'un abus démontré. Le mandat de l'audit couvre la relation plutôt que des accusations contre des personnes.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Comparer un service</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un service coûte 180 $. Le remplacer coûte 80 $ et 120 $ de temps estimé. Quel coût complet comparer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-EC201-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** remplacement, 200 $ contre 180 $, donc +20 $ à qualité constante. Vérifier l'estimation du temps et les effets sur qualité et liberté de choix. Les unités doivent être converties selon une hypothèse déclarée avant addition.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Distinguer information et revenu</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une petite organisation reçoit plus de demandes mais n'a pas encore conclu de ventes. Que peut-on affirmer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-EC201-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** le flux de demandes augmente dans le périmètre observé. Les recettes futures ne sont pas établies. Il faut documenter commandes conclues, délais, capacité de répondre et coûts. La réputation représente une possibilité de conversion, pas un revenu.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Tracer les droits</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un collectif possède une réserve mais seul un responsable peut autoriser une dépense. Dessiner la différence.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-EC201-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** le stock appartient au périmètre collectif ; le droit de décision passe par le rôle responsable. Ajouter les critères, limites et recours. Un changement de solde n'indique pas à lui seul un changement de pouvoir.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Tester un seuil</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un nouveau canal coûte 90 $ plus un contrôle variable, l'ancien 160 $. À quel coût du contrôle sont-ils égaux ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-EC201-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** 90 + x = 160, donc x = 70 $. En deçà, le nouveau canal est moins cher si les autres conditions sont identiques. Au-delà, il coûte davantage. Le seuil aide à cibler l'information manquante.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Répartir un solde</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Sur 240 $, proposer deux règles de répartition qui répondent à une finalité différente.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-EC201-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** exemple A : 240 $ aux contributions ; B : 100 $ de réserve et 140 $ aux contributions. Comparer besoins immédiats, entretien futur, bénéficiaires, modalités de décision. Aucune règle n'est déclarée juste sans contexte.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Repérer une charge déplacée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une réduction de 50 $ des frais reporte trois heures de contrôle vers les producteurs. Que noter ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-EC201-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** gain financier observé, travail déplacé, hypothèse de valorisation de l'heure, qualité et responsabilité. Si aucune conversion fiable n'est disponible, présenter les deux grandeurs séparément plutôt que prétendre connaître un gain net.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Préparer la contestation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un participant conteste le montant des frais et l'origine des données. Rédiger une action de vérification.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-EC201-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** examiner les conditions et factures simulées, distinguer charges nécessaires et redevances, refaire le calcul selon le même périmètre, documenter la divergence et demander une décision à l'instance compétente. Ne pas déduire de motivation personnelle.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

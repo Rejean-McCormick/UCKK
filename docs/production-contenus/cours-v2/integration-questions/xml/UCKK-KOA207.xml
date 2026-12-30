@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Formuler une compétence située</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Réécrire « A est très efficace » en un énoncé démontrable pour un atelier de rédaction.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA207-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** « A a produit deux résumés fidèles à des textes fictifs, évalués selon une grille explicite de fidélité et de clarté, à une date donnée. » Limiter la portée aux tâches correspondantes. Ne pas généraliser le résultat à la valeur morale ou à toute compétence.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Distinguer absence de preuve</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne souhaite contribuer mais n'a pas encore produit d'exemple. Que noter ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA207-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** compétence non établie pour la demande, et non incompétence. Proposer une démonstration synthétique ou un accompagnement si les conditions le permettent. Toute évaluation reste limitée à la tâche, et le dossier doit autoriser une correction.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Attribuer les responsabilités</text>
+    </name>
+    <questiontext format="markdown">
+      <text>À partir de R-089, distinguer instanciation du profil, vérification des engagements et liaison au titulaire.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA207-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** Arketype conçoit et instancie explicitement le profil natif v9 dans le périmètre décrit ; le Framework définit et vérifie les engagements logiques ; Konnaxion est propriétaire de la liaison effective et de l'admission/partage. Aucun de ces rôles ne démontre un niveau personnel à lui seul.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Qualifier les nombres</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le dossier cite trente-cinq ponts et quarante capsules. Combien de personnes réelles ont-elles été admises?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA207-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** aucune admission réelle ne peut être déduite de ces chiffres. Trente-cinq désigne des ponts de scénarios attendus, quarante les identités/capsules synthétiques distinctes. Les groupes d'acteurs et d'employés fictifs ne correspondent pas à une population admise sur un service opérationnel.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Calculer un écart d'évaluation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Sur deux tâches fictives, un profil possède trois preuves pertinentes pour la première et une pour la seconde. Peut-on additionner et publier un score global de quatre?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA207-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non pour juger la personne. Décrire les preuves par tâche, leur pertinence, leur qualité et leur actualité. Le nombre de preuves ne suffit pas à établir leur fiabilité. Une comparaison éventuelle doit expliciter pourquoi elle reste située et contestable.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Vérifier le périmètre de partage</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un référentiel associe un identifiant fictif à une activité. Quel usage public est autorisé?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA207-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** aucun usage n'est automatiquement autorisé par l'association. Examiner le propriétaire, les conditions de consentement, le contexte de découverte et les restrictions de partage. R-089 distingue précisément rattachement au référentiel et admission personnelle. L'atelier n'utilise aucun profil réel.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Comparer lecture et décision</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une lecture contextualisée conseille de solliciter A pour expliquer une procédure. Qui décide de l'attribution?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA207-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** le rôle habilité à attribuer la tâche, sous les règles applicables et avec participation volontaire d'A. La lecture constitue une aide, non mandat. Elle ne dispense pas d'examiner disponibilité, conditions et résultat attendu.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Rendre une correction traçable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un portfolio fictif présente une œuvre collective comme individuelle. Que conserver?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA207-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** identifier l'énoncé, les éléments contradictoires, la nouvelle attribution plus précise, la version et le statut de correction. Examiner les lectures concernées et proposer une révision. Ne pas transformer la rectification en sanction générale de la personne.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Qualifier une recherche</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le dossier académique R-008 évoque l'expertise par domaine. Valide-t-il une formule particulière de poids?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA207-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non. Il constitue une piste externe à vérifier, utile pour expliciter la portée du domaine. Une formule devrait être définie, testée et examinée selon ses conditions ; aucune pondération officielle n'en découle automatiquement.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Préparer un recours</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un signal est devenu obsolète et une personne souhaite faire corriger son contexte. Comment répondre?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA207-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** prévoir une demande de révision ciblée sur l'élément, identifier le propriétaire compétent, conserver la provenance et expliquer le statut de vérification. Une correction du signal doit être distinguée d'une modification de règle d'admission.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

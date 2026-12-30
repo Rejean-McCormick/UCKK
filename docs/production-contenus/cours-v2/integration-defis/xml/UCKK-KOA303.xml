@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Récit et référence</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un passage explicatif d’un cours semble en contradiction avec une spécification plus récente. Quel geste éditorial est le plus sûr ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA303-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Réécrire silencieusement l’ancienne spécification d’après le cours.</text>
+      <feedback format="markdown">
+        <text>Le récit ne peut pas remplacer une décision de modification formelle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier la version normative, expliquer l’écart et référencer la mise à jour pédagogique.</text>
+      <feedback format="markdown">
+        <text>La synthèse n’acquiert pas automatiquement l’autorité de la référence.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Préférer le texte de cours car il est plus accessible.</text>
+      <feedback format="markdown">
+        <text>L’accessibilité ne règle pas sa portée normative.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Portée d’une recommandation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un post-mortem recommande de modifier une règle suite à un problème particulier. Que faut-il décider ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA303-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Archiver le bilan sans examiner les suites proposées.</text>
+      <feedback format="markdown">
+        <text>Le retour d’expérience ne produit alors aucune action explicite.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Si le constat justifie une exception locale ou une modification générale, avec raison et autorité compétente.</text>
+      <feedback format="markdown">
+        <text>Une recommandation du bilan n’est pas encore du canon.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Appliquer immédiatement la recommandation partout.</text>
+      <feedback format="markdown">
+        <text>Le périmètre de validité du constat n’est pas établi.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Retour responsable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe veut reprendre une procédure ancienne après un essai infructueux. Quelle précaution conserver ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA303-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Reprendre sans vérifier parce que cette version a déjà fonctionné.</text>
+      <feedback format="markdown">
+        <text>Des obligations ou conditions nouvelles peuvent modifier son admissibilité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Effacer l’essai intermédiaire puisque la procédure ancienne est choisie.</text>
+      <feedback format="markdown">
+        <text>L’effacement ferait disparaître les motifs du retour.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier son applicabilité actuelle et archiver l’essai intermédiaire ainsi que le motif du retour.</text>
+      <feedback format="markdown">
+        <text>La sélection d’une version antérieure n’efface pas l’histoire et exige des contrôles.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Observation et généralisation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Trois exercices d’un atelier fictif comportent une ambiguïté. Quel énoncé est correctement soutenu ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA303-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Tous les participants préféreraient un autre parcours.</text>
+      <feedback format="markdown">
+        <text>Aucune préférence de participant n’est établie par ce constat.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Tous les exercices de la plateforme sont mal conçus.</text>
+      <feedback format="markdown">
+        <text>L’observation locale ne justifie pas cette généralisation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Trois exercices observés comportaient une ambiguïté dans cet atelier.</text>
+      <feedback format="markdown">
+        <text>La proposition conserve le périmètre effectivement examiné.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Retour observable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un atelier révèle que la provenance d’une définition n’est pas documentée. Quelle prochaine étape rend le bilan utile ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA303-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Attribuer la recherche de la source autorisée, avec critère de vérification et responsable.</text>
+      <feedback format="markdown">
+        <text>La boucle de retour associe le constat à une action examinable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conclure automatiquement que la définition est fausse.</text>
+      <feedback format="markdown">
+        <text>Une provenance manquante ne prouve pas mécaniquement une erreur.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Modifier toutes les définitions du catalogue pour éviter le même problème.</text>
+      <feedback format="markdown">
+        <text>Le périmètre du constat ne justifie pas une révision générale.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

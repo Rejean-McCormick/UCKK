@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Accueil public</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une page civique annonce une consultation. Quel contenu prépare le mieux une contribution éclairée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA205-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une invitation générale à commenter avec un bouton plus visible.</text>
+      <feedback format="markdown">
+        <text>Un appel ne précise ni les attentes ni les conditions.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>L’enjeu, la règle de participation, les réponses possibles et les voies de recours.</text>
+      <feedback format="markdown">
+        <text>Une surface publique doit rendre le parcours et ses règles lisibles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Les seules décisions déjà prises par l’organisation.</text>
+      <feedback format="markdown">
+        <text>Afficher des décisions ne donne pas les conditions pour contribuer.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Découverte d’une contribution</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une contribution utile mais peu connue se retrouve en bas d’un classement de popularité. Comment tester une autre présentation ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA205-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Classer uniquement selon la popularité historique des auteurs.</text>
+      <feedback format="markdown">
+        <text>Ce classement peut renforcer les contributions déjà visibles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Attribuer automatiquement un droit de décision au contributeur le plus consulté.</text>
+      <feedback format="markdown">
+        <text>La visibilité ne confère pas une autorité civique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Comparer des critères de recherche publiés et permettre d’en discuter les effets.</text>
+      <feedback format="markdown">
+        <text>La découvrabilité doit être examinable sans devenir une décision civique automatique.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Apprentissage sans prise de pouvoir</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une promotion UCKK étudie une décision citoyenne publiée. Quel résultat relève de son parcours ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA205-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Activer une possibilité logicielle parce que la promotion l’a discutée.</text>
+      <feedback format="markdown">
+        <text>La discussion et l’activation sont des opérations distinctes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Comprendre et expliquer la procédure sans modifier l’état civique de la décision.</text>
+      <feedback format="markdown">
+        <text>Une projection de formation permet d’apprendre sans devenir propriétaire des états civiques.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Modifier la décision d’origine au moment où un exercice est réussi.</text>
+      <feedback format="markdown">
+        <text>La réussite d’un exercice ne donne pas cette autorité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Nouvel arrivant</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne ne possède pas encore de preuve de compétence pour une demande communautaire. Quelle entrée faciliterait sa progression ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA205-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Expliquer les conditions, montrer un parcours de formation ou de démonstration admissible.</text>
+      <feedback format="markdown">
+        <text>Une possibilité équitable de produire une preuve n’attribue pas un droit non détenu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Lui attribuer d’emblée les mêmes autorisations que les membres confirmés.</text>
+      <feedback format="markdown">
+        <text>La visibilité d’une demande ne transfère pas automatiquement les droits.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Lui interdire de découvrir les activités faute d’un historique.</text>
+      <feedback format="markdown">
+        <text>Cette fermeture empêcherait un parcours de démonstration accessible.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Intention et activation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une surface Konnaxion rend visible une capacité dont un groupe demande l’usage. Quel état peut-on inscrire à ce stade ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA205-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Une information visible et une intention exprimée ; activation encore à confirmer.</text>
+      <feedback format="markdown">
+        <text>Le domaine propriétaire de l’action doit confirmer son effet.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une habilitation universelle à utiliser cette capacité.</text>
+      <feedback format="markdown">
+        <text>Les conditions d’admission demeurent propres à l’usage envisagé.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une capacité déjà active chez ce groupe.</text>
+      <feedback format="markdown">
+        <text>Une demande et sa visibilité ne constituent pas une preuve d’activation.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

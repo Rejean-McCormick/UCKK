@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Reconstituer le résultat brut</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Sur dix suffrages exprimés fictifs, six soutiennent A et quatre B. Calculer les pourcentages.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA208-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** 6/10 = 60 % pour A ; 4/10 = 40 % pour B. Le dénominateur est dix suffrages exprimés. Il faut indiquer séparément les personnes admissibles et éventuellement non participantes, si ces données sont définies. On ne déduit pas que tous les membres du collectif ont voté.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Calculer une lecture pondérée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Quatre bulletins A portent des poids de 1 chacun, trois B des poids de 2 chacun. Calculer les deux lectures.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA208-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** brut : 4/7 ≈ 57,14 % pour A et 3/7 ≈ 42,86 % pour B. Pondéré : 4/(4+6)=40 % pour A et 60 % pour B. Les deux dénominateurs sont différents ; le résultat consultatif ne proclame pas B élu.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Tester une variation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Dans le cas précédent, un poids B passe de 2 à 1. Quel est le nouveau résultat consultatif ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA208-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** B totalise 5 points ; A, 4. Total 9, soit environ 44,44 % A et 55,56 % B. Le brut demeure inchangé. La variation ne justifie pas à elle seule une modification de l'autorité ou de la règle préalablement déclarée.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Traiter le dénominateur nul</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Aucun bulletin ne remplit les conditions d'une lecture consultative. Quelle valeur afficher ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA208-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** lecture non calculable selon le périmètre actuel ; préciser l'absence d'entrées admissibles. Ne pas afficher 0 % comme si une mesure avait été obtenue et ne pas l'utiliser pour pénaliser les participants. Conserver le vote brut, s'il est calculable.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Distinguer abstention et absence</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Sur dix admissibles, huit participent, dont deux s'abstiennent, trois A et trois B. Donner les indicateurs.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA208-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** participation 8/10=80 % ; abstentions 2/8=25 % des participants ; A et B obtiennent chacun 3/6=50 % des suffrages exprimés selon cette règle fictive. Deux personnes n'ont pas participé. Présenter les trois dénominateurs.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Identifier la portée du poids</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un poids élevé est fondé sur une preuve de gestion documentaire. Peut-il être utilisé sans justification pour une question d'organisation artistique?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA208-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non. Vérifier le lien de la preuve au domaine et au problème. Si le poids ne s'applique pas, signaler cette limite ou proposer une lecture distincte. Une réputation ne constitue pas un indicateur universel de valeur ni une autorisation politique.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Distinguer recommandation et règle</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux lectures favorisent des options différentes. Qui tranche?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA208-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** l'instance habilitée selon la procédure adoptée. Elle examine les lectures, leurs limites et les objections, puis explique son choix. Si le mandat manque, on ne finalise pas une décision simplement en prenant la moyenne ou en sélectionnant la lecture préférée.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Documenter un arrondi</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une lecture fictive donne 5/11. Quel résultat afficher et que conserver?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA208-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** environ 45,45 % avec deux décimales ; conserver 5 points sur 11 dans les données de calcul. L'arrondi n'est pas une nouvelle valeur exacte. Préciser la précision choisie avant de comparer des écarts proches.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Définir un contrôle d'audit</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un lecteur soupçonne que des poids ont changé. Quelles traces demander sous un cadre autorisé?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA208-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** version des règles, critères, portée, justification et historique des poids, totaux et statut des corrections. Utiliser des données synthétiques ou autorisées ; ne pas demander les informations personnelles non nécessaires au contrôle. Produire une comparaison reproductible.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Distinguer classement et décision</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une proposition arrive en première position d'une lecture de découvrabilité. Peut-elle être déclarée adoptée?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA208-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non. La notice R-007 concerne une proposition de visibilité ; le classement renseigne une recherche ou une mesure, pas l'autorité finale. Identifier la procédure et les conditions de décision et distinguer les résultats de la lecture.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

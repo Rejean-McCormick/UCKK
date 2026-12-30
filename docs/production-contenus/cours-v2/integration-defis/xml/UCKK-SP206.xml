@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Texte soumis au vote</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe discute longtemps de « faciliter l'accueil », puis veut voter. Quel objet de vote rend le résultat intelligible ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP206-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Un vote sur les qualités personnelles du porteur de projet.</text>
+      <feedback format="markdown">
+        <text>Les personnes ne constituent pas le texte de décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une proposition écrite qui précise l'action, ses conditions et sa portée.</text>
+      <feedback format="markdown">
+        <text>Un texte commun délimite ce qui est adopté.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une approbation générale de l'idée sans en choisir les conditions.</text>
+      <feedback format="markdown">
+        <text>L'accord resterait difficile à interpréter et mettre en œuvre.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Trace institutionnelle</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une assemblée décide d'acheter du matériel sous condition budgétaire. Que doit retenir le procès-verbal ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP206-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Simple mention « achat approuvé » sans condition.</text>
+      <feedback format="markdown">
+        <text>Il manque une limite substantielle de la décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Transcription de toutes les paroles sauf la version adoptée.</text>
+      <feedback format="markdown">
+        <text>Le volume de texte ne fournit pas la décision utilisable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Texte adopté, mandat, condition budgétaire et suites responsables.</text>
+      <feedback format="markdown">
+        <text>L'exécutant peut ainsi connaître la portée exacte de la résolution.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Quorum et majorité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Les règles fictives exigent huit présents et une majorité stricte des suffrages exprimés. Sept personnes votent, toutes favorables. Le texte est-il adopté ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP206-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Non selon cette règle : le seuil de présence n'est pas atteint malgré l'unanimité des suffrages.</text>
+      <feedback format="markdown">
+        <text>Le quorum est distinct de la règle de majorité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Oui, l'unanimité dispense du seuil obligatoire.</text>
+      <feedback format="markdown">
+        <text>La proportion favorable ne modifie pas cette condition.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Non parce que la majorité des sept suffrages n'est pas atteinte.</text>
+      <feedback format="markdown">
+        <text>Le problème porte sur les présences, non sur la majorité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Amendement</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne propose de changer une date dans une résolution avant le vote. Quelle méthode conserve l'objet commun ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP206-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Rejeter toute modification au seul motif que le texte initial est connu.</text>
+      <feedback format="markdown">
+        <text>Un amendement peut être examiné selon des règles explicites.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Inscrire la modification selon la procédure d'amendement et identifier la version soumise au vote.</text>
+      <feedback format="markdown">
+        <text>La version du texte permet d'établir ce que les suffrages signifient.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Noter le changement dans le compte rendu après le vote, même s'il n'a pas été soumis.</text>
+      <feedback format="markdown">
+        <text>Cela peut faire apparaître une décision non adoptée.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Décision et suivi</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une résolution identifie un responsable, mais l'assemblée n'a pas prévu de vérifier la réalisation. Quelle amélioration est cohérente ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP206-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Qualifier immédiatement la résolution d'exécutée puisque le responsable est désigné.</text>
+      <feedback format="markdown">
+        <text>L'attribution ne prouve pas l'action.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Effacer la résolution dès qu'une nouvelle séance débute.</text>
+      <feedback format="markdown">
+        <text>La continuité de la mémoire serait perdue.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Relier la décision à une trace de suivi définissant résultat, échéance prévue et retour.</text>
+      <feedback format="markdown">
+        <text>L'institution peut comparer ce qui est décidé à ce qui est réalisé.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

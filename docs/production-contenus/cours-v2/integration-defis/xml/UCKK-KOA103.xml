@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Identité et autorisation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une identité fédérée est reconnue par UCKK et Orgo. Aucun rôle Orgo n’est attribué à cette personne. Quelle décision est cohérente ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA103-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Donner un rôle de base permettant de modifier n’importe quel dossier.</text>
+      <feedback format="markdown">
+        <text>Le refus par défaut protège les actions non attribuées.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Copier automatiquement les droits d’UCKK vers Orgo.</text>
+      <feedback format="markdown">
+        <text>Les droits de travail relèvent de leur propre domaine.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Ne pas autoriser une opération Orgo exigeant ce rôle.</text>
+      <feedback format="markdown">
+        <text>L’identité fédérée et l’autorisation locale répondent à deux questions différentes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Contrôle d’accès</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une interface masque le bouton de validation pour un simple lecteur. Quel autre contrôle demeure nécessaire ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA103-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier l’autorisation au niveau du composant qui réalise la validation.</text>
+      <feedback format="markdown">
+        <text>Le propriétaire doit contrôler l’opération, indépendamment de l’interface.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Vérifier uniquement que le bouton reste invisible après actualisation.</text>
+      <feedback format="markdown">
+        <text>Masquer un bouton ne contrôle pas tous les chemins possibles vers l’opération.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Autoriser la validation si le lecteur connaît la référence de l’objet.</text>
+      <feedback format="markdown">
+        <text>Connaître une référence ne confère pas une autorisation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Périmètre de diffusion</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une révision introduit des éléments hors du périmètre public expressément autorisé pour un Kristal. Quelle suite respecte la politique étudiée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA103-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Diffuser en utilisant l’autorisation initiale quelle que soit l’étendue.</text>
+      <feedback format="markdown">
+        <text>Le nouveau contenu peut dépasser la portée précise de l’accord.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Diffuser lorsque le contrôle d’intégrité réussit.</text>
+      <feedback format="markdown">
+        <text>L’intégrité technique ne suffit pas à autoriser l’exposition.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Soumettre le nouveau périmètre à examen et qualification avant diffusion.</text>
+      <feedback format="markdown">
+        <text>L’autorisation concerne un objet, une portée et des conditions identifiés.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Permission précise</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une équipe inscrit « écrire » dans une matrice d’autorisation. Comment rendre cette ligne contrôlable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA103-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Préciser l’objet, le rôle, l’opération, le contexte et ses conditions.</text>
+      <feedback format="markdown">
+        <text>La permission doit permettre d’examiner un acte situé chez un responsable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Créer un rôle « écriture » indépendant des objets et des contextes.</text>
+      <feedback format="markdown">
+        <text>Le nom d’un rôle ne suffit pas à définir sa portée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Ajouter « écrire partout » pour éviter les exceptions.</text>
+      <feedback format="markdown">
+        <text>Cette extension masque les responsabilités et les limites.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Révocation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une autorisation de diffusion est révoquée alors qu’une mise en ligne antérieure est déjà publique. Que conclure ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA103-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Conserver l’autorisation pour toute révision ultérieure de l’objet.</text>
+      <feedback format="markdown">
+        <text>Elle ne permet plus ces publications après révocation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Considérer automatiquement comme secrètes toutes les copies antérieures.</text>
+      <feedback format="markdown">
+        <text>Les copies déjà diffusées peuvent subsister.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Arrêter les publications futures et traiter séparément les effets de l’exposition passée.</text>
+      <feedback format="markdown">
+        <text>La révocation ne rend pas secrets les octets déjà diffusés.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

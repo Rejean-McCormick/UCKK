@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Exigence observable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une demande indique « rendre le catalogue pratique ». Quelle reformulation fournit un meilleur point de départ ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS204-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Décrire l'usager, la recherche à effectuer, les résultats attendus et les contraintes de consultation.</text>
+      <feedback format="markdown">
+        <text>La finalité devient une exigence susceptible d'être testée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Demander un résultat à la fois élégant et moderne sans autre précision.</text>
+      <feedback format="markdown">
+        <text>Ces jugements ne délimitent aucun comportement observable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Commencer par imposer une bibliothèque logicielle sans préciser le besoin.</text>
+      <feedback format="markdown">
+        <text>Le choix d'outil ne spécifie pas ce qu'il doit permettre.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Découpage du contexte</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux équipes assistées par IA développent la consultation et la modification d'un dossier. Comment limiter les incohérences ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS204-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Fournir uniquement le texte de la mission générale à chaque équipe.</text>
+      <feedback format="markdown">
+        <text>Le but commun ne précise pas les échanges.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Partager le contrat commun, les frontières de responsabilité et les versions pertinentes avec chaque équipe.</text>
+      <feedback format="markdown">
+        <text>Les sous-travaux restent compatibles malgré un contexte réparti.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Laisser chaque équipe inventer indépendamment les champs dont elle a besoin.</text>
+      <feedback format="markdown">
+        <text>Les interfaces risquent de diverger.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Traçabilité d'une exigence</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une règle impose de conserver l'identifiant d'une ressource lors d'une correction. Quel élément relier à cette exigence ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS204-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre de fonctions programmées pour corriger la ressource.</text>
+      <feedback format="markdown">
+        <text>Ce nombre ne démontre pas le respect de l'exigence.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le nom de l'auteur du programme, seul.</text>
+      <feedback format="markdown">
+        <text>L'attribution est utile, mais ne vérifie pas le comportement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La réalisation versionnée et un essai montrant que l'identifiant reste stable.</text>
+      <feedback format="markdown">
+        <text>La trace relie le besoin à une preuve de conformité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Contrat de consultation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une sous-fonction consulte une fiche. Quel contrat est le plus complet ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS204-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Entrée identifiée, fiche attendue, erreurs prévues, absence d'écriture et méthode de vérification.</text>
+      <feedback format="markdown">
+        <text>Il délimite les résultats et effets admis.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Liste des champs de sortie et durée estimée du travail uniquement.</text>
+      <feedback format="markdown">
+        <text>Il manque les conditions d'erreur et effets autorisés.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Objectif général et liberté de réorganiser le registre pendant la consultation.</text>
+      <feedback format="markdown">
+        <text>Cette liberté contredit une frontière de consultation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Test contradictoire</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le contrat dit qu'une consultation ne doit ni modifier le titre ni changer le statut. Quel test peut le mettre en défaut ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS204-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Consulter plusieurs fiches et noter si l'interface paraît rapide.</text>
+      <feedback format="markdown">
+        <text>La vitesse ne teste pas le contrat d'intégrité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Comparer ces champs avant et après la consultation d'une fiche connue.</text>
+      <feedback format="markdown">
+        <text>Une différence observée contredirait la propriété attendue.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Vérifier que la consultation s'affiche à l'écran.</text>
+      <feedback format="markdown">
+        <text>L'affichage ne démontre pas l'absence d'effets.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

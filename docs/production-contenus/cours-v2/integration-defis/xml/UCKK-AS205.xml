@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Cartographie fonctionnelle</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un collectif possède plusieurs outils, mais ne sait pas toujours qui enregistre une décision. Par quoi commencer sa carte kOA ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS205-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Présumer que l'outil le plus utilisé possède l'autorité générale.</text>
+      <feedback format="markdown">
+        <text>La fréquentation n'attribue aucun mandat.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Identifier les opérations nécessaires et les autorités de chaque état.</text>
+      <feedback format="markdown">
+        <text>Les responsabilités fonctionnelles expliquent la coordination.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Inventorier les interfaces par ordre de date d'installation.</text>
+      <feedback format="markdown">
+        <text>La chronologie ne révèle pas le propriétaire d'une décision.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Décision et exécution</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une assemblée demande de réviser une fiche. Le système de travail reçoit cette demande. Que peut-on affirmer à ce stade ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS205-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>La fiche a forcément été révisée puisque la décision existe.</text>
+      <feedback format="markdown">
+        <text>Une décision n'est pas une preuve d'exécution.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le système de travail peut modifier la décision en fonction de ses capacités.</text>
+      <feedback format="markdown">
+        <text>Son rôle opérationnel n'autorise pas une telle révision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La demande a été transmise, mais l'exécution et son résultat restent à constater.</text>
+      <feedback format="markdown">
+        <text>Les cycles décisionnel et opérationnel demeurent distincts.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mémoire active</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un projet termine une tâche délicate et envoie un reçu de clôture. Quelle démarche ajoute réellement une capacité de réutilisation ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS205-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Analyser les circonstances, les erreurs et les corrections puis produire une ressource consultable.</text>
+      <feedback format="markdown">
+        <text>Le retour d'expérience transforme une trace en apprentissage.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Supprimer les notes de travail et garder uniquement le statut terminé.</text>
+      <feedback format="markdown">
+        <text>La clôture ne restitue pas la méthode ou ses limites.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conserver toutes les traces sans classification ni conditions de consultation.</text>
+      <feedback format="markdown">
+        <text>L'accumulation seule ne rend pas l'apprentissage utilisable.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Portée d'un avis</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une assemblée recommande de réorganiser une collection, sans mandat explicite pour demander son exécution. Quel passage est justifié ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS205-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Attribuer au gestionnaire technique le pouvoir de transformer l'avis en décision.</text>
+      <feedback format="markdown">
+        <text>La capacité d'agir techniquement n'est pas l'autorité décisionnelle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Qualifier la recommandation et obtenir la reconnaissance nécessaire avant de créer une demande exécutoire.</text>
+      <feedback format="markdown">
+        <text>La portée institutionnelle délimite les effets autorisés.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Convertir tout avis majoritaire en ordre de travail définitif.</text>
+      <feedback format="markdown">
+        <text>Une majorité consultative n'attribue pas ce mandat.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>De la source à l'état projeté</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Des sources viennent d'être acquises et une première représentation Kristal est disponible. À quelle condition la présenter comme référence reconnue ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-AS205-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Dès que la représentation est consultable via une projection.</text>
+      <feedback format="markdown">
+        <text>Une projection facilite la lecture, sans conférer de reconnaissance.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Dès que la source est disponible, quel que soit son traitement.</text>
+      <feedback format="markdown">
+        <text>L'acquisition seule ne garantit pas l'état reconnu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Après la validation et la reconnaissance requises dans le contexte considéré.</text>
+      <feedback format="markdown">
+        <text>Le statut reconnu résulte d'un passage identifié.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

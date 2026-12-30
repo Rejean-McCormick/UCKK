@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Satire du mécanisme</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une troupe veut dénoncer une procédure de classement incohérente. Quel sujet choisir ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS106-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le nom réel d'un agent présenté comme ridicule.</text>
+      <feedback format="markdown">
+        <text>La personnalisation ne démontre pas le mécanisme.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La captation d'usagers qui ignorent la scène.</text>
+      <feedback format="markdown">
+        <text>L'accord à la participation et à la diffusion fait défaut.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Deux cas fictifs soumis à des règles contradictoires, avec participants volontaires.</text>
+      <feedback format="markdown">
+        <text>La critique vise les conditions et leurs effets plutôt qu'une personne.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Reformulation critique</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Après une représentation, des spectateurs applaudissent mais interprètent comme vrai un événement fictif. Quelle action pédagogique suivre ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS106-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Répéter la scène sans clarification.</text>
+      <feedback format="markdown">
+        <text>La confusion persiste si le statut des éléments reste implicite.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Expliciter les éléments fictifs, proposer une reformulation du mécanisme et corriger les confusions.</text>
+      <feedback format="markdown">
+        <text>L'appréciation ne garantit pas la compréhension.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Compter les applaudissements comme preuve d'apprentissage.</text>
+      <feedback format="markdown">
+        <text>Ils sont un indicateur esthétique ou social ambigu.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Variables de scène</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux versions d'une scène comparent l'effet d'un affichage des délais. Comment isoler le mécanisme représenté ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS106-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Conserver acteurs, demande et contexte identiques, modifier seulement l'information affichée.</text>
+      <feedback format="markdown">
+        <text>Les écarts de compréhension peuvent être liés à la variable ciblée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Changer en même temps acteurs, délais et règles pour rendre la scène plus vive.</text>
+      <feedback format="markdown">
+        <text>Ces changements rendent l'origine de l'écart moins lisible.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conserver l'affichage mais modifier les costumes.</text>
+      <feedback format="markdown">
+        <text>L'intervention ne représente plus la modification envisagée.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Permissions distinctes</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne autorise son enregistrement pour revoir la répétition. La troupe veut publier un extrait en ligne. Quelle décision prendre ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS106-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Publier puisque la caméra avait été autorisée.</text>
+      <feedback format="markdown">
+        <text>L'autorisation initiale ne couvre pas le nouvel usage.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Publier avec une mention de l'intention pédagogique.</text>
+      <feedback format="markdown">
+        <text>Une intention ne remplace pas la permission.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Obtenir une permission distincte pour ce nouveau périmètre de diffusion.</text>
+      <feedback format="markdown">
+        <text>La captation interne et la publication sont des usages séparés.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Questions de compréhension</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une scène représente deux conditions d'accès à un équipement. Quel outil mesure la compréhension mieux qu'un sondage d'appréciation ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS106-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre de spectateurs ayant ri.</text>
+      <feedback format="markdown">
+        <text>Le rire a plusieurs significations.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une demande de reformuler les conditions et de prédire leur effet sur un cas comparable.</text>
+      <feedback format="markdown">
+        <text>La tâche révèle l'interprétation du mécanisme.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une cote esthétique sur cinq.</text>
+      <feedback format="markdown">
+        <text>Elle renseigne surtout sur l'appréciation.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Satire et preuve</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Dans une scène fictive, le Roi change ses critères d'accès selon son humeur. Le public rit. À quelle conclusion ce rire autorise-t-il ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP251-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Il signale une réception de l'allégorie ; les accusations concernant le monde réel demanderaient des preuves séparées.</text>
+      <feedback format="markdown">
+        <text>La satire soulève une critique sans constituer à elle seule une enquête.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Il établit la culpabilité d'un responsable réel ressemblant au personnage.</text>
+      <feedback format="markdown">
+        <text>Une ressemblance narrative ne vérifie pas une accusation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Il invalide la critique car elle est représentée de façon humoristique.</text>
+      <feedback format="markdown">
+        <text>L'humour peut rendre visible un mécanisme à examiner.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Contre-pouvoir conditionnel</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un Bouffon peut critiquer le Roi seulement tant que le Roi décide de l'autoriser. Quel élément manque pour rendre la critique plus qu'une tolérance ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP251-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Un titre prestigieux attribué au Bouffon par le seul Roi.</text>
+      <feedback format="markdown">
+        <text>La reconnaissance accordée discrétionnairement n'assure pas l'indépendance.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une garantie contestable qui ne dépend pas uniquement de l'humeur de l'autorité.</text>
+      <feedback format="markdown">
+        <text>La liberté critique doit pouvoir résister à une révocation arbitraire.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un auditoire plus nombreux sans changement des conditions de parole.</text>
+      <feedback format="markdown">
+        <text>La visibilité ne protège pas contre la révocation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Interprétations d'une scène</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un personnage garde la clé d'une porte commune. Le public hésite entre une lecture de protection et une lecture de domination. Comment examiner la scène ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP251-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Retenir l'hypothèse de domination exclusivement parce que la clé paraît symbolique.</text>
+      <feedback format="markdown">
+        <text>Un symbole ne règle pas d'avance son interprétation.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Écarter les deux lectures parce qu'il s'agit d'une fiction.</text>
+      <feedback format="markdown">
+        <text>La fiction peut rendre examinables des mécanismes abstraits.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Conserver les deux interprétations et comparer les conditions d'accès et de contestation représentées.</text>
+      <feedback format="markdown">
+        <text>L'allégorie peut éclairer plusieurs rapports sans en prouver un par défaut.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Théâtre responsable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une scène de critique institutionnelle risque d'être prise pour une accusation envers un spectateur réel. Quel encadrement privilégier ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP251-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Délimiter la fiction, annoncer les règles de participation et protéger la possibilité d'objection.</text>
+      <feedback format="markdown">
+        <text>Le dispositif préserve à la fois la critique et la dignité des personnes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Identifier explicitement le spectateur comme modèle sans vérifier son accord.</text>
+      <feedback format="markdown">
+        <text>Cela brouille la frontière et peut l'exposer.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Effacer toute critique du mécanisme pour éviter toute divergence.</text>
+      <feedback format="markdown">
+        <text>La responsabilité implique des conditions de débat, non la suppression automatique du désaccord.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>De la scène à l'enquête</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Après une représentation sur des laissez-passer arbitraires, un groupe souhaite examiner un dispositif réel. Quel passage est défendable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP251-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Attribuer à toute personne concernée les motivations du personnage fictif.</text>
+      <feedback format="markdown">
+        <text>La fiction ne permet pas de connaître les motivations réelles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Transformer l'allégorie en question vérifiable sur la règle, son autorité et les moyens de recours.</text>
+      <feedback format="markdown">
+        <text>La critique symbolique oriente une démarche de contrôle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Prendre la scène pour une description factuelle de la procédure réelle.</text>
+      <feedback format="markdown">
+        <text>La situation fictive ne donne pas les faits documentés.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

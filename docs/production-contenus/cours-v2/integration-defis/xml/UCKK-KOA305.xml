@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Autorité locale</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une identité fédérée valide a un rôle pédagogique sur UCKK, mais aucun mandat de modération sur Konnaxion. Quel accès en découle ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA305-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Aucune modération automatique sur Konnaxion.</text>
+      <feedback format="markdown">
+        <text>La fédération identifie la personne sans lui transférer les mandats locaux.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un droit de modérer les contributions au titre de son rôle pédagogique.</text>
+      <feedback format="markdown">
+        <text>Ce rôle concerne un autre contexte responsable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un droit de modérer chaque application qui reconnaît son identité.</text>
+      <feedback format="markdown">
+        <text>La reconnaissance d’identité et l’autorisation des actes sont distinctes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Audit proportionné</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une réclamation concerne une décision de refus d’accès. Quel dossier doit pouvoir être consulté par les acteurs habilités ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA305-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Aucun motif de refus, sous prétexte de confidentialité.</text>
+      <feedback format="markdown">
+        <text>La protection des traces n’annule pas la nécessité d’une explication proportionnée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Tous les messages et activités privées du demandeur, sans lien avec l’acte.</text>
+      <feedback format="markdown">
+        <text>La collecte sans finalité dépasse ce qui est nécessaire au recours.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Le mandat, la règle, l’objet, les preuves nécessaires et la raison du refus, avec limites de lecture.</text>
+      <feedback format="markdown">
+        <text>L’audit doit rendre l’acte examinable sans créer de surveillance totale.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Automatisation contestable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un classement automatique conditionne de fait l’accès à des activités, sans recours utilisable. Quelle correction protège mieux l’autonomie ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA305-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Ajouter un message indiquant que le résultat est automatique.</text>
+      <feedback format="markdown">
+        <text>L’avertissement seul ne crée aucun moyen de le contester.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Augmenter la précision du score sans ajouter d’alternative.</text>
+      <feedback format="markdown">
+        <text>Une meilleure estimation ne corrige pas l’absence de contestabilité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Rendre les critères examinables, prévoir une autorité responsable, un recours et un parcours alternatif.</text>
+      <feedback format="markdown">
+        <text>La domination peut venir d’une dépendance effective, même sans mandat formel.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Publication et domaine</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne publie des ressources dans un cours et souhaite donc publier une décision civique. Quel examen s’impose ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA305-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Déduire l’autorisation de publier civiquement de l’accès à une interface commune.</text>
+      <feedback format="markdown">
+        <text>L’interface ne devient pas le propriétaire des objets publiés.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Créer une autorisation universelle sur la base du rôle éditorial.</text>
+      <feedback format="markdown">
+        <text>L’autorité d’un cours ne s’étend pas arbitrairement aux décisions civiques.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier séparément les mandats, opérations, objets et politiques dans chaque domaine.</text>
+      <feedback format="markdown">
+        <text>Le même verbe « publier » peut désigner des autorités distinctes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Révocation et effets</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne quitte un comité dont elle avait exercé le mandat. Que faire de son accès et des décisions passées ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA305-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Retirer la permission future et examiner séparément la validité et la correction des actes passés.</text>
+      <feedback format="markdown">
+        <text>La révocation et la réversibilité obéissent à des processus distincts.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Annuler automatiquement toutes ses décisions précédentes.</text>
+      <feedback format="markdown">
+        <text>Le retrait actuel du mandat ne prouve pas une invalidité ancienne.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conserver son autorité future pour préserver l’historique.</text>
+      <feedback format="markdown">
+        <text>La mémoire des décisions n’exige pas de maintenir un mandat échu.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

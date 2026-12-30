@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Capacité et pouvoir</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une bibliothèque détient beaucoup de ressources, mais un comité fixe seul les priorités d'accès. Quel pouvoir cartographier ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS101-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>L'effort de chaque lecteur comme seul mécanisme de sélection.</text>
+      <feedback format="markdown">
+        <text>L'effort individuel n'explique pas le droit d'accès.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Le contrôle des conditions d'accès du comité, distinct de la capacité documentaire.</text>
+      <feedback format="markdown">
+        <text>Une ressource disponible et le pouvoir de déterminer qui l'utilise ne se confondent pas.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La quantité de documents comme unique mesure de pouvoir.</text>
+      <feedback format="markdown">
+        <text>Le stock ne révèle pas la relation de contrôle.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Boucle de reconnaissance</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Des preuves de capacité facilitent un premier contrat, qui permet de produire d'autres preuves. Que représente cette chaîne ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS101-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Une boucle reliant preuve, reconnaissance, occasion et apprentissage.</text>
+      <feedback format="markdown">
+        <text>Les résultats d'un parcours peuvent renforcer ses occasions suivantes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un ordre fixe de tâches sans rétroaction.</text>
+      <feedback format="markdown">
+        <text>La dernière étape produit de nouvelles preuves.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une preuve que tout participant aura le même accès.</text>
+      <feedback format="markdown">
+        <text>Le mécanisme peut au contraire concentrer les occasions.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Légende et preuves</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une carte affirme qu'un financeur « autorise » les recrutements alors qu'il transmet uniquement des estimations budgétaires. Que corriger ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS101-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>La position graphique du financeur.</text>
+      <feedback format="markdown">
+        <text>Le placement ne corrige pas la relation de pouvoir.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La légende globale afin de rendre toutes les flèches synonymes.</text>
+      <feedback format="markdown">
+        <text>Une carte perd sa précision si les relations sont indistinctes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Le verbe de la relation, puis vérifier une éventuelle autorité de financement.</text>
+      <feedback format="markdown">
+        <text>La transmission d'information n'est pas une autorisation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Non-usagers</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une carte décrit les délais des personnes inscrites à un service, mais pas les personnes qui ont renoncé avant inscription. Que faire apparaître ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS101-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>L'efficacité du service déduite seulement des dossiers terminés.</text>
+      <feedback format="markdown">
+        <text>L'échantillon ne couvre pas les refus ou renoncements en amont.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une catégorie de non-usagers potentiels et la question du seuil d'accès.</text>
+      <feedback format="markdown">
+        <text>Le manque de données doit être rendu visible sans inventer de cas.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre estimé de non-inscrits présenté comme certain.</text>
+      <feedback format="markdown">
+        <text>Une estimation sans preuve fabrique une observation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Cartes à comparer</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux cartes du même service suivent respectivement les dossiers et les autorisations. Comment expliquer leurs différences ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS101-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Identifier les périmètres, verbes de relation et preuves avant toute fusion.</text>
+      <feedback format="markdown">
+        <text>Des cartes distinctes peuvent éclairer des mécanismes complémentaires.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Conserver la carte la plus détaillée et éliminer l'autre.</text>
+      <feedback format="markdown">
+        <text>La précision visuelle n'établit pas la pertinence du périmètre.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Superposer les flèches et traiter toutes les relations comme identiques.</text>
+      <feedback format="markdown">
+        <text>Les flux de dossiers et les autorisations ne jouent pas le même rôle.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

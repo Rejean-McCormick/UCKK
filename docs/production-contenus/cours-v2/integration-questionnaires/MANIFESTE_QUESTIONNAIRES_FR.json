@@ -1,0 +1,51 @@
+{
+  "schema": "UCKK-QUESTIONNAIRES-FR-1",
+  "date": "2026-12-29",
+  "bilan": {
+    "questionnaires": 74,
+    "questionnaires_cours": 71,
+    "questionnaires_mediatheque": 3,
+    "questions": 812,
+    "questions_cours": 710,
+    "questions_mediatheque": 102,
+    "questions_mediatheque_par_famille": {
+      "TC": 24,
+      "SOC": 36,
+      "ARC": 42
+    },
+    "correction": "manuelle",
+    "note_cours": 0
+  },
+  "fichiers": [
+    {
+      "fichier": "INTEGRER_QUESTIONNAIRES_FR.ps1",
+      "octets": 15600,
+      "sha256": "5df93839dff8f57a4578994b00f5a130ddd370b19e5d27a9f293855bc4e57425"
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "octets": 2290,
+      "sha256": "518c4c1bf0ea060eeb7c36d57a2a469a0e5cafe3faf7ceaeb5442ad35eee68fb"
+    },
+    {
+      "fichier": "QUESTIONNAIRES_FR.json",
+      "octets": 77708,
+      "sha256": "f1cc5ed8bfacedfe3d123cba2e502faa22c2d9f3c5a976f631da8ef09815c71d"
+    },
+    {
+      "fichier": "integrer_questionnaires_fr.php",
+      "octets": 20809,
+      "sha256": "2f07b3457f8e09545adea1d703a05babd739bb8f10d7ef79836f8a188bd482eb"
+    },
+    {
+      "fichier": "liaisons_quiz.php",
+      "octets": 12494,
+      "sha256": "36765170dfa893431224faa2d333bfe808c51c05eff6683925a5c21b1903803e"
+    },
+    {
+      "fichier": "quiz_natifs.php",
+      "octets": 9866,
+      "sha256": "e82598084c3fd8a5211f3903f2ed3212702fed3f062e633f2499bf05bde74c6f"
+    }
+  ]
+}

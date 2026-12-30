@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="essay">
+    <name>
+      <text>Exercice 1 — Formuler l'enjeu</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Transformer « faut-il améliorer l'atelier? » en question exploitable pour quatre semaines.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA206-EX01</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** proposer une question portant sur les horaires, la ressource, les contraintes et la durée du test. Nommer les personnes concernées et l'autorité qui peut choisir. Une question précise limite les divergences d'interprétation sans empêcher une contestation du périmètre.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 2 — Distinguer preuve et préférence</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une participante fictive dit préférer les soirées ; un document indique que la salle ferme à dix-sept heures. Comment structurer ces éléments ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA206-EX02</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** la préférence devient contribution ou argument lié à l'option ; le document devient preuve à vérifier avec sa date. Les deux sont pertinents mais n'ont pas le même statut. Une conclusion doit expliquer la contrainte et le besoin, plutôt que qualifier la préférence d'erreur.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 3 — Décrire un amendement</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une option prévoyait huit semaines ; on demande un pilote de quatre. Quelle trace garder ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA206-EX03</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** référence à l'option initiale, modification proposée, motif, auteur ou rôle, état d'examen et décision de retenir ou rejeter. Conserver les versions. Le remplacement silencieux empêcherait de reconstruire le raisonnement collectif.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 4 — Qualifier deux lectures</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une option reçoit neuf soutiens bruts contre six. Une lecture consultative différente privilégie l'autre option. Peut-on déduire le choix final ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA206-EX04</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non. Présenter les deux résultats avec leur périmètre, leur règle et leurs limites, puis identifier la procédure de décision et l'autorité compétente. Le choix ne résulte pas automatiquement d'une formule de combinaison.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 5 — Décrire un désaccord résiduel</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le coût d'un pilote est contesté et aucune preuve complète n'est disponible. Comment préparer le dossier ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA206-EX05</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** conserver les estimations et leurs hypothèses, signaler l'incertitude et proposer une vérification ou une décision conditionnelle si le mandat le permet. Ne pas fabriquer une estimation consensuelle. Une décision motivée peut expliciter les limites qui demeurent.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 6 — Identifier la finalisation</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une consultation se termine et la page affiche « prête pour décision ». Est-ce le DecisionRecord finalisé de R-087 ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA206-EX06</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non nécessairement. Le statut de préparation indique que la matière est soumise à une décision. Seul le processus compétent finalise le document. La source de l'événement opérationnel doit être le dossier finalisé, conformément à la décision d'architecture décrite.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 7 — Décrire une conséquence opérationnelle</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une décision autorise la production d'un guide. Rédiger une fiche de travail.</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA206-EX07</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** identifier la décision source, le périmètre du guide, le responsable pressenti à confirmer, la contrainte de délai et le critère d'achèvement accepté. Le propriétaire opérationnel suit les tâches ; la fiche ne lui attribue pas la décision politique.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 8 — Tester le rejeu</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un même événement finalisé est présenté deux fois au propriétaire opérationnel. Quel résultat attendre dans le modèle ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA206-EX08</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** une conséquence métier dédupliquée, si l'événement et son contenu correspondent. Une divergence de contenu doit être examinée comme conflit, non un second mandat implicite. Le test est simulé et ne prouve pas l'implémentation du contrat.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 9 — Situer UCKK</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe demande que le cours publie la décision avant que le travail puisse commencer. Est-ce un passage obligatoire selon R-087?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA206-EX09</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** non. UCKK peut exploiter indépendamment la décision pour publication, formation ou présentation. La transmission documentée vers Orgo est directe dans ce périmètre. Une règle supplémentaire demanderait un mandat explicite, et ne doit pas être inventée à partir d'une projection.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+  <question type="essay">
+    <name>
+      <text>Exercice 10 — Qualifier une révision</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le pilote est interrompu après deux semaines. L'exécutant doit-il changer le DecisionRecord?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-Q-UCKK-KOA206-EX10</idnumber>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>15</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="markdown">
+      <text>**Corrigé :** conserver le constat et le retourner au chemin de suivi. Si la portée du choix doit changer, demander un examen à l'autorité civique ; la nouvelle décision, si elle existe, sera reliée à l'ancienne. L'opération et la décision ne sont pas le même état.</text>
+    </graderinfo>
+    <responsetemplate format="markdown">
+      <text></text>
+    </responsetemplate>
+  </question>
+</quiz>

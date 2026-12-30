@@ -1,0 +1,22 @@
+{
+  "lot": "UCKK-FR-INTEGRATION-01-2026-12-29",
+  "revision": "option-sans-sauvegarde",
+  "mode": "Intégration locale réelle, additive, sans publication",
+  "fichiers": [
+    {
+      "fichier": "INTEGRER_PREMIER_LOT.ps1",
+      "sha256": "cee144055f96f21e614b01ccebabbc0836c0f3f10094bb0c70620b8e4f920286",
+      "octets": 13566
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "sha256": "4caa03f1ff11724a26b157701292775ca2a321805fec8354768467bbda173efa",
+      "octets": 7521
+    },
+    {
+      "fichier": "integrer_premier_lot.php",
+      "sha256": "e262b0c4d5ba0f34950c5d8bdadc7ef4af269e47224db0074cd3fb81f909f966",
+      "octets": 19912
+    }
+  ]
+}

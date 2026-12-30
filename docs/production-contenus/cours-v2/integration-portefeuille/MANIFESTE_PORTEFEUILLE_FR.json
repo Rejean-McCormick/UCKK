@@ -1,0 +1,39 @@
+{
+  "schema": "uckk.manifeste.portefeuille.fr.v1",
+  "date": "2026-12-29",
+  "langue": "fr",
+  "portefeuilles": 72,
+  "cours": 71,
+  "fichiers": [
+    {
+      "fichier": "INTEGRER_PORTEFEUILLE_FR.ps1",
+      "sha256": "1340ce1ef517b9d81296b56e466772f1292cb35e7316f136c6a502afd2fdaa39",
+      "octets": 15601
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "sha256": "be9fe835c0946b911716488e1a33b6a407931546cf2051ca0f42c76d9b91c40a",
+      "octets": 2363
+    },
+    {
+      "fichier": "MODELE_PORTEFEUILLE_FR.md",
+      "sha256": "3b3e52883bd1394ebc0691a8fb699825ef14fa6bf4cb78b73c44f99f6fcbede4",
+      "octets": 1637
+    },
+    {
+      "fichier": "PORTEFEUILLES_FR.json",
+      "sha256": "1b33a3a04d5bbb2031924ee36e9bf0dbcff50e2a4cc08ec02d0a0b93f1efc022",
+      "octets": 55180
+    },
+    {
+      "fichier": "devoirs_portefeuille.php",
+      "sha256": "699c84156bcb1d8547da6bc6fb84a24435111ac281b6d51576a6992e8a59b710",
+      "octets": 7132
+    },
+    {
+      "fichier": "integrer_portefeuille_fr.php",
+      "sha256": "b5de512881411dde968d659c29cba5515f15b7d0d52b3cca2647bcaf67b69126",
+      "octets": 16958
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "schema": "UCKK-DEFIS-INTERACTIFS-FR-1",
+  "date": "2026-12-29",
+  "bilan": {
+    "cours": 71,
+    "questions": 355,
+    "choix": 1065,
+    "activites": 71,
+    "questions_par_activite": 5
+  },
+  "fichiers": [
+    {
+      "fichier": "DEFIS_INTERACTIFS_FR.json",
+      "octets": 542431,
+      "sha256": "a7fb6d371441e6fee471f3571a3d4d3eaf407c2fb3ad79786830d00546d612e5"
+    },
+    {
+      "fichier": "INTEGRER_DEFIS_FR.ps1",
+      "octets": 15613,
+      "sha256": "560fc7dbdfcbb9ac8de56a6e963814e73a7bdf8db5518087a50a1e026c6560b0"
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "octets": 1481,
+      "sha256": "128099e6cf837417362366befc84524b911546b3a233d79b18370808f06ddf82"
+    },
+    {
+      "fichier": "importer_qcm.php",
+      "octets": 8669,
+      "sha256": "6b6badae3d316a9a6067da5ccae70649551c204cc60eeec81ba86ec746aad171"
+    },
+    {
+      "fichier": "integrer_defis_fr.php",
+      "octets": 22367,
+      "sha256": "72422e5e92069feab497ea4a1d5d73efed1686edb3afce5525735dfbe04115f6"
+    },
+    {
+      "fichier": "liaisons_interactives.php",
+      "octets": 12684,
+      "sha256": "f0db9b16dcb78589c98f23d6d96bc919b13b4b96e2f91d5e96bc8d0311d41d0b"
+    },
+    {
+      "fichier": "quiz_interactifs.php",
+      "octets": 10518,
+      "sha256": "ef42cc9bc9fa0f1b0d3179a5f70a6463370d786bd996693c5fbdfc982483ec70"
+    },
+    {
+      "fichier": "xml/UCKK-AS201.xml",
+      "octets": 9181,
+      "sha256": "61d97df2d421df21f64580514a4c709b14a38504f277e9031e7ed7815235b6c8"
+    },
+    {
+      "fichier": "xml/UCKK-AS202.xml",
+      "octets": 9243,
+      "sha256": "7bf14574cceb24ba842ee95511b9a533227d4c0df9f60597cfe3a3f3736c5b08"
+    },
+    {
+      "fichier": "xml/UCKK-AS203.xml",
+      "octets": 9314,
+      "sha256": "566465a7c357bca5f6c95cf4b72f52ad13489a6b3cd6e41aed0f82e9eab68df3"
+    },
+    {
+      "fichier": "xml/UCKK-AS204.xml",
+      "octets": 9099,
+      "sha256": "ed6f60bc64f61a69b81aa14f3cc61a956f6313bdd236c2821e7f14df98936bb6"
+    },
+    {
+      "fichier": "xml/UCKK-AS205.xml",
+      "octets": 9292,
+      "sha256": "e9fdfde6c33297b0cf89f0b48a2456621b396b4ef5216a48807595ba343f1dfa"
+    },
+    {
+      "fichier": "xml/UCKK-AS206.xml",
+      "octets": 9064,
+      "sha256": "31eae1b0139290c398af7dae37b6329ef474a1dabb1552e0766138ac052f39b0"
+    },
+    {
+      "fichier": "xml/UCKK-AS251.xml",
+      "octets": 9072,
+      "sha256": "1ef0b831fab839c127aa2357974d8623c8852df69beb2a3257498f1080824840"
+    },
+    {
+      "fichier": "xml/UCKK-AS252.xml",
+      "octets": 9025,
+      "sha256": "8e4edc5cf6208962812ccc241fbfb761eb61b2ac5193bd8202226951bb251e35"
+    },
+    {
+      "fichier": "xml/UCKK-EC201.xml",
+      "octets": 9184,
+      "sha256": "8868138fc3b32bf137e82e083e8cca525137179c97c71e33930e76a98a6ef5f8"
+    },
+    {
+      "fichier": "xml/UCKK-EC202.xml",
+      "octets": 9157,
+      "sha256": "c80135d373c7683b3058380e9cc256da0557a85ac6df8241fdb4186f51481b49"
+    },
+    {
+      "fichier": "xml/UCKK-EC203.xml",
+      "octets": 9292,
+      "sha256": "3910221e91d0756f04119a1f058b0caed10ea1f774fdf952b2674b630534de3d"
+    },
+    {
+      "fichier": "xml/UCKK-EC251.xml",
+      "octets": 9332,
+      "sha256": "74bf38f60f25830a189124142eba73ca5abbe88be7e3b07ca97bd220e550adfb"
+    },
+    {
+      "fichier": "xml/UCKK-GJS101.xml",
+      "octets": 9147,
+      "sha256": "53ab0cf5a8a7bf3fe51a1b31d1f0bfec7e2a363713b970a19743be533c22e34d"
+    },
+    {
+      "fichier": "xml/UCKK-GJS102.xml",
+      "octets": 9057,
+      "sha256": "688f0d05ecdd61d938fadbfc7242b998e144d6e450e5632ceb2efbd0a8722e15"
+    },
+    {
+      "fichier": "xml/UCKK-GJS103.xml",
+      "octets": 9212,
+      "sha256": "a07ab6efe486df2d94a2f2b1241524998168d4ed78de2c3ed94411f73ddaf517"
+    },
+    {
+      "fichier": "xml/UCKK-GJS104.xml",
+      "octets": 9074,
+      "sha256": "e9c9ff16b5acd72ea428948eea00586427e5a7f66a5f53942852c74144d7f4c6"
+    },
+    {
+      "fichier": "xml/UCKK-GJS105.xml",
+      "octets": 9032,
+      "sha256": "012c8e3119fa9663fdf217c52fcc5fef519bd01bba762bcfbf86ebcf39c3769f"
+    },
+    {
+      "fichier": "xml/UCKK-GJS106.xml",
+      "octets": 8997,
+      "sha256": "ea318264cb6bc3a96cb7145d8d89f065a27c2ef8c4e6aa7ec396d12fa0c584ee"
+    },
+    {
+      "fichier": "xml/UCKK-GJS107.xml",
+      "octets": 8814,
+      "sha256": "1c859337b59d3402c71fc16b46c57064da7b89b8a7a596d4d51cffbb39abf66b"
+    },
+    {
+      "fichier": "xml/UCKK-GJS108.xml",
+      "octets": 9038,
+      "sha256": "b04f6dfd98973a093ffc9c93e189633dd5231a56e8aaa558179ede5e3b20c9a8"
+    },
+    {
+      "fichier": "xml/UCKK-IS201.xml",
+      "octets": 9257,
+      "sha256": "d63b62a65192e3f58c808499ef3125ff1ad880d260411eb644c8ad89affbab0f"
+    },
+    {
+      "fichier": "xml/UCKK-IS202.xml",
+      "octets": 9365,
+      "sha256": "e8dbbc275788c061789a09ac848b46cdaa71207205052699649cc11c018af743"
+    },
+    {
+      "fichier": "xml/UCKK-IS203.xml",
+      "octets": 9243,
+      "sha256": "41bbdb5d56a6108e2102e4a5ebad62b35709fa2c5ec3633c558faf1ff14a45c3"
+    },
+    {
+      "fichier": "xml/UCKK-KOA101.xml",
+      "octets": 9178,
+      "sha256": "ab9e24c82ee36774bb4bd21ecd8e2374bcdc7253373c50786d6adc770f3cf301"
+    },
+    {
+      "fichier": "xml/UCKK-KOA102.xml",
+      "octets": 9191,
+      "sha256": "771854f2b11b99765a51a8c4b8869e3b70f0158c684f0b93125461eb483b5f2c"
+    },
+    {
+      "fichier": "xml/UCKK-KOA103.xml",
+      "octets": 9283,
+      "sha256": "bcee76632a122854e153fa78520491130fddbe7a1638768ea8ea12947a2ed394"
+    },
+    {
+      "fichier": "xml/UCKK-KOA104.xml",
+      "octets": 9155,
+      "sha256": "f6102969db5dd700853ae9b516fb7fa3a81b2b9a210b26c25076064fff48ce29"
+    },
+    {
+      "fichier": "xml/UCKK-KOA105.xml",
+      "octets": 9275,
+      "sha256": "f66f6e5193161a81f099fadffcdcdaf7c02a0b0cb237afc6e25a77b5c5898d63"
+    },
+    {
+      "fichier": "xml/UCKK-KOA201.xml",
+      "octets": 9213,
+      "sha256": "a8977894a6290aa19e65a9828cb88c39cfb99f70e8eb818caa5f2c0bce02c023"
+    },
+    {
+      "fichier": "xml/UCKK-KOA202.xml",
+      "octets": 9163,
+      "sha256": "5282136e5c3d505c27796eb8549701ecb6c8c57afac6986527a9bf33fdf4bc42"
+    },
+    {
+      "fichier": "xml/UCKK-KOA203.xml",
+      "octets": 8987,
+      "sha256": "e38679a950cbd6da82ec04074a851129be316d7e0e1cbe7dc8fb58908dab220e"
+    },
+    {
+      "fichier": "xml/UCKK-KOA204.xml",
+      "octets": 9225,
+      "sha256": "40599c8105819f287585d3fe965b40e1ce1e1e6b0f02ac46021c429b587b0ee4"
+    },
+    {
+      "fichier": "xml/UCKK-KOA205.xml",
+      "octets": 9348,
+      "sha256": "07695a41c558d5a20f83bb82f295af4ba8d10c558f2d723c1eb1b792d2404ba6"
+    },
+    {
+      "fichier": "xml/UCKK-KOA206.xml",
+      "octets": 9375,
+      "sha256": "af8a9e25eb87d77df0d1f479ed81f52e0020b618469b8793ac3ea0268511dd77"
+    },
+    {
+      "fichier": "xml/UCKK-KOA207.xml",
+      "octets": 9462,
+      "sha256": "5577f86ab0aef8095c8e79f1bcf8deb023b443bb2660b12b5ff27d43acb74c32"
+    },
+    {
+      "fichier": "xml/UCKK-KOA208.xml",
+      "octets": 9125,
+      "sha256": "c44fe27005f2fd53aa85c4fd7326db3b0740b321bb7302f5530682fabae81fe2"
+    },
+    {
+      "fichier": "xml/UCKK-KOA209.xml",
+      "octets": 9330,
+      "sha256": "84c3e8152dd1410c45884f204b5998d957e76d7faab0f59a36c50cf3f83003fc"
+    },
+    {
+      "fichier": "xml/UCKK-KOA210.xml",
+      "octets": 9274,
+      "sha256": "844e3294838167d62e852719cf3180f224a6b9486a41475afcdfa377b45477e9"
+    },
+    {
+      "fichier": "xml/UCKK-KOA211.xml",
+      "octets": 9254,
+      "sha256": "a7d2840af0995eaeac1d42a67badb9f792d49419c8e501232d1fddbc81397c80"
+    },
+    {
+      "fichier": "xml/UCKK-KOA301.xml",
+      "octets": 9472,
+      "sha256": "f0a1272398e1fdbdcb8c7980221734a4d3ba5b6e5abe6b332f81c4506c000562"
+    },
+    {
+      "fichier": "xml/UCKK-KOA302.xml",
+      "octets": 9414,
+      "sha256": "535d4bf526904370940091a8d5b229274c62b264651d95fd655094e4bea6a9e0"
+    },
+    {
+      "fichier": "xml/UCKK-KOA303.xml",
+      "octets": 9285,
+      "sha256": "31835aea171d0654b5a2ca45bb8d52718e863f686f9deee9d11968f036179d2c"
+    },
+    {
+      "fichier": "xml/UCKK-KOA304.xml",
+      "octets": 9516,
+      "sha256": "34f8ea74a40086810d6303056f7930c30fe4f0e5c67485545e74ab6f738ba54e"
+    },
+    {
+      "fichier": "xml/UCKK-KOA305.xml",
+      "octets": 9456,
+      "sha256": "33fd1bd51f1fef0b5b19343cd5b91f31d4e295e2b4734edbd17406c37b2f89e5"
+    },
+    {
+      "fichier": "xml/UCKK-KOA306.xml",
+      "octets": 9728,
+      "sha256": "cd7b598941baff0e354a459ded7583056e836c48d7b868595ec0cc679e1e8de6"
+    },
+    {
+      "fichier": "xml/UCKK-KOA307.xml",
+      "octets": 9538,
+      "sha256": "e09aeac7131835fd6af92c5d13fef4d6042fcfb44eb7319583a9fc67d07cfb1c"
+    },
+    {
+      "fichier": "xml/UCKK-KOA308.xml",
+      "octets": 9585,
+      "sha256": "dc473aaaa362d54c3e060b704ea86471c169c8133842f3583a1ec3c022991363"
+    },
+    {
+      "fichier": "xml/UCKK-KOA309.xml",
+      "octets": 9647,
+      "sha256": "a9cc57e0d58cf52d6b51d7277b3c05cca355a7c82bb8596cf846026799f90483"
+    },
+    {
+      "fichier": "xml/UCKK-KOA399.xml",
+      "octets": 9686,
+      "sha256": "f7a56886d563c12cb1808d05b483ae70c564d6d82fa83e07e3c92e67e74e8666"
+    },
+    {
+      "fichier": "xml/UCKK-SP201.xml",
+      "octets": 9345,
+      "sha256": "abe1ae105d6ba7f88b8d2a838648af59342e2674948cd31606513aab2dcd36a0"
+    },
+    {
+      "fichier": "xml/UCKK-SP202.xml",
+      "octets": 9224,
+      "sha256": "80bbc66dadc5f09b488dcc1abc8b74b1b150f1be640387ad0d1293dd970f9268"
+    },
+    {
+      "fichier": "xml/UCKK-SP203.xml",
+      "octets": 9207,
+      "sha256": "895bce98933f1ad3a86f9d4d40187e0e43a3d050de5854f29849e60567b8f7df"
+    },
+    {
+      "fichier": "xml/UCKK-SP204.xml",
+      "octets": 9348,
+      "sha256": "309b075c990f61f1e2dfb1193f7a7579467baf94ca2f0b907ee0c8982c0d9568"
+    },
+    {
+      "fichier": "xml/UCKK-SP205.xml",
+      "octets": 9283,
+      "sha256": "0b96315e3c07925dab998a37ebbc3522ceb4c70031c7060040d7ff4fc25eaa40"
+    },
+    {
+      "fichier": "xml/UCKK-SP206.xml",
+      "octets": 9174,
+      "sha256": "d6ae885dfd9c45fec2181558429c92ad456fa9d1ca8069b1fa19274e5eb1e1a7"
+    },
+    {
+      "fichier": "xml/UCKK-SP207.xml",
+      "octets": 9250,
+      "sha256": "f5a23b38032039c4953c49c27b25f5909b5cd9308c4c43e85bc08c187063d6ec"
+    },
+    {
+      "fichier": "xml/UCKK-SP251.xml",
+      "octets": 9544,
+      "sha256": "c009f0138a761372bd9091cc98b6d016d69e838000bb08a20796b05976ec46cb"
+    },
+    {
+      "fichier": "xml/UCKK-SP252.xml",
+      "octets": 9342,
+      "sha256": "bf0f9aa08a89fbba021f7a0d882409b7c4cc5f07c4cf780984e5375b1ee5babf"
+    },
+    {
+      "fichier": "xml/UCKK-SP253.xml",
+      "octets": 9372,
+      "sha256": "a2256a367225577a85e1197f1ccd225380e7fbfbd378deb8d99bb5875e439dbd"
+    },
+    {
+      "fichier": "xml/UCKK-SP254.xml",
+      "octets": 9373,
+      "sha256": "838b19a04ceb6fcb3625be86a6197710e4eaa88702d8d0334c2b4bc25ae53fc5"
+    },
+    {
+      "fichier": "xml/UCKK-SP399.xml",
+      "octets": 9405,
+      "sha256": "ce7a05c63616b3b22d289416941fd4c9433ca2c6af0ebceede8d83c19e5b9595"
+    },
+    {
+      "fichier": "xml/UCKK-TC101.xml",
+      "octets": 9023,
+      "sha256": "735577b2c4ac952bff49d93ef8eb2a8c9a9ea8835f6c10e7616ec60da620dd53"
+    },
+    {
+      "fichier": "xml/UCKK-TC102.xml",
+      "octets": 8966,
+      "sha256": "d9e7ddffac9a69d6bcf8463e7d8d40b7c9381cfdc28e2f3e9fc716c77bd91c6c"
+    },
+    {
+      "fichier": "xml/UCKK-TC103.xml",
+      "octets": 8908,
+      "sha256": "81fc9a3726df89656bd03f120d9c46e81d78d2c032d3a839218262607a71fba2"
+    },
+    {
+      "fichier": "xml/UCKK-TC104.xml",
+      "octets": 9049,
+      "sha256": "1a6ad2df9ea280a43637385ef27a80b7c6d4948380c79f70ed9b44163a039a0c"
+    },
+    {
+      "fichier": "xml/UCKK-TC105.xml",
+      "octets": 9050,
+      "sha256": "f16efe3ff5a4dddec54853dc3339c77b583b54769c14e298d96dd39419fd61a4"
+    },
+    {
+      "fichier": "xml/UCKK-TC106.xml",
+      "octets": 9099,
+      "sha256": "d7b033c1024dd1b09bfe6180a559086930c189bedbb716b5c9e362d433ab9427"
+    },
+    {
+      "fichier": "xml/UCKK-TC107.xml",
+      "octets": 9010,
+      "sha256": "fe4049fa5a263eb72235420e7d40db66a69d26f9b3d37a6c78d73e027daf351b"
+    },
+    {
+      "fichier": "xml/UCKK-TC108.xml",
+      "octets": 8995,
+      "sha256": "c70373255d0934b40ec29ec4c310ba9c50d0fc48042effe946d8ca28abb3a870"
+    },
+    {
+      "fichier": "xml/UCKK-TC109.xml",
+      "octets": 8909,
+      "sha256": "8dc423bec19ec2056e02a15198a91c7731920fbf4045fd23bd273366cae42dbf"
+    },
+    {
+      "fichier": "xml/UCKK-TC110.xml",
+      "octets": 8894,
+      "sha256": "1860fb49681d41c76f0351c9b46680d9c6b3a25b082fec0727eb8d3e32f5794d"
+    }
+  ]
+}

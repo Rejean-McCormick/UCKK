@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Conclusion non présumée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux personnes donnent des chronologies contradictoires d'un incident. Quelle première étape méthodique choisir ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC108-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Fusionner les récits en une chronologie moyenne.</text>
+      <feedback format="markdown">
+        <text>La fusion efface les contradictions utiles.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Construire une chronologie avec les sources disponibles, les divergences et les éléments manquants.</text>
+      <feedback format="markdown">
+        <text>Cette démarche distingue les éléments de la conclusion recherchée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Retenir la chronologie de la personne qui occupe le rôle supérieur.</text>
+      <feedback format="markdown">
+        <text>Le statut ne confirme pas une version des faits.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mesure temporaire</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une diffusion est contestée et pourrait continuer à exposer des données. Quelle mesure provisoire est proportionnée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC108-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Limiter l'accès le temps de l'examen, motiver la mesure et prévoir son réexamen.</text>
+      <feedback format="markdown">
+        <text>La protection temporaire ne présume pas d'un manquement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Annoncer immédiatement une sanction définitive.</text>
+      <feedback format="markdown">
+        <text>La responsabilité n'a pas encore été établie.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Maintenir l'accès au nom de la neutralité.</text>
+      <feedback format="markdown">
+        <text>Ne rien faire peut prolonger le risque identifié.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mandat de méthode</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un titulaire du rôle d'Inquisiteur demande d'accéder à tout un registre au-delà de ses permissions. Quel principe appliquer ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC108-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Ouvrir tous les accès en vertu du nom du rôle.</text>
+      <feedback format="markdown">
+        <text>Le nom symbolique ne crée pas de compétence supplémentaire.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Refuser même les traces pertinentes autorisées.</text>
+      <feedback format="markdown">
+        <text>La protection n'exclut pas une enquête dans le cadre permis.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier son mandat et les autorisations nécessaires à l'objet examiné.</text>
+      <feedback format="markdown">
+        <text>Le rôle méthodologique ne confère pas un accès illimité.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Preuves et popularité</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne peu appréciée fournit un document attribuable ; une figure populaire affirme le contraire sans preuve. Comment examiner le désaccord ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC108-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Accepter mécaniquement le document sans vérifier sa portée.</text>
+      <feedback format="markdown">
+        <text>Une pièce attribuable peut néanmoins être insuffisante.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier le document et les deux propositions indépendamment de la popularité.</text>
+      <feedback format="markdown">
+        <text>La qualité argumentative est distincte du statut social.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Retenir l'affirmation majoritairement soutenue.</text>
+      <feedback format="markdown">
+        <text>Une préférence publique ne démontre pas un fait.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Réparation adaptée</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une enquête établit qu'un accès a été retiré par suite d'une consigne ambiguë. Quelle réponse traite le problème ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC108-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Rétablir l'accès si autorisé, clarifier la consigne et prévoir un recours.</text>
+      <feedback format="markdown">
+        <text>La réparation et la prévention visent le mécanisme établi.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Punir la personne qui a signalé l'ambiguïté.</text>
+      <feedback format="markdown">
+        <text>Le signalement n'est pas le manquement constaté.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Ne modifier que le vocabulaire public sans corriger l'accès.</text>
+      <feedback format="markdown">
+        <text>La représentation ne suffit pas à restaurer la situation.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

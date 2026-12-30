@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Besoin plutôt qu’écran</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un service externe donne accès à une fonction dont une équipe a besoin. Avant de réaliser une capacité propre, que doit-elle analyser ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA307-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Le besoin exact, la maîtrise nécessaire, les coûts d’accessibilité, d’entretien et d’évolution.</text>
+      <feedback format="markdown">
+        <text>Reproduire une fonction suppose de prendre en charge son cycle de vie, sans copier tout un système.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre précis d’écrans à reproduire pour conserver une apparence familière.</text>
+      <feedback format="markdown">
+        <text>L’apparence ne constitue pas une analyse de besoin ni de maintenance.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La possibilité de supprimer immédiatement tout service externe par principe.</text>
+      <feedback format="markdown">
+        <text>La décision dépend des coûts, des compétences et des dépendances réelles.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Contrat entre domaines</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un domaine souhaite changer un état dont le service externe est propriétaire. Quel échange est approprié ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA307-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Adresser une demande de modification au propriétaire selon un contrat reconnu.</text>
+      <feedback format="markdown">
+        <text>Une demande exprime une intention ; seul le propriétaire admet la mutation de son état.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Traiter le rendu de consultation comme un formulaire de mutation universelle.</text>
+      <feedback format="markdown">
+        <text>La consultation d’une vue ne confère pas une permission de modifier.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Modifier les données du service directement grâce à un accès partagé.</text>
+      <feedback format="markdown">
+        <text>Cela supprimerait la séparation des responsabilités.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Sortie réelle</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une intégration externe satisfait le besoin quotidien. Quel essai rend le choix plus durable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA307-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Supposer la continuité à partir du confort d’usage actuel.</text>
+      <feedback format="markdown">
+        <text>La qualité d’usage n’établit pas la capacité de reprendre le service autrement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Simuler la perte du service, le retrait d’autorité, l’export et les conséquences à reprendre.</text>
+      <feedback format="markdown">
+        <text>La dépendance et la possibilité effective d’une sortie doivent être éprouvées.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Vérifier que les écrans externes ressemblent à ceux utilisés en interne.</text>
+      <feedback format="markdown">
+        <text>La cohérence visuelle ne garantit ni portabilité ni remplacement.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Fait ou intention</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un système externe transmet un message signalant qu’une opération a été engagée. Comment classer cet échange ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA307-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Comme un événement décrivant un fait, à distinguer d’une demande de changement.</text>
+      <feedback format="markdown">
+        <text>L’événement relate une transition effectuée dans son domaine, non une commande.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Comme une simple représentation de lecture sans origine à tracer.</text>
+      <feedback format="markdown">
+        <text>Un événement demande une origine et un contexte identifiables.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Comme une autorisation générale de modifier l’état correspondant ailleurs.</text>
+      <feedback format="markdown">
+        <text>Une notification de fait ne transfère pas les droits de mutation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Choisir et réviser</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux équipes hésitent entre produire une fonction native ou la raccorder à un service externe. Quel dossier éclaire leur choix ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA307-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Coût complet, maîtrise du cycle de vie, contrats, dépendances, sortie et critères de révision.</text>
+      <feedback format="markdown">
+        <text>Les deux stratégies peuvent être justifiées selon leurs conditions respectives.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un classement donnant toujours raison au service le plus rapide à installer.</text>
+      <feedback format="markdown">
+        <text>La facilité initiale peut masquer une dépendance et un coût de sortie.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Un classement plaçant toujours la fonction native en premier.</text>
+      <feedback format="markdown">
+        <text>L’autonomie recherchée peut dépendre du coût réel d’entretien et des compétences.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Incidence d'une règle</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une réforme supprime une attestation à fournir. Les usagers gagnent du temps mais les agents doivent vérifier d'autres informations. Comment étudier ses effets ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP207-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Déclarer un gain général d'après le seul temps économisé par les usagers.</text>
+      <feedback format="markdown">
+        <text>L'analyse ignore la charge transférée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Déclarer un échec parce que les agents ont une tâche supplémentaire.</text>
+      <feedback format="markdown">
+        <text>Une nouvelle charge peut être justifiée par le résultat global.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Comparer les nouvelles possibilités d'accès, la charge déplacée et les incitatifs pour les rôles concernés.</text>
+      <feedback format="markdown">
+        <text>La réforme redistribue coûts et comportements possibles.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Essai de réforme</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une équipe envisage une nouvelle procédure mais ignore ses conséquences. Quel essai rend la décision révisable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP207-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Périmètre autorisé et borné, état initial, résultats attendus et critères d'interruption.</text>
+      <feedback format="markdown">
+        <text>L'essai rend les effets comparables et le retour possible.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Adoption immédiate pour tous les dossiers sans condition de révision.</text>
+      <feedback format="markdown">
+        <text>La portée des conséquences deviendrait moins maîtrisable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Expérience sans objectifs observables, jugée après selon les impressions.</text>
+      <feedback format="markdown">
+        <text>Le résultat ne serait pas vérifiable.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Symptôme et mécanisme</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Sur vingt demandes d'une simulation, quatre échouent à une étape. Quelle conclusion est justifiée ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP207-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Les quatre personnes sont nécessairement moins compétentes.</text>
+      <feedback format="markdown">
+        <text>Le chiffre ne justifie pas une attribution aux personnes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Un symptôme quantifié : il reste à examiner les conditions de cette étape et tester les causes possibles.</text>
+      <feedback format="markdown">
+        <text>Le chiffre seul ne révèle pas le mécanisme causal.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La règle responsable de l'échec est nécessairement inutile.</text>
+      <feedback format="markdown">
+        <text>Elle peut avoir une fonction protectrice ou être mal appliquée.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Protection et variante</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une condition de preuve rend un service difficile d'accès, mais permet de vérifier le besoin. Quelle alternative tester ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP207-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Supprimer la preuve sans remplacer sa fonction.</text>
+      <feedback format="markdown">
+        <text>Cela peut créer un nouveau problème d'accès ou d'équité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Rendre obligatoire une preuve différente mais plus exigeante sans étudier les effets.</text>
+      <feedback format="markdown">
+        <text>Le changement peut simplement déplacer la barrière.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une forme de preuve proportionnée qui conserve la vérification nécessaire tout en réduisant l'obstacle.</text>
+      <feedback format="markdown">
+        <text>La variante maintient la fonction de la règle.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Note de réforme</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une proposition affirme « supprimer la bureaucratie » sans reproduire la règle visée. Que devrait comporter une note recevable ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-SP207-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Source et version de la règle, diagnostic, rédaction proposée, autorité et méthode d'évaluation.</text>
+      <feedback format="markdown">
+        <text>La réforme devient précise, contestable et révisable.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La seule liste des insatisfactions exprimées.</text>
+      <feedback format="markdown">
+        <text>Les observations ne suffisent pas à définir une modification.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une déclaration du résultat espéré sans mesure ni autorité.</text>
+      <feedback format="markdown">
+        <text>On ne saurait ni évaluer ni adopter formellement cette proposition.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

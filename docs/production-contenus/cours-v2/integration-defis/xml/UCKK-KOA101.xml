@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Mission et accès</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une personne rejoint le mouvement et souhaite modifier les inscriptions du campus. Quel principe doit guider sa première demande ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA101-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Lui confier les droits de modification dès son adhésion.</text>
+      <feedback format="markdown">
+        <text>L’adhésion ne confère pas une capacité sur les états du campus.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Lui confier les droits dès qu’elle contribue à une discussion.</text>
+      <feedback format="markdown">
+        <text>Participer à une discussion ne crée pas une permission administrative.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Vérifier son rôle et ses permissions propres au campus.</text>
+      <feedback format="markdown">
+        <text>L’appartenance collective et l’autorisation technique relèvent de décisions distinctes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Responsabilité d’une tâche</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une décision citoyenne aboutit à la proposition d’une tâche. Dans la carte étudiée, où modéliser le suivi de son exécution ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA101-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Dans l’espace civique, qui hériterait de la responsabilité d’exécution.</text>
+      <feedback format="markdown">
+        <text>Les états civique et opérationnel restent distincts.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Dans le domaine de travail d’Orgo, en référence à la décision.</text>
+      <feedback format="markdown">
+        <text>Orgo porte l’état opérationnel ; la décision garde son propriétaire civique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Dans la présentation Koali Spaces, avec une case à cocher.</text>
+      <feedback format="markdown">
+        <text>La présentation n’acquiert pas la propriété du travail.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Cycles indépendants</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une source vient d’être acquise par un groupe. Quel statut convient avant d’étudier ses affirmations ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA101-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Connaissance reconnue après son affichage dans un espace.</text>
+      <feedback format="markdown">
+        <text>L’affichage ne change pas le statut épistémique de la source.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Source identifiée, validation encore à établir.</text>
+      <feedback format="markdown">
+        <text>L’acquisition précède l’examen et la reconnaissance éventuelle.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Connaissance reconnue dès son acquisition.</text>
+      <feedback format="markdown">
+        <text>L’acquisition n’atteste pas la validité de ses assertions.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Un hôte, plusieurs domaines</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux composants sont regroupés sur le même ordinateur. Quelle carte rend le mieux compte de leur architecture ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA101-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Une carte dans laquelle le propriétaire est nécessairement l’administrateur de cet ordinateur.</text>
+      <feedback format="markdown">
+        <text>La gestion de l’hôte ne confère pas l’autorité métier.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une carte des objets sans responsables, puisque l’infrastructure est commune.</text>
+      <feedback format="markdown">
+        <text>L’hébergement ne dispense pas de distinguer les responsabilités.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Une carte des objets, propriétaires logiques et consommateurs, distincte de l’hébergement.</text>
+      <feedback format="markdown">
+        <text>La proximité physique ne fusionne pas les décisions sur les états.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Réception ou résultat</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un formulaire indique qu’une demande de travail est acceptée, sans autre reçu. Que montrer dans le suivi ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-KOA101-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Travail accompli grâce à l’accusé de réception.</text>
+      <feedback format="markdown">
+        <text>Une admission ne prouve pas l’achèvement.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Travail refusé parce que sa preuve finale manque.</text>
+      <feedback format="markdown">
+        <text>L’absence de résultat terminal ne prouve pas non plus un échec.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Demande reçue ou admise ; résultat terminal encore inconnu.</text>
+      <feedback format="markdown">
+        <text>Le résultat d’une action demande une preuve distincte de sa réception.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

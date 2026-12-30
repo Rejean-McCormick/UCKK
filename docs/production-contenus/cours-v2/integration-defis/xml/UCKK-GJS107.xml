@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Composantes et interfaces</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un projet comprend accueil, formation et évaluation. Que préciser pour rendre ses composantes contrôlables ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS107-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>La liste complète des participants sans responsabilités.</text>
+      <feedback format="markdown">
+        <text>Les rôles et les interfaces restent implicites.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Le résultat, le responsable, les critères, les coûts et les passages entre composantes.</text>
+      <feedback format="markdown">
+        <text>L'architecture décrit les résultats nécessaires aux étapes suivantes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une liste de dates et de titres de séances uniquement.</text>
+      <feedback format="markdown">
+        <text>Elle ne décrit pas les livrables et les conditions de transmission.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Ressources et effets</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un partenaire finance cent places de formation. Quel jalon renseigne mieux sur l'utilité réelle ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS107-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Une tâche de compétence démontrée par les participants, en tenant compte de l'accès et des limites.</text>
+      <feedback format="markdown">
+        <text>Les places financées sont une ressource, non l'effet attendu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le montant intégralement dépensé.</text>
+      <feedback format="markdown">
+        <text>La consommation budgétaire n'établit pas l'apprentissage.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Le nombre de places annoncées sans vérification d'accès.</text>
+      <feedback format="markdown">
+        <text>L'annonce ne démontre pas une participation effective.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Passage entre blocs</text>
+    </name>
+    <questiontext format="markdown">
+      <text>La préparation a produit un support, mais l'accueil ne sait pas si les participants peuvent l'utiliser. Quel résultat vérifier avant l'activité ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS107-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>La seule date de livraison du support.</text>
+      <feedback format="markdown">
+        <text>L'échéance tenue ne garantit pas l'utilisabilité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La quantité de pages du support.</text>
+      <feedback format="markdown">
+        <text>Le volume ne démontre pas l'accessibilité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>La compatibilité du support avec leurs conditions d'accès et les besoins identifiés.</text>
+      <feedback format="markdown">
+        <text>Un livrable doit pouvoir être employé par la composante suivante.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Coût d'une option</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Deux séances coûtent chacune 180 unités, la préparation 90 et l'évaluation 70. Quel minimum documenté retenir avant autres charges ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS107-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>340 unités.</text>
+      <feedback format="markdown">
+        <text>Le calcul omet une séance et une ou plusieurs composantes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>520 unités.</text>
+      <feedback format="markdown">
+        <text>Deux fois 180 + 90 + 70 donne 520.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>360 unités.</text>
+      <feedback format="markdown">
+        <text>Cela omet préparation et évaluation.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Gouvernance d'essai</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Le tableau d'indicateurs d'un atelier affiche des résultats favorables. Qui peut autoriser sa prolongation ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-GJS107-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>L'instance habilitée, à partir des résultats, contraintes et objections examinés.</text>
+      <feedback format="markdown">
+        <text>L'indicateur éclaire le choix sans exercer d'autorité.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La personne qui a produit le tableau, de ce seul fait.</text>
+      <feedback format="markdown">
+        <text>La responsabilité de mesure ne constitue pas un mandat de décision.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La première équipe à demander la prolongation.</text>
+      <feedback format="markdown">
+        <text>Une proposition n'autorise pas automatiquement l'exécution.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

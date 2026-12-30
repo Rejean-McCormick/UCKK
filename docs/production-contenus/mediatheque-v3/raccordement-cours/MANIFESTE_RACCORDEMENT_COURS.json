@@ -1,0 +1,51 @@
+{
+  "lot": "UCKK-FR-RACCORDEMENT-COURS-03-2026-12-29",
+  "correctif": "1 - formats HTML et reprise transactionnelle",
+  "fichiers": [
+    {
+      "fichier": "AUDIT_CORPUS_COURS_FR.md",
+      "sha256": "38db15d4a60769e6a0578aacb2abb54cd9cdcd77e53ae1a75a8911d05000b365",
+      "octets": 2023
+    },
+    {
+      "fichier": "CORPUS_COURS_FR.json",
+      "sha256": "7e646ecadaf6c6d10db60cf1cf6449e49a9d2f3d7f8eaf3e56c6dd8d9108ad95",
+      "octets": 422819
+    },
+    {
+      "fichier": "LISEZ_MOI.md",
+      "sha256": "23ff24c50de7b761e9283db2557ae5dad4753e65ce4eb7a17b94cb94eac1aaac",
+      "octets": 5193
+    },
+    {
+      "fichier": "RACCORDER_COURS_FR.ps1",
+      "sha256": "e5cbf7aec99d215893637026ecd7ccd98bf47bd3d4f2275653fb3c60eb1eafb2",
+      "octets": 13859
+    },
+    {
+      "fichier": "collections_cours.php",
+      "sha256": "6f243967af4639cf22438303aa613b2e1a0c94ed0f2853dbaf28b41c41d308ae",
+      "octets": 19118
+    },
+    {
+      "fichier": "pages_cours.php",
+      "sha256": "8071f592d12439180cf749ae5187a43e70daa6a671814c7f4883602745a56a15",
+      "octets": 15909
+    },
+    {
+      "fichier": "raccorder_cours_fr.php",
+      "sha256": "6c84f5c4d7aa5de5b3a7bf5722b50138abbedb1b3342141aa3f9e15b9e9433f2",
+      "octets": 15964
+    }
+  ],
+  "versions_precedentes": {
+    "AUDIT_CORPUS_COURS_FR.md": "38db15d4a60769e6a0578aacb2abb54cd9cdcd77e53ae1a75a8911d05000b365",
+    "CORPUS_COURS_FR.json": "7e646ecadaf6c6d10db60cf1cf6449e49a9d2f3d7f8eaf3e56c6dd8d9108ad95",
+    "LISEZ_MOI.md": "cd2fe82d8a84f6d9f962a7645df2b301de602aa2bb2382b5e489f8f11f729f8a",
+    "MANIFESTE_RACCORDEMENT_COURS.json": "3df3a6b5b26fe6296e3ef091b0052708010975d4c3c0bda36b96aa52b19bb41f",
+    "RACCORDER_COURS_FR.ps1": "e5cbf7aec99d215893637026ecd7ccd98bf47bd3d4f2275653fb3c60eb1eafb2",
+    "collections_cours.php": "6f243967af4639cf22438303aa613b2e1a0c94ed0f2853dbaf28b41c41d308ae",
+    "pages_cours.php": "be3b3f24817772ef41ff1df6544d84c786d708c33a1dc2ba27c4f939e45d012d",
+    "raccorder_cours_fr.php": "b6c0b7c424521a26b36d2e03dda4e713ad2b27d135ecd265dc268a204ea36888"
+  }
+}

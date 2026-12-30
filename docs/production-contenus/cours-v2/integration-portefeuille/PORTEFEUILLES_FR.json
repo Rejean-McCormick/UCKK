@@ -1,0 +1,584 @@
+{
+  "schema": "uckk.portefeuille.fr.v1",
+  "date": "2026-12-29",
+  "langue": "fr",
+  "bilan": {
+    "cours": 71,
+    "portefeuilles": 72,
+    "consignes_reflexives": 355,
+    "competences_sources": 213,
+    "devoirs_sources": 213,
+    "guides_et_pages_sources": 142,
+    "liens_transversaux": 71
+  },
+  "cours": [
+    {
+      "code": "UCKK-TC101",
+      "question_reflexive": "À quel moment une relation de votre carte a-t-elle cessé de paraître évidente après votre vérification ?",
+      "trace_synthese": "Sélectionnez une proposition annotée et le passage du journal qui explique pourquoi sa qualification a changé.",
+      "comparaison": "Comparez l'ancienne liaison à la liaison corrigée en nommant précisément la source ou l'incertitude introduite.",
+      "limite": "Signalez une inférence qui demeure fragile, sans transformer une variation statistique en intention attribuée à autrui.",
+      "reinvestissement": "Expliquez comment ce contrôle des relations pourrait améliorer une nouvelle cartographie de problème, en séparant constat et hypothèse."
+    },
+    {
+      "code": "UCKK-TC102",
+      "question_reflexive": "Qu'est-ce qui a rendu votre décision collective plus explicable et contestable, au-delà d'un vote réussi ?",
+      "trace_synthese": "Sélectionnez un fragment du dossier de décision et une objection conservée dans votre procès-verbal simulé.",
+      "comparaison": "Distinguez les préférences exprimées des avis techniques et comparez leur traitement dans les deux versions de votre décision.",
+      "limite": "Nommez une limite du mandat ou de la pondération sans revendiquer une expertise que vous n'avez pas établie.",
+      "reinvestissement": "Proposez un principe de consultation que vous pourriez réutiliser pour un autre choix collectif, avec une condition de réexamen."
+    },
+    {
+      "code": "UCKK-TC103",
+      "question_reflexive": "Une réduction de temps observée dans votre audit signifie-t-elle nécessairement un gain d'utilité pour les bénéficiaires ?",
+      "trace_synthese": "Sélectionnez une étape de votre chaîne d'utilité et le calcul comparatif où sa charge est devenue visible.",
+      "comparaison": "Comparez les changements de temps et de résultat, en signalant si une personne supporte désormais un effort supplémentaire.",
+      "limite": "Indiquez un indicateur absent ou une hypothèse insuffisamment éprouvée dans votre essai simulé de traitement des dossiers.",
+      "reinvestissement": "Formulez un seuil de réexamen transférable à un autre service afin que la recherche d'efficacité préserve son utilité."
+    },
+    {
+      "code": "UCKK-TC104",
+      "question_reflexive": "Quel droit de décision apparaît dans votre carte des flux alors qu'il restait invisible dans les seuls montants ?",
+      "trace_synthese": "Sélectionnez une conversion annotée et un extrait du dossier où vous avez explicité une dépendance institutionnelle.",
+      "comparaison": "Comparez les deux représentations du financement ou des stocks en distinguant montant, période, unité et contrôle des données.",
+      "limite": "Signalez ce que votre bilan ne permet pas de conclure faute d'information sur les conditions d'exploitation.",
+      "reinvestissement": "Décrivez une façon de cartographier un autre échange sans confondre circulation des ressources et pouvoir de décider."
+    },
+    {
+      "code": "UCKK-TC105",
+      "question_reflexive": "Quelle distinction entre fait, symbole et proposition morale a changé votre manière d'interpréter un récit ?",
+      "trace_synthese": "Sélectionnez une annotation et un passage de votre fiction originale qui montre une révision importante de votre lecture.",
+      "comparaison": "Comparez deux interprétations déjà produites, en distinguant ce que le récit contient et ce que vous y projetez.",
+      "limite": "Nommez une analogie séduisante mais insuffisante pour tirer une conclusion documentaire sur des situations réelles.",
+      "reinvestissement": "Expliquez comment cette séparation des statuts orienterait la notice d'un nouveau récit sans présenter une fiction comme preuve."
+    },
+    {
+      "code": "UCKK-TC106",
+      "question_reflexive": "Comment avez-vous adapté l'invitation à coopérer sans promettre des accès qui restaient incertains ?",
+      "trace_synthese": "Sélectionnez deux messages de vos corridors et un élément commun qui documente les conditions réelles de contribution.",
+      "comparaison": "Comparez leur formulation et leurs mécanismes de réponse, en explicitant ce qui demeure volontaire pour chaque public.",
+      "limite": "Repérez une promesse, une contrainte ou un rôle encore insuffisamment clarifié dans le projet fictif.",
+      "reinvestissement": "Proposez une règle de coopération réutilisable qui permettrait aux personnes concernées de contester un engagement ou de se retirer."
+    },
+    {
+      "code": "UCKK-TC107",
+      "question_reflexive": "Quelle transition du cycle connaissance, décision, action et mémoire vous a demandé le plus de vérifications ?",
+      "trace_synthese": "Sélectionnez deux fiches réalisées et une trace où une objection a modifié la transition entre elles.",
+      "comparaison": "Comparez le mandat initial avec le résultat de l'essai ou de la livraison, sans confondre expérimentation et approbation.",
+      "limite": "Montrez ce que votre fiche mémoire ne permet pas d'établir sur les effets du document produit.",
+      "reinvestissement": "Décrivez comment une autre production pourrait être reprise grâce à une chaîne de décisions et de traces mieux documentée."
+    },
+    {
+      "code": "UCKK-TC108",
+      "question_reflexive": "À quel moment votre démarche d'intégrité a-t-elle changé grâce à une contradiction fondée sur une pièce ?",
+      "trace_synthese": "Sélectionnez une règle de participation existante et un extrait de votre analyse qui en explicite la portée réelle.",
+      "comparaison": "Comparez la permission initiale avec l'usage envisagé, puis exposez pourquoi la décision doit pouvoir être réexaminée.",
+      "limite": "Nommez une information qu'un contrôle n'a pas besoin de révéler et retirez tout renseignement personnel des extraits.",
+      "reinvestissement": "Décrivez une règle de traitement des différends transférable à une autre activité collective qui protège les personnes concernées."
+    },
+    {
+      "code": "UCKK-TC109",
+      "question_reflexive": "Comment avez-vous distingué l'intérêt pédagogique de la scène du risque imposé à ses participants ?",
+      "trace_synthese": "Sélectionnez un extrait de scénario et un élément de la grille de risques ayant motivé votre révision.",
+      "comparaison": "Comparez les versions avant et après, en expliquant l'effet attendu d'une garantie de participation ou d'arrêt.",
+      "limite": "Signalez une incertitude de réception ou de diffusion et excluez du portefeuille toute captation non expressément autorisée.",
+      "reinvestissement": "Proposez une règle transférable à un prochain défi afin qu'une représentation puisse éduquer sans exposer les personnes."
+    },
+    {
+      "code": "UCKK-TC110",
+      "question_reflexive": "Quel changement de votre procès-verbal a rendu la recommandation plus fidèle à la délibération ?",
+      "trace_synthese": "Sélectionnez une proposition amendée et la ligne de suivi qui conserve l'objection ou la contrainte nouvelle.",
+      "comparaison": "Comparez les comptes rendus des deux séances, en distinguant consultation, décision sous mandat et engagement d'action.",
+      "limite": "Indiquez ce qui reste contestable ou insuffisamment documenté, sans attribuer une intention aux participants de la simulation.",
+      "reinvestissement": "Formulez une méthode de mémoire collective réutilisable pour qu'une nouvelle assemblée puisse retrouver les raisons et limites d'une décision."
+    },
+    {
+      "code": "UCKK-GJS101",
+      "question_reflexive": "Quelle relation révélée par votre cartographie a changé votre compréhension du parcours d'un demandeur ?",
+      "trace_synthese": "Sélectionnez un fragment de carte et une vérification du tableau de relations montrant une correction significative.",
+      "comparaison": "Comparez les premières et secondes représentations en distinguant les dépendances effectivement établies des liens seulement supposés.",
+      "limite": "Signalez une règle inaccessible ou une information manquante qui empêche de décrire un parcours avec certitude.",
+      "reinvestissement": "Expliquez comment vous pourriez réemployer cette démarche de cartographie dans un autre processus, avec une amélioration prudente et réversible."
+    },
+    {
+      "code": "UCKK-GJS102",
+      "question_reflexive": "Quel écart avez-vous découvert entre la visibilité d'une personne et les compétences qu'on lui suppose ?",
+      "trace_synthese": "Sélectionnez un schéma de transformations et un extrait de la boucle de rétroaction de votre diagnostic.",
+      "comparaison": "Comparez les deux fonctionnements simulés en explicitant comment un incitatif transforme visibilité, accès ou opportunités.",
+      "limite": "Indiquez une limite de votre indicateur qui interdit de conclure que la réputation constitue une preuve de compétence.",
+      "reinvestissement": "Décrivez comment vous pourriez tester une autre boucle de recommandation sans présumer qu'elle améliore équitablement les possibilités d'accès."
+    },
+    {
+      "code": "UCKK-GJS103",
+      "question_reflexive": "Quelle objection a rendu votre projet de coopération plus réaliste que sa première présentation ?",
+      "trace_synthese": "Sélectionnez un extrait de la proposition initiale et la ligne de budget ou de capacités qui a été corrigée.",
+      "comparaison": "Comparez les limites des deux versions en nommant ce que l'essai restreint rend réellement vérifiable.",
+      "limite": "Précisez une autorisation, un coût ou une ressource dont l'incertitude interdit de confirmer l'engagement du partenaire fictif.",
+      "reinvestissement": "Décrivez un principe de négociation transférable à une autre intervention, où report et réduction restent des options légitimes."
+    },
+    {
+      "code": "UCKK-GJS104",
+      "question_reflexive": "Quel élément contradictoire a le plus modifié votre qualification d'un constat dans l'enquête ?",
+      "trace_synthese": "Sélectionnez une assertion de votre matrice de provenance et le passage du rapport qui signale la divergence.",
+      "comparaison": "Comparez votre interprétation initiale avec sa version corrigée, notamment les effets d'une définition administrative différente.",
+      "limite": "Expliquez pourquoi le dossier ne permet pas encore d'attribuer une cause, une intention ou une faute à une personne identifiée.",
+      "reinvestissement": "Formulez une règle de vérification et de communication que vous pourriez appliquer dans une enquête documentaire différente."
+    },
+    {
+      "code": "UCKK-GJS105",
+      "question_reflexive": "Quel point du mandat ou de la règle de décision a le plus changé le résultat interprété ?",
+      "trace_synthese": "Sélectionnez le calcul d'une résolution et la partie du procès-verbal qui trace une condition ou une objection.",
+      "comparaison": "Comparez deux lectures du résultat en distinguant le quorum, les voix exprimées, les avis et l'autorisation de mettre en œuvre.",
+      "limite": "Signalez ce que la délibération simulée ne permet pas d'établir sans validation de son mandat.",
+      "reinvestissement": "Décrivez une pratique de décision révisable que vous pourriez transposer à une autre assemblée en garantissant un suivi contestable."
+    },
+    {
+      "code": "UCKK-GJS106",
+      "question_reflexive": "Qu'est-ce qui vous a montré que la compréhension de votre mécanisme différait de votre intention narrative ?",
+      "trace_synthese": "Sélectionnez un passage original de votre scène et une trace de retour qui en a orienté la réécriture.",
+      "comparaison": "Comparez les deux parcours fictifs et la notice de statut qui rend leurs conséquences interprétables.",
+      "limite": "Précisez pourquoi une réaction à la scène ou une observation rapportée ne suffit pas à prouver un fait extérieur.",
+      "reinvestissement": "Proposez une façon de rendre un autre mécanisme social perceptible tout en respectant permissions, anonymisation et pluralité d'interprétation."
+    },
+    {
+      "code": "UCKK-GJS107",
+      "question_reflexive": "Quelle dépendance rendait votre opportunité conditionnelle plutôt qu'immédiatement réalisable ?",
+      "trace_synthese": "Sélectionnez une fiche de jalon et la modification budgétaire ou de calendrier qui apparaît dans votre journal.",
+      "comparaison": "Comparez les variantes en indiquant quelles ressources ou autorisations manquantes ont conduit à limiter l'essai.",
+      "limite": "Nommez un coût ou une capacité que votre modèle ne pouvait pas confirmer et distinguez hypothèse et engagement.",
+      "reinvestissement": "Expliquez comment cette démarche d'adaptation pourrait éclairer une nouvelle opportunité, sans transformer le projet fictif en promesse d'exécution."
+    },
+    {
+      "code": "UCKK-GJS108",
+      "question_reflexive": "Comment votre analyse a-t-elle distingué une règle mal conçue d'une règle mal appliquée ?",
+      "trace_synthese": "Sélectionnez la rédaction initiale de la règle et un fragment du test ou du scénario adverse réalisé.",
+      "comparaison": "Comparez les alternatives déjà envisagées en explicitant leur effet sur les exceptions, les recours et le parcours des concernés.",
+      "limite": "Indiquez quelle hypothèse de capture reste non établie et quelle vérification serait nécessaire avant de l'affirmer.",
+      "reinvestissement": "Formulez un principe de réforme transférable qui maintienne un mandat clair et la possibilité de contester ou réviser l'essai."
+    },
+    {
+      "code": "UCKK-SP201",
+      "question_reflexive": "Quel acteur détenait un pouvoir de visibilité que votre première carte des fonctions laissait dans l'ombre ?",
+      "trace_synthese": "Sélectionnez un extrait de la cartographie et un résultat du test fictif de deux canaux de contribution.",
+      "comparaison": "Comparez leurs effets en distinguant autorisation, accès au public, classement et pouvoir de réponse ou de contestation.",
+      "limite": "Précisez ce qui reste hypothétique dans l'explication de l'invisibilité d'une contribution et évitez toute accusation sans preuve.",
+      "reinvestissement": "Décrivez un canal complémentaire ou une méthode de vérification qui pourrait améliorer une autre situation de participation."
+    },
+    {
+      "code": "UCKK-SP202",
+      "question_reflexive": "L'écart entre lecture brute et lecture pondérée vous a-t-il amené à modifier l'interprétation de la consultation ?",
+      "trace_synthese": "Sélectionnez une ligne de calcul et le passage d'affichage où une attribution erronée a été rectifiée.",
+      "comparaison": "Comparez les scénarios pondérés, uniformes et corrigés sans assimiler un avis technique à un droit de décision supérieur.",
+      "limite": "Indiquez la limite d'information qui empêche de présenter la pondération comme légitime ou la consultation comme décision contraignante.",
+      "reinvestissement": "Proposez une règle de présentation reproductible pour une consultation différente, où les choix bruts restent consultables et les corrections traçables."
+    },
+    {
+      "code": "UCKK-SP203",
+      "question_reflexive": "Par quelle procédure une objection technique ou une expérience d'accès a-t-elle modifié votre délibération ?",
+      "trace_synthese": "Sélectionnez un extrait du dossier commun et la synthèse contradictoire qui conserve les éléments d'un désaccord.",
+      "comparaison": "Comparez les options après discussion en distinguant estimation technique, expérience concernée, mandat de décision et possibilités d'accès.",
+      "limite": "Nommez une incertitude qui interdit de disqualifier un auteur d'objection ou de considérer l'option majoritaire comme incontestable.",
+      "reinvestissement": "Décrivez comment vous pourriez organiser l'expertise contradictoire d'une autre décision pédagogique, en donnant une place vérifiable aux préoccupations d'accès."
+    },
+    {
+      "code": "UCKK-SP204",
+      "question_reflexive": "Quelle distinction entre rôle de médiation et mandat de décision a changé votre lecture du désaccord civil ?",
+      "trace_synthese": "Sélectionnez un extrait de la note de dialogue et la fiche hypothétique qui explicite les conditions d'engagement.",
+      "comparaison": "Comparez les options pacifiques étudiées, notamment le partage d'un bien collectif et la prise en compte des besoins affectés.",
+      "limite": "Indiquez quelles autorisations ou informations demeurent manquantes sans considérer le scénario comme un accord effectivement conclu.",
+      "reinvestissement": "Formulez une règle de suivi transférable à un autre dialogue civil qui préserve le caractère volontaire et contestable de l'accord."
+    },
+    {
+      "code": "UCKK-SP205",
+      "question_reflexive": "Où votre carte institutionnelle a-t-elle révélé une confusion entre informer, recommander et autoriser ?",
+      "trace_synthese": "Sélectionnez une branche du parcours du service de prêt fictif et sa variante pour un accès non numérique.",
+      "comparaison": "Comparez les deux itinéraires en explicitant les protections nécessaires et les mandats qui changent réellement ou restent identiques.",
+      "limite": "Signalez une limite d'accessibilité ou une vérification d'autorisation qui demeure nécessaire avant de recommander la variante.",
+      "reinvestissement": "Proposez une démarche de cartographie transférable à un autre service, permettant aux personnes concernées de comprendre et contester les décisions."
+    },
+    {
+      "code": "UCKK-SP206",
+      "question_reflexive": "Quelle modification du texte d'une résolution a le plus changé la portée de votre séance simulée ?",
+      "trace_synthese": "Sélectionnez le passage amendé et l'extrait de calcul ou de procès-verbal qui documente la règle appliquée.",
+      "comparaison": "Comparez les versions en distinguant présents, voix exprimées, seuil de décision, résultat et action effectivement autorisée.",
+      "limite": "Nommez ce qui demeure contestable dans le compte rendu et éliminez les renseignements personnels inutiles des extraits.",
+      "reinvestissement": "Décrivez une méthode de documentation reproductible pour une autre assemblée, afin que les participants puissent retrouver et contester le texte décidé."
+    },
+    {
+      "code": "UCKK-SP207",
+      "question_reflexive": "Pourquoi une baisse de dossiers incomplets peut-elle coexister avec une augmentation des demandes de clarification ?",
+      "trace_synthese": "Sélectionnez une ligne de votre matrice d'incidence et un passage du protocole qui limite l'essai de réforme.",
+      "comparaison": "Comparez les versions de remplacement en explicitant les effets souhaités et les charges qui pourraient être simplement déplacées.",
+      "limite": "Signalez ce que les observations fictives ne prouvent pas sur la causalité ou la réussite de la réforme.",
+      "reinvestissement": "Proposez une manière de réemployer ce test comparatif pour une autre procédure avec des seuils de réexamen clairement annoncés."
+    },
+    {
+      "code": "UCKK-SP251",
+      "question_reflexive": "Comment votre critique symbolique est-elle devenue une question vérifiable sur la gouvernance plutôt qu'un jugement personnel ?",
+      "trace_synthese": "Sélectionnez un extrait de scène originale et une annotation de votre carte de règle ou d'interprétation.",
+      "comparaison": "Comparez deux lectures du symbole et précisez laquelle éclaire un mécanisme d'accès, de contrôle ou de réexamen.",
+      "limite": "Indiquez une limite de l'analogie qui empêche d'attribuer aux personnes réelles une intention décrite par la fiction.",
+      "reinvestissement": "Formulez une question de contrôle transférable à une autre représentation du pouvoir sans transformer la critique en accusation."
+    },
+    {
+      "code": "UCKK-SP252",
+      "question_reflexive": "Quel engagement contradictoire entre corridors a rendu nécessaire une modification du plan de coopération ?",
+      "trace_synthese": "Sélectionnez un extrait du dossier commun et la fiche de suivi qui documente les modalités différentes de contribution.",
+      "comparaison": "Comparez les parcours simulés en explicitant comment la coordination conserve des accès volontaires sans promettre l'identité des expériences.",
+      "limite": "Signalez une condition non résolue qui doit être communiquée aux concernés plutôt que masquée par un indicateur global.",
+      "reinvestissement": "Proposez une mesure de coordination qui pourrait soutenir un autre projet collectif en permettant la correction ouverte des engagements."
+    },
+    {
+      "code": "UCKK-SP253",
+      "question_reflexive": "Comment avez-vous distingué une contribution rendue visible d'une contribution effectivement corrigée ou examinée ?",
+      "trace_synthese": "Sélectionnez une vue de classement et un extrait de procédure de recours ou de modération déjà produits.",
+      "comparaison": "Comparez les deux classements en expliquant les effets du critère retenu sur visibilité, réputation et droit d'accès.",
+      "limite": "Nommez une conséquence que le modèle de plateforme fictif ne permet pas de généraliser aux personnes ou services réels.",
+      "reinvestissement": "Décrivez un mécanisme de contrôle transférable à une autre plateforme, qui rende les décisions explicables sans convertir une réputation en permission automatique."
+    },
+    {
+      "code": "UCKK-SP254",
+      "question_reflexive": "Quelle information avez-vous retirée d'une version de diffusion tout en préservant la possibilité d'un recours ?",
+      "trace_synthese": "Sélectionnez un extrait non identifiant de la matrice de minimisation et une étape de la procédure d'appel.",
+      "comparaison": "Comparez les niveaux de diffusion en reliant chaque donnée à son destinataire, sa nécessité et le mandat de contrôle.",
+      "limite": "Signalez une dépendance technique ou une limite d'accessibilité qui empêche encore une protection effective contre la domination.",
+      "reinvestissement": "Proposez une règle de diffusion transférable qui permette le contrôle d'une décision sans rendre publiques les données privées des personnes."
+    },
+    {
+      "code": "UCKK-SP399",
+      "question_reflexive": "Quelle objection vous a obligé à revoir une dépendance, un mandat ou un effet attendu de votre réforme politique ?",
+      "trace_synthese": "Sélectionnez un extrait de votre rapport et une trace de révision du mécanisme réformé dans le dossier de passage.",
+      "comparaison": "Comparez les versions en reliant les changements aux documents, aux hypothèses testées et aux limites reconnues.",
+      "limite": "Identifiez une conséquence de la réforme qui demeure conditionnelle et que votre présentation ne devrait pas transformer en certitude.",
+      "reinvestissement": "Décrivez une leçon de méthode transférable à un autre problème politique et une condition concrète de réexamen du modèle."
+    },
+    {
+      "code": "UCKK-EC201",
+      "question_reflexive": "Quel coût ou droit de décision votre bilan a-t-il révélé au-delà de la simple répartition du revenu ?",
+      "trace_synthese": "Sélectionnez un extrait de tableau financier et la carte précisant le service ou la dépendance d'un intermédiaire fictif.",
+      "comparaison": "Comparez les options de redistribution en distinguant solde, coûts, fonctions rendues et possibilités de décision pour les acteurs.",
+      "limite": "Indiquez une donnée manquante qui interdit de présenter définitivement l'une des répartitions comme plus efficace pour tous.",
+      "reinvestissement": "Décrivez comment vous pourriez reprendre cette méthode pour auditer une autre chaîne de valeur, sans inventer les données absentes."
+    },
+    {
+      "code": "UCKK-EC202",
+      "question_reflexive": "Qu'est-ce que votre comparaison a rendu visible dans la distinction entre contribution économique et extraction de valeur ?",
+      "trace_synthese": "Sélectionnez un fragment de la carte des contributions et le calcul où votre contre-pouvoir proposé devient vérifiable.",
+      "comparaison": "Comparez deux règles de fonctionnement en distinguant coûts, services, concentration du contrôle et droits de recours.",
+      "limite": "Indiquez une hypothèse sur les effets futurs de la réforme qui ne peut pas être prouvée par le cas fictif.",
+      "reinvestissement": "Formulez une façon de tester un autre contrepoids économique sans confondre la critique d'une structure et l'accusation d'une personne."
+    },
+    {
+      "code": "UCKK-EC203",
+      "question_reflexive": "Comment la prise en compte du temps de correction a-t-elle changé votre estimation de l'efficacité de l'IA ?",
+      "trace_synthese": "Sélectionnez une ligne de votre tableau avant-après et un élément de la carte du contrôle des moyens.",
+      "comparaison": "Comparez les procédés en distinguant qualité du résultat, durée complète, travaux de reprise et possibilités de réutilisation.",
+      "limite": "Signalez ce que l'essai simulé ne permet pas de conclure sur les emplois ou la réussite générale de l'automatisation.",
+      "reinvestissement": "Proposez un principe d'audit transférable à une autre tâche non sensible, où l'humain conserve des moyens effectifs de vérification et de reprise."
+    },
+    {
+      "code": "UCKK-EC251",
+      "question_reflexive": "Pourquoi l'ouverture d'un parcours de formation ne suffit-elle pas à établir la légitimité de la reconnaissance obtenue ?",
+      "trace_synthese": "Sélectionnez un critère de grille commune et une ligne du relevé de coûts ou du modèle de reconnaissance fictif.",
+      "comparaison": "Comparez les voies d'accès en distinguant possibilités d'apprendre, preuves évaluables, voies de recours et portée interne du résultat.",
+      "limite": "Précisez ce que votre modèle ne permet pas de garantir sur la reconnaissance institutionnelle ou professionnelle extérieure.",
+      "reinvestissement": "Décrivez comment vous pourriez documenter une autre offre éducative en rendant les coûts, les preuves et les limites de reconnaissance explicites."
+    },
+    {
+      "code": "UCKK-IS201",
+      "question_reflexive": "Quelle transition de votre registre reste problématique lorsqu'un envoi est confondu avec une prise en charge ?",
+      "trace_synthese": "Sélectionnez un passage de votre chronologie synthétique et un champ de suivi dont la définition a été corrigée.",
+      "comparaison": "Comparez les deux améliorations étudiées en distinguant envoi, attribution, confirmation et possibilité de rouvrir une demande.",
+      "limite": "Signalez un indicateur ambigu et excluez toute donnée clinique, tout dossier réel ou renseignement permettant d'identifier les personnes.",
+      "reinvestissement": "Formulez une règle de transmission réutilisable dans un autre processus administratif, où un résultat peut être confirmé sans collecter de données excessives."
+    },
+    {
+      "code": "UCKK-IS202",
+      "question_reflexive": "Quelle adaptation de votre parcours éducatif répondait à une contrainte d'accès sans modifier le résultat attendu ?",
+      "trace_synthese": "Sélectionnez un extrait de voie d'apprentissage et un critère de la grille commune appliqué à un dossier synthétique.",
+      "comparaison": "Comparez les voies en précisant comment l'interruption, la reprise et les ressources hors connexion préservent l'équivalence pédagogique.",
+      "limite": "Signalez une barrière qui demeure non résolue et évitez de déduire une capacité personnelle du profil fictif examiné.",
+      "reinvestissement": "Décrivez une méthode transférable pour rendre un autre apprentissage accessible, avec preuves comparables et mécanisme de retour."
+    },
+    {
+      "code": "UCKK-IS203",
+      "question_reflexive": "Quels résultats vous ont amené à distinguer un gain de temps d'une amélioration réelle du service ?",
+      "trace_synthese": "Sélectionnez une ligne de votre comparaison de charge et le garde-fou correspondant dans le protocole proposé.",
+      "comparaison": "Comparez les périodes fictives en examinant le temps économisé, les erreurs et le besoin auquel la coordination devait répondre.",
+      "limite": "Précisez la limite d'un résultat agrégé qui pourrait masquer une difficulté subie par un rôle particulier.",
+      "reinvestissement": "Proposez une manière de tester une réduction de charge dans un autre service collectif, sans supprimer une protection avant d'en vérifier les effets."
+    },
+    {
+      "code": "UCKK-KOA101",
+      "question_reflexive": "Quelle distinction de fonctions a réellement changé votre compréhension de l’écosystème numérique et de ses propriétaires d’état ?",
+      "trace_synthese": "Sélectionnez un passage de votre carte à six fonctions ou de votre chaîne narrative, puis indiquez ce qu’il démontre.",
+      "comparaison": "Reliez ce passage à votre analyse du portail universel pour montrer une confusion d’autorité désormais repérable.",
+      "limite": "Précisez ce que les documents simulés ne permettent pas de conclure sur un dispositif réel.",
+      "reinvestissement": "Indiquez quelle séparation de fonctions vous vérifieriez dans un autre projet et pourquoi."
+    },
+    {
+      "code": "UCKK-KOA102",
+      "question_reflexive": "Quel indice vous a permis de repérer un pouvoir effectif derrière une apparence de pluralisme ?",
+      "trace_synthese": "Retenez un extrait de votre matrice sociotechnique et commentez le chemin de conversion ou le mécanisme de capture qu’il éclaire.",
+      "comparaison": "Comparez cette observation à votre carte de répartition ou à votre analyse de la plateforme apparemment pluraliste.",
+      "limite": "Distinguez ce que la simulation établit des interprétations sur les intentions de personnes, sans les identifier.",
+      "reinvestissement": "Expliquez quel contre-pouvoir ou quelle voie de recours vous examineriez dans une prochaine analyse."
+    },
+    {
+      "code": "UCKK-KOA103",
+      "question_reflexive": "Dans quel scénario avez-vous compris que le rôle seul ne suffit pas à autoriser une action ?",
+      "trace_synthese": "Sélectionnez une décision de votre matrice d’autorisations et le résultat d’un essai déjà documenté, en expliquant leur cohérence.",
+      "comparaison": "Rapprochez ces éléments de votre analyse des droits hérités à tort pour identifier le changement de raisonnement.",
+      "limite": "Signalez les conditions non éprouvées et ne joignez aucun secret ni identifiant d’accès.",
+      "reinvestissement": "Proposez une vérification supplémentaire des frontières d’autorité avant la réutilisation de votre modèle."
+    },
+    {
+      "code": "UCKK-KOA104",
+      "question_reflexive": "Quelle assertion contestée vous a conduit à distinguer le sens, la source et le contexte ?",
+      "trace_synthese": "Choisissez un fragment de votre graphe ou du tableau assertion-source-contexte et commentez sa révision.",
+      "comparaison": "Comparez votre première relation sémantique avec le traitement de la fusion ambiguë pour dégager le critère qui les différencie.",
+      "limite": "Indiquez quelles ambiguïtés demeurent et évitez de convertir une interprétation en fait établi.",
+      "reinvestissement": "Expliquez comment vous conserveriez les deux lectures lors d’une nouvelle modélisation en attendant une validation."
+    },
+    {
+      "code": "UCKK-KOA105",
+      "question_reflexive": "Quelle divergence entre analyse manuelle et synthèse assistée vous a fait modifier vos critères de confiance ?",
+      "trace_synthese": "Retenez une comparaison déjà produite entre les deux synthèses et expliquez le rôle de votre règle d’arrêt.",
+      "comparaison": "Rapprochez ce constat du scénario de recommandation devenue décision pour distinguer appui analytique et responsabilité.",
+      "limite": "Précisez les sources non vérifiées et ne reproduisez pas de données sensibles dans vos extraits.",
+      "reinvestissement": "Indiquez le contrôle humain que vous instaureriez avant de retenir une recommandation dans un nouveau dossier."
+    },
+    {
+      "code": "UCKK-KOA201",
+      "question_reflexive": "Qu’est-ce qui vous a fait distinguer une connaissance vérifiable d’une représentation seulement convaincante ?",
+      "trace_synthese": "Sélectionnez une fiche déjà construite et commentez un lien entre assertion, source, version et possibilité de contestation.",
+      "comparaison": "Reliez la correspondance documentaire entre versions à votre analyse de la projection trompeuse pour expliciter la distinction acquise.",
+      "limite": "Indiquez quelles vérifications de contenu restent indépendantes de la qualité du rendu.",
+      "reinvestissement": "Expliquez comment vous actualiseriez cette fiche devant une source modifiée tout en conservant la trace de l’état antérieur."
+    },
+    {
+      "code": "UCKK-KOA202",
+      "question_reflexive": "Quelle décision de classement a révélé pour vous la dimension normative d’un modèle sémantique ?",
+      "trace_synthese": "Choisissez une catégorie de votre carte d’ontologie et expliquez ce qu’apporte la procédure de contestation déjà proposée.",
+      "comparaison": "Comparez son traitement avec votre analyse du glossaire qui gouverne pour distinguer convention de classement et décision d’autorité.",
+      "limite": "Précisez les contextes dans lesquels la catégorie pourrait exclure une lecture légitime, sans attribuer d’intention.",
+      "reinvestissement": "Indiquez quelle règle de révision vous conserveriez lors d’un changement de vocabulaire."
+    },
+    {
+      "code": "UCKK-KOA203",
+      "question_reflexive": "Quelle ambiguïté vous a obligé à suspendre une réponse plutôt qu’à la résoudre artificiellement ?",
+      "trace_synthese": "Sélectionnez deux annotations ou une entrée de votre registre d’hypothèses et commentez la question de résolution qui subsiste.",
+      "comparaison": "Comparez le traitement retenu avec votre réponse à l’extraction excessivement affirmative, en montrant pourquoi l’incertitude est utile.",
+      "limite": "Distinguez éléments attestés et interprétations possibles sans identifier les sources personnelles éventuelles.",
+      "reinvestissement": "Précisez comment vous solliciteriez une clarification dans un prochain document sans effacer prématurément les alternatives."
+    },
+    {
+      "code": "UCKK-KOA204",
+      "question_reflexive": "Quel écart entre un chiffre et sa source a modifié vos exigences concernant la traçabilité ?",
+      "trace_synthese": "Retenez une assertion de votre dossier d’audit et expliquez le lien entre document, contexte, version et preuve.",
+      "comparaison": "Rapprochez cette chaîne de votre analyse du chiffre mal attribué pour expliciter le point précis où une attribution doit être rectifiée.",
+      "limite": "Signalez tout document inaccessible ou contexte absent et n’incluez aucune pièce sensible non nécessaire.",
+      "reinvestissement": "Indiquez le contrôle de provenance que vous appliqueriez avant de diffuser une nouvelle assertion."
+    },
+    {
+      "code": "UCKK-KOA205",
+      "question_reflexive": "Quelle distinction entre contribution visible et état décisionnel vous a semblé déterminante pour l’accessibilité ?",
+      "trace_synthese": "Choisissez une vue de votre parcours commenté et expliquez ce qu’une observation d’atelier révèle quant aux propriétaires d’état.",
+      "comparaison": "Rapprochez ce constat de votre analyse de l’interface ambiguë afin d’identifier le risque de confusion pour une personne contributrice.",
+      "limite": "Précisez les limites d’un essai sur papier et écartez les informations identifiantes des observations éventuelles.",
+      "reinvestissement": "Expliquez quelle modification d’affichage vous testeriez en priorité dans un parcours comparable."
+    },
+    {
+      "code": "UCKK-KOA206",
+      "question_reflexive": "Quel élément du dossier vous a permis de reconnaître la différence entre une délibération et une autorisation d’agir ?",
+      "trace_synthese": "Retenez une décision ou un refus figurant dans les traces simulées et commentez sa justification et sa transmission.",
+      "comparaison": "Comparez ce passage à votre réponse au cas de l’avis devenu conséquence pour situer le rôle de l’instance compétente.",
+      "limite": "Signalez les désaccords qui resteraient ouverts et n’attribuez pas de préférences à des personnes réelles.",
+      "reinvestissement": "Indiquez comment vous documenteriez la transmission d’un prochain avis sans présumer sa mise en œuvre."
+    },
+    {
+      "code": "UCKK-KOA207",
+      "question_reflexive": "Quelle distinction vous a fait comprendre qu’une contribution reconnue ne constitue pas un droit supplémentaire ?",
+      "trace_synthese": "Retenez un extrait anonymisé de vos portefeuilles fictifs et commentez un critère de votre lecture consultative.",
+      "comparaison": "Rapprochez votre grille comparative du scénario de réputation présentée comme pouvoir pour expliciter le changement de raisonnement.",
+      "limite": "Précisez pourquoi ces exercices ne permettent pas de classer la valeur globale de personnes réelles.",
+      "reinvestissement": "Expliquez comment une procédure de recours et une appréciation contextualisée pourraient améliorer votre prochaine évaluation d’expertise."
+    },
+    {
+      "code": "UCKK-KOA208",
+      "question_reflexive": "Quelle différence entre deux lectures de résultats vous a conduit à interroger une annonce apparemment évidente ?",
+      "trace_synthese": "Choisissez un calcul déjà établi et commentez l’effet de la pondération, de la règle de départage ou de la présentation.",
+      "comparaison": "Reliez ce résultat à votre analyse du vote opaque pour montrer quelles informations doivent rester comparables.",
+      "limite": "Expliquez ce que les chiffres simulés ne disent pas concernant la représentativité ou la légitimité d’une décision.",
+      "reinvestissement": "Précisez quelle information méthodologique vous ajouteriez avant la publication d’une prochaine consultation."
+    },
+    {
+      "code": "UCKK-KOA209",
+      "question_reflexive": "Quel écart de suivi vous a permis de distinguer une tâche réalisée d’une preuve correctement reliée au dossier ?",
+      "trace_synthese": "Retenez un extrait de votre fiche de tâche ou de votre journal et expliquez le rôle de la responsabilité désignée.",
+      "comparaison": "Comparez-le avec votre analyse du dossier confondu avec ses preuves pour identifier ce qui manquait à la chaîne documentaire.",
+      "limite": "Indiquez les états restant incertains et retirez des pièces toute référence inutile à des personnes réelles.",
+      "reinvestissement": "Expliquez quelle vérification de clôture vous conserveriez pour un nouveau dossier."
+    },
+    {
+      "code": "UCKK-KOA210",
+      "question_reflexive": "Quelle transition de votre procédure a révélé un danger de clôture ou d’escalade prématurée ?",
+      "trace_synthese": "Sélectionnez le résultat d’un essai déjà consigné et commentez la condition qui autorise ou refuse cette transition.",
+      "comparaison": "Comparez ce résultat à votre analyse du flux fermé trop tôt afin d’expliciter le changement apporté à votre modèle.",
+      "limite": "Signalez les événements et combinaisons qui n’ont pas été éprouvés plutôt que de présenter la procédure comme exhaustive.",
+      "reinvestissement": "Indiquez quel essai négatif vous ajouteriez lors de la prochaine utilisation."
+    },
+    {
+      "code": "UCKK-KOA211",
+      "question_reflexive": "Quel résultat d’interruption vous a éclairé sur la différence entre déléguer une tâche et transférer toute son autorité ?",
+      "trace_synthese": "Retenez un fragment de votre graphe de délégation ou du registre d’arrêt-reprise et commentez ce qu’il démontre.",
+      "comparaison": "Rapprochez-le du cas de coordination divergente pour distinguer l’état observé, la décision et la responsabilité humaine.",
+      "limite": "Précisez les conditions non simulées et ne reproduisez ni identifiants ni données confidentielles.",
+      "reinvestissement": "Indiquez comment vous vérifieriez la reprise contrôlée d’une prochaine coordination distribuée."
+    },
+    {
+      "code": "UCKK-KOA301",
+      "question_reflexive": "Quel passage d’un bilan vous a fait distinguer une observation conservée d’une leçon réellement réutilisable ?",
+      "trace_synthese": "Choisissez une entrée de votre matrice de leçons et expliquez les preuves qui soutiennent sa formulation.",
+      "comparaison": "Comparez sa portée à votre analyse de la note non datée du comité pour montrer l’importance du contexte et de la révision.",
+      "limite": "Signalez les situations auxquelles votre leçon ne peut pas être étendue et anonymisez les traces utilisées.",
+      "reinvestissement": "Indiquez la condition de réexamen que vous associeriez à cette leçon."
+    },
+    {
+      "code": "UCKK-KOA302",
+      "question_reflexive": "Quel résultat du test d’empreintes vous a fait distinguer intégrité documentaire et contenu autorisé ?",
+      "trace_synthese": "Retenez une entrée de votre manifeste ou de votre dossier d’échange et expliquez le contrôle ou le retour prévu.",
+      "comparaison": "Comparez cette lecture à votre analyse de la proposition d’écrasement hors connexion afin de préciser la portée du refus.",
+      "limite": "Indiquez ce que les empreintes ne prouvent pas sur la validité d’une assertion et ne joignez aucun secret.",
+      "reinvestissement": "Proposez un contrôle de réception à renforcer avant votre prochain échange."
+    },
+    {
+      "code": "UCKK-KOA303",
+      "question_reflexive": "Quelle trace vous a permis de distinguer un incident documenté d’une raison suffisante de modifier une règle ?",
+      "trace_synthese": "Retenez un passage de votre journal de révision et expliquez son lien avec la version antérieure et le bilan d’incident.",
+      "comparaison": "Comparez-le à votre analyse de la révision diffusée prématurément pour situer la validation et le retour.",
+      "limite": "Précisez les informations encore manquantes et retirez tout détail personnel qui ne contribue pas à l’argument.",
+      "reinvestissement": "Indiquez quelle condition de réversibilité vous conserveriez lors d’une prochaine mise à jour."
+    },
+    {
+      "code": "UCKK-KOA304",
+      "question_reflexive": "Quel essai hors connexion a montré que maintenir une fonction ne suffit pas à garantir son intégrité ?",
+      "trace_synthese": "Sélectionnez un résultat de votre simulation ou du rapport d’autonomie et commentez la condition qui justifie maintien ou arrêt.",
+      "comparaison": "Rapprochez ce résultat de votre analyse d’observations contradictoires afin d’expliciter une stratégie de réconciliation plutôt qu’un simple redémarrage.",
+      "limite": "Indiquez quelles défaillances n’ont pas été simulées et évitez de présenter une autonomie théorique comme mesurée.",
+      "reinvestissement": "Expliquez quel contrôle vous vérifieriez prioritairement lors d’une nouvelle reprise."
+    },
+    {
+      "code": "UCKK-KOA305",
+      "question_reflexive": "Quel essai négatif vous a permis de repérer un pouvoir indirect au-delà des autorisations explicitement accordées ?",
+      "trace_synthese": "Retenez une ligne de votre matrice d’autorité ou un résultat de test et commentez ce qu’il établit.",
+      "comparaison": "Comparez-le au scénario de concentration de pouvoir pour préciser le rôle des traces et des mécanismes de contrôle.",
+      "limite": "Précisez les limites de votre audit et évitez d’exposer des secrets, des identifiants ou des vulnérabilités réelles non autorisées.",
+      "reinvestissement": "Indiquez quelle frontière d’autorité vous soumettriez à un nouvel essai."
+    },
+    {
+      "code": "UCKK-KOA306",
+      "question_reflexive": "Quelle hypothèse de disponibilité vous a amené à revoir le budget ou les règles de suspension d’un usage ?",
+      "trace_synthese": "Choisissez un extrait de votre matrice d’usages ou du dossier fictif et explicitez sa justification sous contrainte.",
+      "comparaison": "Rapprochez cette décision de votre comparaison finale de variantes pour montrer l’influence d’une donnée manquante.",
+      "limite": "Précisez ce qui relève d’une hypothèse plutôt que d’une mesure et ne présentez pas une infrastructure simulée comme déployée.",
+      "reinvestissement": "Indiquez la mesure ou la consultation que vous privilégieriez avant un choix réel."
+    },
+    {
+      "code": "UCKK-KOA307",
+      "question_reflexive": "Quel cas vous a conduit à distinguer la reproduction d’une fonction de l’intégration de son autorité ?",
+      "trace_synthese": "Retenez un échange simulé ou un extrait de votre contrat conceptuel et commentez les responsabilités et limites de retour.",
+      "comparaison": "Comparez cette conception avec votre analyse des horaires dupliqués pour localiser la confusion possible entre deux propriétaires d’état.",
+      "limite": "Précisez les dépendances non testées et évitez d’attribuer au prototype des garanties absentes des traces.",
+      "reinvestissement": "Indiquez quel mécanisme de retrait ou de reprise vous préserveriez dans une nouvelle intégration."
+    },
+    {
+      "code": "UCKK-KOA308",
+      "question_reflexive": "Quelle dépendance a révélé que l’interface d’un domaine n’est pas nécessairement propriétaire de son état ?",
+      "trace_synthese": "Choisissez une frontière de votre carte d’architecture ou un essai de défaillance et expliquez le comportement observé.",
+      "comparaison": "Comparez cette trace à votre analyse de l’interface qui gouverne les états pour préciser l’autorité et les échanges permis.",
+      "limite": "Indiquez les scénarios non éprouvés et distinguez architecture proposée et système effectivement réalisé.",
+      "reinvestissement": "Expliquez quel test d’indépendance vous reconduiriez avant d’ajouter un domaine à cet écosystème."
+    },
+    {
+      "code": "UCKK-KOA309",
+      "question_reflexive": "Quel résultat a modifié votre manière de juger la réussite d’un pilote avant son extension à d’autres groupes ?",
+      "trace_synthese": "Retenez un indicateur ou une procédure de sortie issue de votre plan et commentez la décision qui en dépend.",
+      "comparaison": "Comparez ce choix avec votre analyse de collectivités en coopération pour préciser les conditions d’une fédération réversible.",
+      "limite": "Signalez les effets non observés dans les scénarios simulés et n’attribuez pas d’accord à des communautés réelles.",
+      "reinvestissement": "Indiquez quelle validation locale vous demanderiez avant une extension."
+    },
+    {
+      "code": "UCKK-KOA399",
+      "question_reflexive": "Quel arbitrage a le plus changé la cohérence de votre mini-écosystème entre charte, architecture et coordination ?",
+      "trace_synthese": "Sélectionnez des extraits de vos rapports d’atelier qui expliquent cet arbitrage, sans reproduire votre dossier intégrateur complet.",
+      "comparaison": "Reliez ces extraits à une question de soutenance et précisez l’écart entre ambition, preuve et fonctionnement simulé.",
+      "limite": "Identifiez une garantie non démontrée et veillez à ne joindre que des traces autorisées ou anonymisées.",
+      "reinvestissement": "Expliquez quelle prochaine révision améliorerait l’ensemble en conservant une possibilité de retour."
+    },
+    {
+      "code": "UCKK-AS201",
+      "question_reflexive": "Quelle dépendance essentielle a le plus modifié votre manière de distinguer continuité acceptable et reprise risquée ?",
+      "trace_synthese": "Retenez un extrait de votre registre d’essais et expliquez pourquoi une fonction a été maintenue, suspendue ou conditionnée.",
+      "comparaison": "Rapprochez-le de votre analyse de la reprise en deux temps pour préciser ce qu’une vérification préalable doit établir.",
+      "limite": "Indiquez les conditions qui restent non éprouvées et ne présentez pas un scénario de bibliothèque fictive comme un incident réel.",
+      "reinvestissement": "Précisez quel essai de reprise vous renforceriez dans une situation comparable."
+    },
+    {
+      "code": "UCKK-AS202",
+      "question_reflexive": "Quelle vérification vous a permis de séparer portabilité d’une ressource et validité de ses assertions ?",
+      "trace_synthese": "Sélectionnez une fiche de votre dossier structuré et commentez la correspondance entre source, contexte et représentation.",
+      "comparaison": "Comparez cette trace à votre analyse finale du transfert de ressource pour préciser le rôle et les limites du contrôle.",
+      "limite": "Indiquez quelle information n’est pas vérifiée par le seul transfert et ne joignez pas de données personnelles.",
+      "reinvestissement": "Expliquez comment vous préserveriez la version antérieure si une assertion devait être rectifiée."
+    },
+    {
+      "code": "UCKK-AS203",
+      "question_reflexive": "Quelle opération a révélé le plus clairement la différence entre déterminisme, génération et validation humaine ?",
+      "trace_synthese": "Retenez un résultat de scénario ou une ligne du tableau de classification et commentez le critère décisif.",
+      "comparaison": "Rapprochez cette trace de votre diagnostic du processus mal qualifié afin de justifier un point de contrôle.",
+      "limite": "Indiquez ce que vos essais ne permettent pas d’inférer sur d’autres entrées ni sur la fiabilité générale du procédé.",
+      "reinvestissement": "Précisez quel cas de test supplémentaire vous retiendriez avant une nouvelle utilisation."
+    },
+    {
+      "code": "UCKK-AS204",
+      "question_reflexive": "Quelle divergence entre votre conception et votre réalisation vous a montré l’intérêt d’une spécification vérifiable ?",
+      "trace_synthese": "Choisissez une entrée de votre matrice d’essais et expliquez son lien avec une exigence du document versionné.",
+      "comparaison": "Comparez-la à votre analyse de l’amélioration non vérifiée pour montrer pourquoi une réalisation apparente ne suffit pas à publier une modification.",
+      "limite": "Signalez les exigences non encore éprouvées et retirez les secrets ou données privées des extraits.",
+      "reinvestissement": "Indiquez quelle vérification vous feriez précéder la prochaine révision documentaire."
+    },
+    {
+      "code": "UCKK-AS205",
+      "question_reflexive": "Quel passage du cycle vous a permis de distinguer transformation d’une connaissance et déclenchement d’une action ?",
+      "trace_synthese": "Retenez un extrait de votre cartographie ou de votre fiche de retour d’expérience et commentez le passage entre deux fonctions.",
+      "comparaison": "Comparez ce traitement à votre analyse du cycle incomplet pour montrer la responsabilité ou la trace qui manquerait.",
+      "limite": "Précisez ce que la simulation ne valide pas concernant la qualité des connaissances ou le résultat effectif des actions.",
+      "reinvestissement": "Indiquez quelle trace rendrait une prochaine boucle de retour mieux exploitable."
+    },
+    {
+      "code": "UCKK-AS206",
+      "question_reflexive": "Quel conflit simulé vous a fait comprendre que protocole de contribution et pouvoir de décision doivent rester distincts ?",
+      "trace_synthese": "Retenez un essai du protocole ou une frontière de votre carte des autorités et commentez le rôle de chaque instance.",
+      "comparaison": "Rapprochez-le de votre analyse de l’organisation qui fusionne ses pouvoirs pour préciser une correction de gouvernance.",
+      "limite": "Précisez les désaccords et scénarios encore non éprouvés, sans identifier d’acteurs réels.",
+      "reinvestissement": "Indiquez quel mécanisme d’amélioration contrôlée vous conserveriez dans un futur protocole collectif."
+    },
+    {
+      "code": "UCKK-AS251",
+      "question_reflexive": "Quelle rupture administrative vous a appris à différencier dossier suivi, action engagée et résultat effectivement constaté ?",
+      "trace_synthese": "Sélectionnez une trace de votre registre simulé ou de votre dictionnaire d’états et commentez la boucle de retour correspondante.",
+      "comparaison": "Comparez cette lecture avec votre analyse du centre fictif pour montrer ce que le suivi administratif ne peut démontrer.",
+      "limite": "Respectez le périmètre non clinique de l’exercice et ne transmettez ni dossier ni information permettant d’identifier une personne.",
+      "reinvestissement": "Indiquez quelle amélioration de traçabilité vous envisageriez pour une nouvelle demande fictive."
+    },
+    {
+      "code": "UCKK-AS252",
+      "question_reflexive": "Quelle comparaison de coût et d’utilité vous a conduit à nuancer une proposition initiale de réorganisation ?",
+      "trace_synthese": "Retenez un extrait de votre audit d’événement ou de votre essai et commentez le lien entre ressources, responsabilités et effet mesurable.",
+      "comparaison": "Comparez-le à votre audit contradictoire de suppression des réunions pour expliciter les bénéfices ou pertes à examiner.",
+      "limite": "Signalez les effets non mesurés et évitez d’attribuer des intentions à des personnes ou des institutions réelles.",
+      "reinvestissement": "Indiquez quel indicateur et quelle condition de retour encadreraient votre prochain essai."
+    }
+  ]
+}

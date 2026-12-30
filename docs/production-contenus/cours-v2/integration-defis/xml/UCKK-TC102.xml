@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Expertise située</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une juriste connaît le règlement de réservation d'une salle, mais ignore les obstacles de déplacement des usagers. Quelle position lui donner ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC102-Q01</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Le même rôle qu'une personne sans connaissance du règlement.</text>
+      <feedback format="markdown">
+        <text>On perd une contribution pertinente en nivelant la compétence.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Un avis qualifié sur le règlement, complété par les connaissances d'usage.</text>
+      <feedback format="markdown">
+        <text>L'expertise a un domaine de pertinence et des limites.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La décision finale sur toute l'accessibilité.</text>
+      <feedback format="markdown">
+        <text>Une compétence réglementaire ne couvre pas toutes les dimensions.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Lectures séparées</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Une consultation favorise une option, tandis que l'avis technique privilégie une autre. Que publier dans la synthèse ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC102-Q02</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Les deux lectures, leurs critères et la règle annoncée de décision.</text>
+      <feedback format="markdown">
+        <text>La distinction évite de transformer un avis en pouvoir implicite.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une note moyenne entre le vote et l'expertise.</text>
+      <feedback format="markdown">
+        <text>Cette agrégation introduit une règle non annoncée.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>L'avis technique seul pour simplifier.</text>
+      <feedback format="markdown">
+        <text>La consultation et son résultat deviennent invisibles.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Mandat annoncé</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un groupe se réunit pour choisir une modalité de formation. Plusieurs membres pensent pouvoir aussi modifier le règlement interne. Que clarifier avant les options ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC102-Q03</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>L'ordre des interventions seulement.</text>
+      <feedback format="markdown">
+        <text>L'ordre ne détermine pas les décisions autorisées.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Les résultats attendus après le vote.</text>
+      <feedback format="markdown">
+        <text>Les règles doivent être connues avant le choix.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>L'objet, les responsabilités, le mandat et la règle de décision.</text>
+      <feedback format="markdown">
+        <text>La délibération doit s'inscrire dans une portée connue.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Note contestable</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un outil attribue un score de priorité aux projets, sans expliquer ses critères. Quelle réponse préserve le rôle consultatif ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC102-Q04</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="0" format="markdown">
+      <text>Remplacer l'outil par un avis humain non motivé.</text>
+      <feedback format="markdown">
+        <text>L'opacité subsiste malgré le changement de support.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="markdown">
+      <text>Rendre les critères et leurs limites examinables, et instituer un recours.</text>
+      <feedback format="markdown">
+        <text>Une recommandation devient discutable sans supprimer sa valeur technique.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Transformer le classement en décision obligatoire.</text>
+      <feedback format="markdown">
+        <text>Le conseil acquiert une autorité sans mandat explicite.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Décision et effets</text>
+    </name>
+    <questiontext format="markdown">
+      <text>Un choix adopté avec les meilleures données disponibles échoue à cause d'une indisponibilité nouvelle. Que devrait montrer le dossier ?</text>
+    </questiontext>
+    <generalfeedback format="markdown">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>UCKK-V2-QCM-UCKK-TC102-Q05</idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="markdown">
+      <text></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="markdown">
+      <text></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="markdown">
+      <text></text>
+    </incorrectfeedback>
+    <answer fraction="100" format="markdown">
+      <text>Le raisonnement initial, la nouvelle contrainte et le réexamen des effets.</text>
+      <feedback format="markdown">
+        <text>Il sépare la qualité de la décision de l'évolution du contexte.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>La seule preuve de l'échec final.</text>
+      <feedback format="markdown">
+        <text>Elle ne révèle pas les raisons ni les informations initiales.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="markdown">
+      <text>Une nouvelle version effaçant la décision antérieure.</text>
+      <feedback format="markdown">
+        <text>L'effacement empêche d'apprendre du parcours.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
