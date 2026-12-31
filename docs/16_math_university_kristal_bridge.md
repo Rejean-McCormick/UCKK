@@ -1,5 +1,7 @@
 # 16 — MathKristal → Univers-Cité des mathématiques → SemantiK Architect
 
+[Visiter l’Univers-Cité des mathématiques](https://math.uckk.org/)
+
 ## Statut
 
 Contrat spécialisé adopté pour l’Univers-Cité des mathématiques : `uckk.math-university-projection/1.0.0`.
